@@ -1,0 +1,59 @@
+{
+  "id": "beginner_hiragana_flashcards",
+  "category": "hiragana",
+  "level": "beginner",
+  "title": "हीरागाना फ्लैशकार्ड (Hiragana Flashcards)",
+  "cards": [
+    {
+      "front": "あ",
+      "back": "अ (a)",
+      "romaji": "a"
+    },
+    {
+      "front": "い",
+      "back": "इ (i)",
+      "romaji": "i"
+    },
+    {
+      "front": "う",
+      "back": "उ (u)",
+      "romaji": "u"
+    },
+    {
+      "front": "え",
+      "back": "ए (e)",
+      "romaji": "e"
+    },
+    {
+      "front": "お",
+      "back": "ओ (o)",
+      "romaji": "o"
+    },
+    {
+      "front": "か",
+      "back": "क (ka)",
+      "romaji": "ka"
+    },
+    {
+      "front": "き",
+      "back": "कि (ki)",
+      "romaji": "ki"
+    },
+    {
+      "front": "く",
+      "back": "कु (ku)",
+      "romaji": "ku"
+    },
+    {
+      "front": "け",
+      "back": "के (ke)",
+      "romaji": "ke"
+    },
+    {
+      "front": "こ",
+      "back": "को (ko)",
+      "romaji": "ko"
+    }
+  ]
+}
+

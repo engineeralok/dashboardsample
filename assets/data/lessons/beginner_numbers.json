@@ -1,0 +1,460 @@
+{
+  "id": "beginner_numbers",
+  "level": "beginner",
+  "category": "numbers",
+  "title_hindi": "जापानी गिनती 1-10 (Japanese Numbers 1-10)",
+  "title_japanese": "日本語の数字 1-10",
+  "description": "जापानी में 1 से 10 तक गिनती सीखें। ये बुनियादी संख्याएं रोज़मर्रा की बातचीत में बहुत उपयोगी हैं।",
+  "content": [
+    {
+      "character": "一 (いち)",
+      "romanization": "ichi",
+      "hindi": "एक (1)",
+      "example": "一つ (hitotsu)",
+      "exampleHindi": "एक चीज़",
+      "exercises": [
+        {
+          "type": "multiple_choice_visual",
+          "question": "यह संख्या क्या है?",
+          "character": "一",
+          "options": ["एक (1)", "दो (2)", "तीन (3)", "चार (4)"],
+          "correct_answer": 0,
+          "explanation": "यह 'एक' (1) है। जापानी में 'いち' (ichi) कहते हैं।"
+        },
+        {
+          "type": "multiple_choice_meaning",
+          "question": "'एक' (1) को जापानी में कैसे लिखते हैं?",
+          "options": ["一", "二", "三", "四"],
+          "correct_answer": 0,
+          "explanation": "'एक' (1) को जापानी में '一' लिखते हैं।"
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "___つ",
+          "meaning": "एक चीज़ (hitotsu)",
+          "options": ["一", "二", "三", "四"],
+          "correct_answer": 0,
+          "explanation": "一つ (hitotsu) का अर्थ 'एक चीज़' होता है।"
+        },
+        {
+          "type": "select_character",
+          "word": "一つ",
+          "target_character": "一",
+          "instruction": "'एक' संख्या को शब्द में चुनें"
+        },
+        {
+          "type": "writing_keyboard",
+          "character": "一",
+          "romaji": "ichi",
+          "instruction": "रोमाजी टाइप करें"
+        }
+      ]
+    },
+    {
+      "character": "二 (に)",
+      "romanization": "ni",
+      "hindi": "दो (2)",
+      "example": "二つ (futatsu)",
+      "exampleHindi": "दो चीज़ें",
+      "exercises": [
+        {
+          "type": "multiple_choice_visual",
+          "question": "यह संख्या क्या है?",
+          "character": "二",
+          "options": ["एक (1)", "दो (2)", "तीन (3)", "चार (4)"],
+          "correct_answer": 1,
+          "explanation": "यह 'दो' (2) है। जापानी में 'に' (ni) कहते हैं।"
+        },
+        {
+          "type": "multiple_choice_meaning",
+          "question": "'दो' (2) को जापानी में कैसे लिखते हैं?",
+          "options": ["一", "二", "三", "四"],
+          "correct_answer": 1,
+          "explanation": "'दो' (2) को जापानी में '二' लिखते हैं।"
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "___つ",
+          "meaning": "दो चीज़ें (futatsu)",
+          "options": ["一", "二", "三", "四"],
+          "correct_answer": 1,
+          "explanation": "二つ (futatsu) का अर्थ 'दो चीज़ें' होता है।"
+        },
+        {
+          "type": "select_character",
+          "word": "二つ",
+          "target_character": "二",
+          "instruction": "'दो' संख्या को शब्द में चुनें"
+        },
+        {
+          "type": "writing_keyboard",
+          "character": "二",
+          "romaji": "ni",
+          "instruction": "रोमाजी टाइप करें"
+        }
+      ]
+    },
+    {
+      "character": "三 (さん)",
+      "romanization": "san",
+      "hindi": "तीन (3)",
+      "example": "三つ (mittsu)",
+      "exampleHindi": "तीन चीज़ें",
+      "exercises": [
+        {
+          "type": "multiple_choice_visual",
+          "question": "यह संख्या क्या है?",
+          "character": "三",
+          "options": ["एक (1)", "दो (2)", "तीन (3)", "चार (4)"],
+          "correct_answer": 2,
+          "explanation": "यह 'तीन' (3) है। जापानी में 'さん' (san) कहते हैं।"
+        },
+        {
+          "type": "multiple_choice_meaning",
+          "question": "'तीन' (3) को जापानी में कैसे लिखते हैं?",
+          "options": ["一", "二", "三", "四"],
+          "correct_answer": 2,
+          "explanation": "'तीन' (3) को जापानी में '三' लिखते हैं।"
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "___つ",
+          "meaning": "तीन चीज़ें (mittsu)",
+          "options": ["一", "二", "三", "四"],
+          "correct_answer": 2,
+          "explanation": "三つ (mittsu) का अर्थ 'तीन चीज़ें' होता है।"
+        },
+        {
+          "type": "select_character",
+          "word": "三つ",
+          "target_character": "三",
+          "instruction": "'तीन' संख्या को शब्द में चुनें"
+        },
+        {
+          "type": "writing_keyboard",
+          "character": "三",
+          "romaji": "san",
+          "instruction": "रोमाजी टाइप करें"
+        }
+      ]
+    },
+    {
+      "character": "四 (し/よん)",
+      "romanization": "shi/yon",
+      "hindi": "चार (4)",
+      "example": "四つ (yottsu)",
+      "exampleHindi": "चार चीज़ें",
+      "exercises": [
+        {
+          "type": "multiple_choice_visual",
+          "question": "यह संख्या क्या है?",
+          "character": "四",
+          "options": ["दो (2)", "तीन (3)", "चार (4)", "पाँच (5)"],
+          "correct_answer": 2,
+          "explanation": "यह 'चार' (4) है। जापानी में 'し' (shi) या 'よん' (yon) कहते हैं।"
+        },
+        {
+          "type": "multiple_choice_meaning",
+          "question": "'चार' (4) को जापानी में कैसे लिखते हैं?",
+          "options": ["二", "三", "四", "五"],
+          "correct_answer": 2,
+          "explanation": "'चार' (4) को जापानी में '四' लिखते हैं।"
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "___つ",
+          "meaning": "चार चीज़ें (yottsu)",
+          "options": ["二", "三", "四", "五"],
+          "correct_answer": 2,
+          "explanation": "四つ (yottsu) का अर्थ 'चार चीज़ें' होता है।"
+        },
+        {
+          "type": "select_character",
+          "word": "四つ",
+          "target_character": "四",
+          "instruction": "'चार' संख्या को शब्द में चुनें"
+        },
+        {
+          "type": "writing_keyboard",
+          "character": "四",
+          "romaji": "yon",
+          "instruction": "रोमाजी टाइप करें (yon या shi)"
+        }
+      ]
+    },
+    {
+      "character": "五 (ご)",
+      "romanization": "go",
+      "hindi": "पाँच (5)",
+      "example": "五つ (itsutsu)",
+      "exampleHindi": "पाँच चीज़ें",
+      "exercises": [
+        {
+          "type": "multiple_choice_visual",
+          "question": "यह संख्या क्या है?",
+          "character": "五",
+          "options": ["तीन (3)", "चार (4)", "पाँच (5)", "छह (6)"],
+          "correct_answer": 2,
+          "explanation": "यह 'पाँच' (5) है। जापानी में 'ご' (go) कहते हैं।"
+        },
+        {
+          "type": "multiple_choice_meaning",
+          "question": "'पाँच' (5) को जापानी में कैसे लिखते हैं?",
+          "options": ["三", "四", "五", "六"],
+          "correct_answer": 2,
+          "explanation": "'पाँच' (5) को जापानी में '五' लिखते हैं।"
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "___つ",
+          "meaning": "पाँच चीज़ें (itsutsu)",
+          "options": ["三", "四", "五", "六"],
+          "correct_answer": 2,
+          "explanation": "五つ (itsutsu) का अर्थ 'पाँच चीज़ें' होता है।"
+        },
+        {
+          "type": "select_character",
+          "word": "五つ",
+          "target_character": "五",
+          "instruction": "'पाँच' संख्या को शब्द में चुनें"
+        },
+        {
+          "type": "writing_keyboard",
+          "character": "五",
+          "romaji": "go",
+          "instruction": "रोमाजी टाइप करें"
+        }
+      ]
+    },
+    {
+      "character": "六 (ろく)",
+      "romanization": "roku",
+      "hindi": "छह (6)",
+      "example": "六つ (muttsu)",
+      "exampleHindi": "छह चीज़ें",
+      "exercises": [
+        {
+          "type": "multiple_choice_visual",
+          "question": "यह संख्या क्या है?",
+          "character": "六",
+          "options": ["चार (4)", "पाँच (5)", "छह (6)", "सात (7)"],
+          "correct_answer": 2,
+          "explanation": "यह 'छह' (6) है। जापानी में 'ろく' (roku) कहते हैं।"
+        },
+        {
+          "type": "multiple_choice_meaning",
+          "question": "'छह' (6) को जापानी में कैसे लिखते हैं?",
+          "options": ["四", "五", "六", "七"],
+          "correct_answer": 2,
+          "explanation": "'छह' (6) को जापानी में '六' लिखते हैं।"
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "___つ",
+          "meaning": "छह चीज़ें (muttsu)",
+          "options": ["四", "五", "六", "七"],
+          "correct_answer": 2,
+          "explanation": "六つ (muttsu) का अर्थ 'छह चीज़ें' होता है।"
+        },
+        {
+          "type": "select_character",
+          "word": "六つ",
+          "target_character": "六",
+          "instruction": "'छह' संख्या को शब्द में चुनें"
+        },
+        {
+          "type": "writing_keyboard",
+          "character": "六",
+          "romaji": "roku",
+          "instruction": "रोमाजी टाइप करें"
+        }
+      ]
+    },
+    {
+      "character": "七 (しち/なな)",
+      "romanization": "shichi/nana",
+      "hindi": "सात (7)",
+      "example": "七つ (nanatsu)",
+      "exampleHindi": "सात चीज़ें",
+      "exercises": [
+        {
+          "type": "multiple_choice_visual",
+          "question": "यह संख्या क्या है?",
+          "character": "七",
+          "options": ["पाँच (5)", "छह (6)", "सात (7)", "आठ (8)"],
+          "correct_answer": 2,
+          "explanation": "यह 'सात' (7) है। जापानी में 'しち' (shichi) या 'なな' (nana) कहते हैं।"
+        },
+        {
+          "type": "multiple_choice_meaning",
+          "question": "'सात' (7) को जापानी में कैसे लिखते हैं?",
+          "options": ["五", "六", "七", "八"],
+          "correct_answer": 2,
+          "explanation": "'सात' (7) को जापानी में '七' लिखते हैं।"
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "___つ",
+          "meaning": "सात चीज़ें (nanatsu)",
+          "options": ["五", "六", "七", "八"],
+          "correct_answer": 2,
+          "explanation": "七つ (nanatsu) का अर्थ 'सात चीज़ें' होता है।"
+        },
+        {
+          "type": "select_character",
+          "word": "七つ",
+          "target_character": "七",
+          "instruction": "'सात' संख्या को शब्द में चुनें"
+        },
+        {
+          "type": "writing_keyboard",
+          "character": "七",
+          "romaji": "nana",
+          "instruction": "रोमाजी टाइप करें (nana या shichi)"
+        }
+      ]
+    },
+    {
+      "character": "八 (はち)",
+      "romanization": "hachi",
+      "hindi": "आठ (8)",
+      "example": "八つ (yattsu)",
+      "exampleHindi": "आठ चीज़ें",
+      "exercises": [
+        {
+          "type": "multiple_choice_visual",
+          "question": "यह संख्या क्या है?",
+          "character": "八",
+          "options": ["छह (6)", "सात (7)", "आठ (8)", "नौ (9)"],
+          "correct_answer": 2,
+          "explanation": "यह 'आठ' (8) है। जापानी में 'はち' (hachi) कहते हैं।"
+        },
+        {
+          "type": "multiple_choice_meaning",
+          "question": "'आठ' (8) को जापानी में कैसे लिखते हैं?",
+          "options": ["六", "七", "八", "九"],
+          "correct_answer": 2,
+          "explanation": "'आठ' (8) को जापानी में '八' लिखते हैं।"
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "___つ",
+          "meaning": "आठ चीज़ें (yattsu)",
+          "options": ["六", "七", "八", "九"],
+          "correct_answer": 2,
+          "explanation": "八つ (yattsu) का अर्थ 'आठ चीज़ें' होता है।"
+        },
+        {
+          "type": "select_character",
+          "word": "八つ",
+          "target_character": "八",
+          "instruction": "'आठ' संख्या को शब्द में चुनें"
+        },
+        {
+          "type": "writing_keyboard",
+          "character": "八",
+          "romaji": "hachi",
+          "instruction": "रोमाजी टाइप करें"
+        }
+      ]
+    },
+    {
+      "character": "九 (きゅう/く)",
+      "romanization": "kyuu/ku",
+      "hindi": "नौ (9)",
+      "example": "九つ (kokonotsu)",
+      "exampleHindi": "नौ चीज़ें",
+      "exercises": [
+        {
+          "type": "multiple_choice_visual",
+          "question": "यह संख्या क्या है?",
+          "character": "九",
+          "options": ["सात (7)", "आठ (8)", "नौ (9)", "दस (10)"],
+          "correct_answer": 2,
+          "explanation": "यह 'नौ' (9) है। जापानी में 'きゅう' (kyuu) या 'く' (ku) कहते हैं।"
+        },
+        {
+          "type": "multiple_choice_meaning",
+          "question": "'नौ' (9) को जापानी में कैसे लिखते हैं?",
+          "options": ["七", "八", "九", "十"],
+          "correct_answer": 2,
+          "explanation": "'नौ' (9) को जापानी में '九' लिखते हैं।"
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "___つ",
+          "meaning": "नौ चीज़ें (kokonotsu)",
+          "options": ["七", "八", "九", "十"],
+          "correct_answer": 2,
+          "explanation": "九つ (kokonotsu) का अर्थ 'नौ चीज़ें' होता है।"
+        },
+        {
+          "type": "select_character",
+          "word": "九つ",
+          "target_character": "九",
+          "instruction": "'नौ' संख्या को शब्द में चुनें"
+        },
+        {
+          "type": "writing_keyboard",
+          "character": "九",
+          "romaji": "kyuu",
+          "instruction": "रोमाजी टाइप करें (kyuu या ku)"
+        }
+      ]
+    },
+    {
+      "character": "十 (じゅう)",
+      "romanization": "juu",
+      "hindi": "दस (10)",
+      "example": "十 (juu)",
+      "exampleHindi": "दस",
+      "exercises": [
+        {
+          "type": "multiple_choice_visual",
+          "question": "यह संख्या क्या है?",
+          "character": "十",
+          "options": ["आठ (8)", "नौ (9)", "दस (10)", "ग्यारह (11)"],
+          "correct_answer": 2,
+          "explanation": "यह 'दस' (10) है। जापानी में 'じゅう' (juu) कहते हैं।"
+        },
+        {
+          "type": "multiple_choice_meaning",
+          "question": "'दस' (10) को जापानी में कैसे लिखते हैं?",
+          "options": ["八", "九", "十", "十一"],
+          "correct_answer": 2,
+          "explanation": "'दस' (10) को जापानी में '十' लिखते हैं।"
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "___",
+          "meaning": "दस (juu)",
+          "options": ["八", "九", "十", "十一"],
+          "correct_answer": 2,
+          "explanation": "十 (juu) का अर्थ 'दस' होता है।"
+        },
+        {
+          "type": "select_character",
+          "word": "十",
+          "target_character": "十",
+          "instruction": "'दस' संख्या को चुनें"
+        },
+        {
+          "type": "writing_keyboard",
+          "character": "十",
+          "romaji": "juu",
+          "instruction": "रोमाजी टाइप करें"
+        },
+        {
+          "type": "matching",
+          "instruction": "सही जोड़े बनाएं:",
+          "pairs": [
+            {"left": "一", "right": "एक (1)"},
+            {"left": "二", "right": "दो (2)"},
+            {"left": "三", "right": "तीन (3)"}
+          ]
+        }
+      ]
+    }
+  ]
+}
+

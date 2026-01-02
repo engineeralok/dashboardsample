@@ -1,0 +1,59 @@
+{
+  "id": "beginner_katakana_flashcards",
+  "category": "katakana",
+  "level": "beginner",
+  "title": "काताकाना फ्लैशकार्ड (Katakana Flashcards)",
+  "cards": [
+    {
+      "front": "ア",
+      "back": "अ (a)",
+      "romaji": "a"
+    },
+    {
+      "front": "イ",
+      "back": "इ (i)",
+      "romaji": "i"
+    },
+    {
+      "front": "ウ",
+      "back": "उ (u)",
+      "romaji": "u"
+    },
+    {
+      "front": "エ",
+      "back": "ए (e)",
+      "romaji": "e"
+    },
+    {
+      "front": "オ",
+      "back": "ओ (o)",
+      "romaji": "o"
+    },
+    {
+      "front": "カ",
+      "back": "क (ka)",
+      "romaji": "ka"
+    },
+    {
+      "front": "キ",
+      "back": "कि (ki)",
+      "romaji": "ki"
+    },
+    {
+      "front": "ク",
+      "back": "कु (ku)",
+      "romaji": "ku"
+    },
+    {
+      "front": "ケ",
+      "back": "के (ke)",
+      "romaji": "ke"
+    },
+    {
+      "front": "コ",
+      "back": "को (ko)",
+      "romaji": "ko"
+    }
+  ]
+}
+

@@ -1,0 +1,51 @@
+{
+  "id": "beginner_katakana_quiz",
+  "category": "katakana",
+  "level": "beginner",
+  "title": "काताकाना क्विज़ (Katakana Quiz)",
+  "questions": [
+    {
+      "question": "यह अक्षर क्या है: ア",
+      "options": ["a (अ)", "i (इ)", "u (उ)", "e (ए)"],
+      "correct_answer": 0,
+      "explanation": "ア का उच्चारण 'a' (अ) होता है।"
+    },
+    {
+      "question": "यह अक्षर क्या है: イ",
+      "options": ["a (अ)", "i (इ)", "u (उ)", "e (ए)"],
+      "correct_answer": 1,
+      "explanation": "イ का उच्चारण 'i' (इ) होता है।"
+    },
+    {
+      "question": "यह अक्षर क्या है: ウ",
+      "options": ["u (उ)", "e (ए)", "o (ओ)", "a (अ)"],
+      "correct_answer": 0,
+      "explanation": "ウ का उच्चारण 'u' (उ) होता है।"
+    },
+    {
+      "question": "'ka' (क) को काताकाना में कैसे लिखते हैं?",
+      "options": ["カ", "キ", "ク", "ケ"],
+      "correct_answer": 0,
+      "explanation": "カ का उच्चारण 'ka' (क) होता है।"
+    },
+    {
+      "question": "'ki' (कि) को काताकाना में कैसे लिखते हैं?",
+      "options": ["カ", "キ", "ク", "ケ"],
+      "correct_answer": 1,
+      "explanation": "キ का उच्चारण 'ki' (कि) होता है।"
+    },
+    {
+      "question": "यह अक्षर क्या है: コ",
+      "options": ["ka (क)", "ki (कि)", "ku (कु)", "ko (को)"],
+      "correct_answer": 3,
+      "explanation": "コ का उच्चारण 'ko' (को) होता है।"
+    },
+    {
+      "question": "'coffee' को जापानी में क्या कहते हैं?",
+      "options": ["コーヒー (koohii)", "ケーキ (keeki)", "オレンジ (orenji)", "カメラ (kamera)"],
+      "correct_answer": 0,
+      "explanation": "コーヒー (koohii) का अर्थ कॉफी होता है।"
+    }
+  ]
+}
+

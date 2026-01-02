@@ -1,0 +1,59 @@
+{
+  "id": "beginner_numbers_flashcards",
+  "category": "numbers",
+  "level": "beginner",
+  "title": "संख्या फ्लैशकार्ड (Numbers Flashcards)",
+  "cards": [
+    {
+      "front": "一 (いち)",
+      "back": "एक (1)",
+      "romaji": "ichi"
+    },
+    {
+      "front": "二 (に)",
+      "back": "दो (2)",
+      "romaji": "ni"
+    },
+    {
+      "front": "三 (さん)",
+      "back": "तीन (3)",
+      "romaji": "san"
+    },
+    {
+      "front": "四 (よん)",
+      "back": "चार (4)",
+      "romaji": "yon"
+    },
+    {
+      "front": "五 (ご)",
+      "back": "पाँच (5)",
+      "romaji": "go"
+    },
+    {
+      "front": "六 (ろく)",
+      "back": "छह (6)",
+      "romaji": "roku"
+    },
+    {
+      "front": "七 (なな)",
+      "back": "सात (7)",
+      "romaji": "nana"
+    },
+    {
+      "front": "八 (はち)",
+      "back": "आठ (8)",
+      "romaji": "hachi"
+    },
+    {
+      "front": "九 (きゅう)",
+      "back": "नौ (9)",
+      "romaji": "kyuu"
+    },
+    {
+      "front": "十 (じゅう)",
+      "back": "दस (10)",
+      "romaji": "juu"
+    }
+  ]
+}
+

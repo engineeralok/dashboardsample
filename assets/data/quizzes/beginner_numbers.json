@@ -1,0 +1,45 @@
+{
+  "id": "beginner_numbers_quiz",
+  "category": "numbers",
+  "level": "beginner",
+  "title": "संख्या क्विज़ (Numbers Quiz)",
+  "questions": [
+    {
+      "question": "'एक' को जापानी में क्या कहते हैं?",
+      "options": ["いち (ichi)", "に (ni)", "さん (san)", "し (shi)"],
+      "correct_answer": 0,
+      "explanation": "एक को जापानी में いち (ichi) कहते हैं।"
+    },
+    {
+      "question": "'तीन' को जापानी में क्या कहते हैं?",
+      "options": ["いち (ichi)", "に (ni)", "さん (san)", "よん (yon)"],
+      "correct_answer": 2,
+      "explanation": "तीन को जापानी में さん (san) कहते हैं।"
+    },
+    {
+      "question": "'पाँच' को जापानी में क्या कहते हैं?",
+      "options": ["ご (go)", "ろく (roku)", "なな (nana)", "はち (hachi)"],
+      "correct_answer": 0,
+      "explanation": "पाँच को जापानी में ご (go) कहते हैं।"
+    },
+    {
+      "question": "じゅう (juu) का मतलब क्या है?",
+      "options": ["आठ (8)", "नौ (9)", "दस (10)", "ग्यारह (11)"],
+      "correct_answer": 2,
+      "explanation": "じゅう (juu) का अर्थ दस (10) होता है।"
+    },
+    {
+      "question": "'सात' के लिए कौन सा सही है?",
+      "options": ["ろく (roku)", "しち/なな (shichi/nana)", "はち (hachi)", "きゅう (kyuu)"],
+      "correct_answer": 1,
+      "explanation": "सात को जापानी में しち (shichi) या なな (nana) कहते हैं।"
+    },
+    {
+      "question": "に (ni) का मतलब क्या है?",
+      "options": ["एक (1)", "दो (2)", "तीन (3)", "चार (4)"],
+      "correct_answer": 1,
+      "explanation": "に (ni) का अर्थ दो (2) होता है।"
+    }
+  ]
+}
+

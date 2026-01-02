@@ -1,0 +1,2038 @@
+{
+  "id": "beginner_hiragana",
+  "level": "beginner",
+  "category": "hiragana",
+  "title_hindi": "हीरागाना स्वर और व्यंजन (Hiragana Vowels & Consonants)",
+  "title_japanese": "ひらがな 母音と子音",
+  "description": "जापानी भाषा की बुनियादी लिपि हीरागाना सीखें। इसमें 5 स्वर और बुनियादी व्यंजन शामिल हैं।",
+  "content": [
+    {
+      "character": "あ",
+      "romanization": "a",
+      "hindi": "अ (a)",
+      "example": "あさ (asa)",
+      "exampleHindi": "सुबह (subah)",
+      "exercises": [
+        {
+          "type": "multiple_choice_visual",
+          "question": "यह अक्षर क्या है?",
+          "character": "あ",
+          "options": ["a (अ)", "i (इ)", "u (उ)", "e (ए)"],
+          "correct_answer": 0,
+          "explanation": "यह 'a' (अ) है। यह हीरागाना का पहला स्वर है।"
+        },
+        {
+          "type": "multiple_choice_meaning",
+          "question": "'a' (अ) को हीरागाना में कैसे लिखते हैं?",
+          "options": ["あ", "い", "う", "え"],
+          "correct_answer": 0,
+          "explanation": "'a' (अ) को हीरागाना में 'あ' लिखते हैं।"
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "___さ",
+          "meaning": "सुबह (asa)",
+          "options": ["あ", "い", "う", "え"],
+          "correct_answer": 0,
+          "explanation": "あさ (asa) का अर्थ 'सुबह' होता है।"
+        },
+        {
+          "type": "select_character",
+          "word": "あさ",
+          "target_character": "あ",
+          "instruction": "'a' अक्षर को शब्द में चुनें"
+        },
+        {
+          "type": "writing_keyboard",
+          "character": "あ",
+          "romaji": "a",
+          "instruction": "रोमाजी टाइप करें"
+        }
+      ]
+    },
+    {
+      "character": "い",
+      "romanization": "i",
+      "hindi": "इ (i)",
+      "example": "いえ (ie)",
+      "exampleHindi": "घर (ghar)",
+      "exercises": [
+        {
+          "type": "multiple_choice_visual",
+          "question": "यह अक्षर क्या है?",
+          "character": "い",
+          "options": ["a (अ)", "i (इ)", "u (उ)", "e (ए)"],
+          "correct_answer": 1,
+          "explanation": "यह 'i' (इ) है। यह हीरागाना का दूसरा स्वर है।"
+        },
+        {
+          "type": "multiple_choice_meaning",
+          "question": "'i' (इ) को हीरागाना में कैसे लिखते हैं?",
+          "options": ["あ", "い", "う", "え"],
+          "correct_answer": 1,
+          "explanation": "'i' (इ) को हीरागाना में 'い' लिखते हैं।"
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "___え",
+          "meaning": "घर (ie)",
+          "options": ["あ", "い", "う", "お"],
+          "correct_answer": 1,
+          "explanation": "いえ (ie) का अर्थ 'घर' होता है।"
+        },
+        {
+          "type": "select_character",
+          "word": "いえ",
+          "target_character": "い",
+          "instruction": "'i' अक्षर को शब्द में चुनें"
+        },
+        {
+          "type": "writing_keyboard",
+          "character": "い",
+          "romaji": "i",
+          "instruction": "रोमाजी टाइप करें"
+        }
+      ]
+    },
+    {
+      "character": "う",
+      "romanization": "u",
+      "hindi": "उ (u)",
+      "example": "うみ (umi)",
+      "exampleHindi": "समुद्र (samudra)",
+      "exercises": [
+        {
+          "type": "multiple_choice_visual",
+          "question": "यह अक्षर क्या है?",
+          "character": "う",
+          "options": ["u (उ)", "e (ए)", "o (ओ)", "a (अ)"],
+          "correct_answer": 0,
+          "explanation": "यह 'u' (उ) है। यह हीरागाना का तीसरा स्वर है।"
+        },
+        {
+          "type": "multiple_choice_meaning",
+          "question": "'u' (उ) को हीरागाना में कैसे लिखते हैं?",
+          "options": ["あ", "い", "う", "え"],
+          "correct_answer": 2,
+          "explanation": "'u' (उ) को हीरागाना में 'う' लिखते हैं।"
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "___み",
+          "meaning": "समुद्र (umi)",
+          "options": ["あ", "い", "う", "え"],
+          "correct_answer": 2,
+          "explanation": "うみ (umi) का अर्थ 'समुद्र' होता है।"
+        },
+        {
+          "type": "select_character",
+          "word": "うみ",
+          "target_character": "う",
+          "instruction": "'u' अक्षर को शब्द में चुनें"
+        },
+        {
+          "type": "writing_keyboard",
+          "character": "う",
+          "romaji": "u",
+          "instruction": "रोमाजी टाइप करें"
+        }
+      ]
+    },
+    {
+      "character": "え",
+      "romanization": "e",
+      "hindi": "ए (e)",
+      "example": "えき (eki)",
+      "exampleHindi": "स्टेशन (station)",
+      "exercises": [
+        {
+          "type": "multiple_choice_visual",
+          "question": "यह अक्षर क्या है?",
+          "character": "え",
+          "options": ["i (इ)", "u (उ)", "e (ए)", "o (ओ)"],
+          "correct_answer": 2,
+          "explanation": "यह 'e' (ए) है। यह हीरागाना का चौथा स्वर है।"
+        },
+        {
+          "type": "multiple_choice_meaning",
+          "question": "'e' (ए) को हीरागाना में कैसे लिखते हैं?",
+          "options": ["あ", "い", "う", "え"],
+          "correct_answer": 3,
+          "explanation": "'e' (ए) को हीरागाना में 'え' लिखते हैं।"
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "___き",
+          "meaning": "स्टेशन (eki)",
+          "options": ["あ", "い", "う", "え"],
+          "correct_answer": 3,
+          "explanation": "えき (eki) का अर्थ 'स्टेशन' होता है।"
+        },
+        {
+          "type": "select_character",
+          "word": "えき",
+          "target_character": "え",
+          "instruction": "'e' अक्षर को शब्द में चुनें"
+        },
+        {
+          "type": "writing_keyboard",
+          "character": "え",
+          "romaji": "e",
+          "instruction": "रोमाजी टाइप करें"
+        }
+      ]
+    },
+    {
+      "character": "お",
+      "romanization": "o",
+      "hindi": "ओ (o)",
+      "example": "おんがく (ongaku)",
+      "exampleHindi": "संगीत (sangeet)",
+      "exercises": [
+        {
+          "type": "multiple_choice_visual",
+          "question": "यह अक्षर क्या है?",
+          "character": "お",
+          "options": ["a (अ)", "u (उ)", "e (ए)", "o (ओ)"],
+          "correct_answer": 3,
+          "explanation": "यह 'o' (ओ) है। यह हीरागाना का पांचवां स्वर है।"
+        },
+        {
+          "type": "multiple_choice_meaning",
+          "question": "'o' (ओ) को हीरागाना में कैसे लिखते हैं?",
+          "options": ["あ", "う", "え", "お"],
+          "correct_answer": 3,
+          "explanation": "'o' (ओ) को हीरागाना में 'お' लिखते हैं।"
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "___んがく",
+          "meaning": "संगीत (ongaku)",
+          "options": ["あ", "い", "う", "お"],
+          "correct_answer": 3,
+          "explanation": "おんがく (ongaku) का अर्थ 'संगीत' होता है।"
+        },
+        {
+          "type": "select_character",
+          "word": "おんがく",
+          "target_character": "お",
+          "instruction": "'o' अक्षर को शब्द में चुनें"
+        },
+        {
+          "type": "writing_keyboard",
+          "character": "お",
+          "romaji": "o",
+          "instruction": "रोमाजी टाइप करें"
+        }
+      ]
+    },
+    {
+      "character": "か",
+      "romanization": "ka",
+      "hindi": "क (ka)",
+      "example": "かぜ (kaze)",
+      "exampleHindi": "हवा (hawa)",
+      "exercises": [
+        {
+          "type": "multiple_choice_visual",
+          "question": "यह अक्षर क्या है?",
+          "character": "か",
+          "options": ["ka (क)", "ki (कि)", "ku (कु)", "ke (के)"],
+          "correct_answer": 0,
+          "explanation": "यह 'ka' (क) है। यह हीरागाना का 'क' अक्षर है।"
+        },
+        {
+          "type": "multiple_choice_meaning",
+          "question": "'ka' (क) को हीरागाना में कैसे लिखते हैं?",
+          "options": ["か", "き", "く", "け"],
+          "correct_answer": 0,
+          "explanation": "'ka' (क) को हीरागाना में 'か' लिखते हैं।"
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "___ぜ",
+          "meaning": "हवा (kaze)",
+          "options": ["か", "き", "く", "け"],
+          "correct_answer": 0,
+          "explanation": "かぜ (kaze) का अर्थ 'हवा' होता है।"
+        },
+        {
+          "type": "select_character",
+          "word": "かぜ",
+          "target_character": "か",
+          "instruction": "'ka' अक्षर को शब्द में चुनें"
+        },
+        {
+          "type": "writing_keyboard",
+          "character": "か",
+          "romaji": "ka",
+          "instruction": "रोमाजी टाइप करें"
+        },
+        {
+          "type": "matching",
+          "instruction": "सही जोड़े बनाएं:",
+          "pairs": [
+            {"left": "か", "right": "ka (क)"},
+            {"left": "き", "right": "ki (कि)"},
+            {"left": "く", "right": "ku (कु)"}
+          ]
+        }
+      ]
+    },
+    {
+      "character": "き",
+      "romanization": "ki",
+      "hindi": "कि (ki)",
+      "example": "きもの (kimono)",
+      "exampleHindi": "किमोनो (traditional dress)",
+      "exercises": [
+        {
+          "type": "multiple_choice_visual",
+          "question": "यह अक्षर क्या है?",
+          "character": "き",
+          "options": ["ka (क)", "ki (कि)", "ku (कु)", "ke (के)"],
+          "correct_answer": 1,
+          "explanation": "यह 'ki' (कि) है।"
+        },
+        {
+          "type": "multiple_choice_meaning",
+          "question": "'ki' (कि) को हीरागाना में कैसे लिखते हैं?",
+          "options": ["か", "き", "く", "け"],
+          "correct_answer": 1,
+          "explanation": "'ki' (कि) को हीरागाना में 'き' लिखते हैं।"
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "___もの",
+          "meaning": "किमोनो (kimono)",
+          "options": ["か", "き", "く", "け"],
+          "correct_answer": 1,
+          "explanation": "きもの (kimono) जापानी पारंपरिक पोशाक है।"
+        },
+        {
+          "type": "select_character",
+          "word": "きもの",
+          "target_character": "き",
+          "instruction": "'ki' अक्षर को शब्द में चुनें"
+        },
+        {
+          "type": "writing_keyboard",
+          "character": "き",
+          "romaji": "ki",
+          "instruction": "रोमाजी टाइप करें"
+        }
+      ]
+    },
+    {
+      "character": "く",
+      "romanization": "ku",
+      "hindi": "कु (ku)",
+      "example": "くつ (kutsu)",
+      "exampleHindi": "जूते (joote)",
+      "exercises": [
+        {
+          "type": "multiple_choice_visual",
+          "question": "यह अक्षर क्या है?",
+          "character": "く",
+          "options": ["ka (क)", "ki (कि)", "ku (कु)", "ke (के)"],
+          "correct_answer": 2,
+          "explanation": "यह 'ku' (कु) है।"
+        },
+        {
+          "type": "multiple_choice_meaning",
+          "question": "'ku' (कु) को हीरागाना में कैसे लिखते हैं?",
+          "options": ["か", "き", "く", "け"],
+          "correct_answer": 2,
+          "explanation": "'ku' (कु) को हीरागाना में 'く' लिखते हैं।"
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "___つ",
+          "meaning": "जूते (kutsu)",
+          "options": ["か", "き", "く", "け"],
+          "correct_answer": 2,
+          "explanation": "くつ (kutsu) का अर्थ 'जूते' होता है।"
+        },
+        {
+          "type": "select_character",
+          "word": "くつ",
+          "target_character": "く",
+          "instruction": "'ku' अक्षर को शब्द में चुनें"
+        },
+        {
+          "type": "writing_keyboard",
+          "character": "く",
+          "romaji": "ku",
+          "instruction": "रोमाजी टाइप करें"
+        }
+      ]
+    },
+    {
+      "character": "け",
+      "romanization": "ke",
+      "hindi": "के (ke)",
+      "example": "けしき (keshiki)",
+      "exampleHindi": "दृश्य (drishya)",
+      "exercises": [
+        {
+          "type": "multiple_choice_visual",
+          "question": "यह अक्षर क्या है?",
+          "character": "け",
+          "options": ["ka (क)", "ki (कि)", "ku (कु)", "ke (के)"],
+          "correct_answer": 3,
+          "explanation": "यह 'ke' (के) है।"
+        },
+        {
+          "type": "multiple_choice_meaning",
+          "question": "'ke' (के) को हीरागाना में कैसे लिखते हैं?",
+          "options": ["か", "き", "く", "け"],
+          "correct_answer": 3,
+          "explanation": "'ke' (के) को हीरागाना में 'け' लिखते हैं।"
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "___しき",
+          "meaning": "दृश्य (keshiki)",
+          "options": ["か", "き", "く", "け"],
+          "correct_answer": 3,
+          "explanation": "けしき (keshiki) का अर्थ 'दृश्य' होता है।"
+        },
+        {
+          "type": "select_character",
+          "word": "けしき",
+          "target_character": "け",
+          "instruction": "'ke' अक्षर को शब्द में चुनें"
+        },
+        {
+          "type": "writing_keyboard",
+          "character": "け",
+          "romaji": "ke",
+          "instruction": "रोमाजी टाइप करें"
+        }
+      ]
+    },
+    {
+      "character": "こ",
+      "romanization": "ko",
+      "hindi": "को (ko)",
+      "example": "こども (kodomo)",
+      "exampleHindi": "बच्चे (bachche)",
+      "exercises": [
+        {
+          "type": "multiple_choice_visual",
+          "question": "यह अक्षर क्या है?",
+          "character": "こ",
+          "options": ["ka (क)", "ki (कि)", "ku (कु)", "ko (को)"],
+          "correct_answer": 3,
+          "explanation": "यह 'ko' (को) है।"
+        },
+        {
+          "type": "multiple_choice_meaning",
+          "question": "'ko' (को) को हीरागाना में कैसे लिखते हैं?",
+          "options": ["か", "き", "く", "こ"],
+          "correct_answer": 3,
+          "explanation": "'ko' (को) को हीरागाना में 'こ' लिखते हैं।"
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "___ども",
+          "meaning": "बच्चे (kodomo)",
+          "options": ["か", "き", "く", "こ"],
+          "correct_answer": 3,
+          "explanation": "こども (kodomo) का अर्थ 'बच्चे' होता है।"
+        },
+        {
+          "type": "select_character",
+          "word": "こども",
+          "target_character": "こ",
+          "instruction": "'ko' अक्षर को शब्द में चुनें"
+        },
+        {
+          "type": "writing_keyboard",
+          "character": "こ",
+          "romaji": "ko",
+          "instruction": "रोमाजी टाइप करें"
+        },
+        {
+          "type": "matching",
+          "instruction": "सही जोड़े बनाएं:",
+          "pairs": [
+            {"left": "あ", "right": "a (अ)"},
+            {"left": "い", "right": "i (इ)"},
+            {"left": "う", "right": "u (उ)"}
+          ]
+        }
+      ]
+    },
+    {
+      "character": "さ",
+      "romanization": "sa",
+      "hindi": "स (sa)",
+      "example": "さくら (sakura)",
+      "exampleHindi": "चेरी (cherry)",
+      "exercises": [
+        {
+          "type": "multiple_choice_visual",
+          "question": "यह अक्षर क्या है?",
+          "character": "さ",
+          "options": ["sa (स)", "shi (शि)", "su (सु)", "se (से)"],
+          "correct_answer": 0,
+          "explanation": "यह 'sa' (स) है।"
+        },
+        {
+          "type": "multiple_choice_meaning",
+          "question": "'sa' (स) को हीरागाना में कैसे लिखते हैं?",
+          "options": ["さ", "し", "す", "せ"],
+          "correct_answer": 0,
+          "explanation": "'sa' (स) को हीरागाना में 'さ' लिखते हैं।"
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "___くら",
+          "meaning": "चेरी (sakura)",
+          "options": ["さ", "し", "す", "せ"],
+          "correct_answer": 0,
+          "explanation": "さくら (sakura) का अर्थ 'चेरी' होता है।"
+        },
+        {
+          "type": "select_character",
+          "word": "さくら",
+          "target_character": "さ",
+          "instruction": "'sa' अक्षर को शब्द में चुनें"
+        },
+        {
+          "type": "writing_keyboard",
+          "character": "さ",
+          "romaji": "sa",
+          "instruction": "रोमाजी टाइप करें"
+        }
+      ]
+    },
+    {
+      "character": "し",
+      "romanization": "shi",
+      "hindi": "शि (shi)",
+      "example": "しろ (shiro)",
+      "exampleHindi": "सफेद (safed)",
+      "exercises": [
+        {
+          "type": "multiple_choice_visual",
+          "question": "यह अक्षर क्या है?",
+          "character": "し",
+          "options": ["sa (स)", "shi (शि)", "su (सु)", "se (से)"],
+          "correct_answer": 1,
+          "explanation": "यह 'shi' (शि) है।"
+        },
+        {
+          "type": "multiple_choice_meaning",
+          "question": "'shi' (शि) को हीरागाना में कैसे लिखते हैं?",
+          "options": ["さ", "し", "す", "せ"],
+          "correct_answer": 1,
+          "explanation": "'shi' (शि) को हीरागाना में 'し' लिखते हैं।"
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "___ろ",
+          "meaning": "सफेद (shiro)",
+          "options": ["さ", "し", "す", "せ"],
+          "correct_answer": 1,
+          "explanation": "しろ (shiro) का अर्थ 'सफेद' होता है।"
+        },
+        {
+          "type": "select_character",
+          "word": "しろ",
+          "target_character": "し",
+          "instruction": "'shi' अक्षर को शब्द में चुनें"
+        },
+        {
+          "type": "writing_keyboard",
+          "character": "し",
+          "romaji": "shi",
+          "instruction": "रोमाजी टाइप करें"
+        }
+      ]
+    },
+    {
+      "character": "す",
+      "romanization": "su",
+      "hindi": "सु (su)",
+      "example": "すし (sushi)",
+      "exampleHindi": "सुशी (sushi)",
+      "exercises": [
+        {
+          "type": "multiple_choice_visual",
+          "question": "यह अक्षर क्या है?",
+          "character": "す",
+          "options": ["sa (स)", "shi (शि)", "su (सु)", "se (से)"],
+          "correct_answer": 2,
+          "explanation": "यह 'su' (सु) है।"
+        },
+        {
+          "type": "multiple_choice_meaning",
+          "question": "'su' (सु) को हीरागाना में कैसे लिखते हैं?",
+          "options": ["さ", "し", "す", "せ"],
+          "correct_answer": 2,
+          "explanation": "'su' (सु) को हीरागाना में 'す' लिखते हैं।"
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "___し",
+          "meaning": "सुशी (sushi)",
+          "options": ["さ", "し", "す", "せ"],
+          "correct_answer": 2,
+          "explanation": "すし (sushi) जापानी व्यंजन है।"
+        },
+        {
+          "type": "select_character",
+          "word": "すし",
+          "target_character": "す",
+          "instruction": "'su' अक्षर को शब्द में चुनें"
+        },
+        {
+          "type": "writing_keyboard",
+          "character": "す",
+          "romaji": "su",
+          "instruction": "रोमाजी टाइप करें"
+        }
+      ]
+    },
+    {
+      "character": "せ",
+      "romanization": "se",
+      "hindi": "से (se)",
+      "example": "せんせい (sensei)",
+      "exampleHindi": "शिक्षक (shikshak)",
+      "exercises": [
+        {
+          "type": "multiple_choice_visual",
+          "question": "यह अक्षर क्या है?",
+          "character": "せ",
+          "options": ["sa (स)", "shi (शि)", "su (सु)", "se (से)"],
+          "correct_answer": 3,
+          "explanation": "यह 'se' (से) है।"
+        },
+        {
+          "type": "multiple_choice_meaning",
+          "question": "'se' (से) को हीरागाना में कैसे लिखते हैं?",
+          "options": ["さ", "し", "す", "せ"],
+          "correct_answer": 3,
+          "explanation": "'se' (से) को हीरागाना में 'せ' लिखते हैं।"
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "___んせい",
+          "meaning": "शिक्षक (sensei)",
+          "options": ["さ", "し", "す", "せ"],
+          "correct_answer": 3,
+          "explanation": "せんせい (sensei) का अर्थ 'शिक्षक' होता है।"
+        },
+        {
+          "type": "select_character",
+          "word": "せんせい",
+          "target_character": "せ",
+          "instruction": "'se' अक्षर को शब्द में चुनें"
+        },
+        {
+          "type": "writing_keyboard",
+          "character": "せ",
+          "romaji": "se",
+          "instruction": "रोमाजी टाइप करें"
+        }
+      ]
+    },
+    {
+      "character": "そ",
+      "romanization": "so",
+      "hindi": "सो (so)",
+      "example": "そら (sora)",
+      "exampleHindi": "आसमान (aasman)",
+      "exercises": [
+        {
+          "type": "multiple_choice_visual",
+          "question": "यह अक्षर क्या है?",
+          "character": "そ",
+          "options": ["sa (स)", "shi (शि)", "su (सु)", "so (सो)"],
+          "correct_answer": 3,
+          "explanation": "यह 'so' (सो) है।"
+        },
+        {
+          "type": "multiple_choice_meaning",
+          "question": "'so' (सो) को हीरागाना में कैसे लिखते हैं?",
+          "options": ["さ", "し", "す", "そ"],
+          "correct_answer": 3,
+          "explanation": "'so' (सो) को हीरागाना में 'そ' लिखते हैं।"
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "___ら",
+          "meaning": "आसमान (sora)",
+          "options": ["さ", "し", "す", "そ"],
+          "correct_answer": 3,
+          "explanation": "そら (sora) का अर्थ 'आसमान' होता है।"
+        },
+        {
+          "type": "select_character",
+          "word": "そら",
+          "target_character": "そ",
+          "instruction": "'so' अक्षर को शब्द में चुनें"
+        },
+        {
+          "type": "writing_keyboard",
+          "character": "そ",
+          "romaji": "so",
+          "instruction": "रोमाजी टाइप करें"
+        }
+      ]
+    },
+    {
+      "character": "た",
+      "romanization": "ta",
+      "hindi": "त (ta)",
+      "example": "たべる (taberu)",
+      "exampleHindi": "खाना (khana)",
+      "exercises": [
+        {
+          "type": "multiple_choice_visual",
+          "question": "यह अक्षर क्या है?",
+          "character": "た",
+          "options": ["ta (त)", "chi (चि)", "tsu (त्सु)", "te (ते)"],
+          "correct_answer": 0,
+          "explanation": "यह 'ta' (त) है।"
+        },
+        {
+          "type": "multiple_choice_meaning",
+          "question": "'ta' (त) को हीरागाना में कैसे लिखते हैं?",
+          "options": ["た", "ち", "つ", "て"],
+          "correct_answer": 0,
+          "explanation": "'ta' (त) को हीरागाना में 'た' लिखते हैं।"
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "___べる",
+          "meaning": "खाना (taberu)",
+          "options": ["た", "ち", "つ", "て"],
+          "correct_answer": 0,
+          "explanation": "たべる (taberu) का अर्थ 'खाना' होता है।"
+        },
+        {
+          "type": "select_character",
+          "word": "たべる",
+          "target_character": "た",
+          "instruction": "'ta' अक्षर को शब्द में चुनें"
+        },
+        {
+          "type": "writing_keyboard",
+          "character": "た",
+          "romaji": "ta",
+          "instruction": "रोमाजी टाइप करें"
+        }
+      ]
+    },
+    {
+      "character": "ち",
+      "romanization": "chi",
+      "hindi": "चि (chi)",
+      "example": "ちち (chichi)",
+      "exampleHindi": "पिता (pita)",
+      "exercises": [
+        {
+          "type": "multiple_choice_visual",
+          "question": "यह अक्षर क्या है?",
+          "character": "ち",
+          "options": ["ta (त)", "chi (चि)", "tsu (त्सु)", "te (ते)"],
+          "correct_answer": 1,
+          "explanation": "यह 'chi' (चि) है।"
+        },
+        {
+          "type": "multiple_choice_meaning",
+          "question": "'chi' (चि) को हीरागाना में कैसे लिखते हैं?",
+          "options": ["た", "ち", "つ", "て"],
+          "correct_answer": 1,
+          "explanation": "'chi' (चि) को हीरागाना में 'ち' लिखते हैं।"
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "___ち",
+          "meaning": "पिता (chichi)",
+          "options": ["た", "ち", "つ", "て"],
+          "correct_answer": 1,
+          "explanation": "ちち (chichi) का अर्थ 'पिता' होता है।"
+        },
+        {
+          "type": "select_character",
+          "word": "ちち",
+          "target_character": "ち",
+          "instruction": "'chi' अक्षर को शब्द में चुनें"
+        },
+        {
+          "type": "writing_keyboard",
+          "character": "ち",
+          "romaji": "chi",
+          "instruction": "रोमाजी टाइप करें"
+        }
+      ]
+    },
+    {
+      "character": "つ",
+      "romanization": "tsu",
+      "hindi": "त्सु (tsu)",
+      "example": "つくえ (tsukue)",
+      "exampleHindi": "मेज़ (mej)",
+      "exercises": [
+        {
+          "type": "multiple_choice_visual",
+          "question": "यह अक्षर क्या है?",
+          "character": "つ",
+          "options": ["ta (त)", "chi (चि)", "tsu (त्सु)", "te (ते)"],
+          "correct_answer": 2,
+          "explanation": "यह 'tsu' (त्सु) है।"
+        },
+        {
+          "type": "multiple_choice_meaning",
+          "question": "'tsu' (त्सु) को हीरागाना में कैसे लिखते हैं?",
+          "options": ["た", "ち", "つ", "て"],
+          "correct_answer": 2,
+          "explanation": "'tsu' (त्सु) को हीरागाना में 'つ' लिखते हैं।"
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "___くえ",
+          "meaning": "मेज़ (tsukue)",
+          "options": ["た", "ち", "つ", "て"],
+          "correct_answer": 2,
+          "explanation": "つくえ (tsukue) का अर्थ 'मेज़' होता है।"
+        },
+        {
+          "type": "select_character",
+          "word": "つくえ",
+          "target_character": "つ",
+          "instruction": "'tsu' अक्षर को शब्द में चुनें"
+        },
+        {
+          "type": "writing_keyboard",
+          "character": "つ",
+          "romaji": "tsu",
+          "instruction": "रोमाजी टाइप करें"
+        }
+      ]
+    },
+    {
+      "character": "て",
+      "romanization": "te",
+      "hindi": "ते (te)",
+      "example": "てがみ (tegami)",
+      "exampleHindi": "चिट्ठी (chitthi)",
+      "exercises": [
+        {
+          "type": "multiple_choice_visual",
+          "question": "यह अक्षर क्या है?",
+          "character": "て",
+          "options": ["ta (त)", "chi (चि)", "tsu (त्सु)", "te (ते)"],
+          "correct_answer": 3,
+          "explanation": "यह 'te' (ते) है।"
+        },
+        {
+          "type": "multiple_choice_meaning",
+          "question": "'te' (ते) को हीरागाना में कैसे लिखते हैं?",
+          "options": ["た", "ち", "つ", "て"],
+          "correct_answer": 3,
+          "explanation": "'te' (ते) को हीरागाना में 'て' लिखते हैं।"
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "___がみ",
+          "meaning": "चिट्ठी (tegami)",
+          "options": ["た", "ち", "つ", "て"],
+          "correct_answer": 3,
+          "explanation": "てがみ (tegami) का अर्थ 'चिट्ठी' होता है।"
+        },
+        {
+          "type": "select_character",
+          "word": "てがみ",
+          "target_character": "て",
+          "instruction": "'te' अक्षर को शब्द में चुनें"
+        },
+        {
+          "type": "writing_keyboard",
+          "character": "て",
+          "romaji": "te",
+          "instruction": "रोमाजी टाइप करें"
+        }
+      ]
+    },
+    {
+      "character": "と",
+      "romanization": "to",
+      "hindi": "तो (to)",
+      "example": "とけい (tokei)",
+      "exampleHindi": "घड़ी (ghadi)",
+      "exercises": [
+        {
+          "type": "multiple_choice_visual",
+          "question": "यह अक्षर क्या है?",
+          "character": "と",
+          "options": ["ta (त)", "chi (चि)", "tsu (त्सु)", "to (तो)"],
+          "correct_answer": 3,
+          "explanation": "यह 'to' (तो) है।"
+        },
+        {
+          "type": "multiple_choice_meaning",
+          "question": "'to' (तो) को हीरागाना में कैसे लिखते हैं?",
+          "options": ["た", "ち", "つ", "と"],
+          "correct_answer": 3,
+          "explanation": "'to' (तो) को हीरागाना में 'と' लिखते हैं।"
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "___けい",
+          "meaning": "घड़ी (tokei)",
+          "options": ["た", "ち", "つ", "と"],
+          "correct_answer": 3,
+          "explanation": "とけい (tokei) का अर्थ 'घड़ी' होता है।"
+        },
+        {
+          "type": "select_character",
+          "word": "とけい",
+          "target_character": "と",
+          "instruction": "'to' अक्षर को शब्द में चुनें"
+        },
+        {
+          "type": "writing_keyboard",
+          "character": "と",
+          "romaji": "to",
+          "instruction": "रोमाजी टाइप करें"
+        }
+      ]
+    },
+    {
+      "character": "な",
+      "romanization": "na",
+      "hindi": "न (na)",
+      "example": "なまえ (namae)",
+      "exampleHindi": "नाम (naam)",
+      "exercises": [
+        {
+          "type": "multiple_choice_visual",
+          "question": "यह अक्षर क्या है?",
+          "character": "な",
+          "options": ["na (न)", "ni (नि)", "nu (नु)", "ne (ने)"],
+          "correct_answer": 0,
+          "explanation": "यह 'na' (न) है।"
+        },
+        {
+          "type": "multiple_choice_meaning",
+          "question": "'na' (न) को हीरागाना में कैसे लिखते हैं?",
+          "options": ["な", "に", "ぬ", "ね"],
+          "correct_answer": 0,
+          "explanation": "'na' (न) को हीरागाना में 'な' लिखते हैं।"
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "___まえ",
+          "meaning": "नाम (namae)",
+          "options": ["な", "に", "ぬ", "ね"],
+          "correct_answer": 0,
+          "explanation": "なまえ (namae) का अर्थ 'नाम' होता है।"
+        },
+        {
+          "type": "select_character",
+          "word": "なまえ",
+          "target_character": "な",
+          "instruction": "'na' अक्षर को शब्द में चुनें"
+        },
+        {
+          "type": "writing_keyboard",
+          "character": "な",
+          "romaji": "na",
+          "instruction": "रोमाजी टाइप करें"
+        }
+      ]
+    },
+    {
+      "character": "に",
+      "romanization": "ni",
+      "hindi": "नि (ni)",
+      "example": "にほん (nihon)",
+      "exampleHindi": "जापान (japan)",
+      "exercises": [
+        {
+          "type": "multiple_choice_visual",
+          "question": "यह अक्षर क्या है?",
+          "character": "に",
+          "options": ["na (न)", "ni (नि)", "nu (नु)", "ne (ने)"],
+          "correct_answer": 1,
+          "explanation": "यह 'ni' (नि) है।"
+        },
+        {
+          "type": "multiple_choice_meaning",
+          "question": "'ni' (नि) को हीरागाना में कैसे लिखते हैं?",
+          "options": ["な", "に", "ぬ", "ね"],
+          "correct_answer": 1,
+          "explanation": "'ni' (नि) को हीरागाना में 'に' लिखते हैं।"
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "___ほん",
+          "meaning": "जापान (nihon)",
+          "options": ["な", "に", "ぬ", "ね"],
+          "correct_answer": 1,
+          "explanation": "にほん (nihon) का अर्थ 'जापान' होता है।"
+        },
+        {
+          "type": "select_character",
+          "word": "にほん",
+          "target_character": "に",
+          "instruction": "'ni' अक्षर को शब्द में चुनें"
+        },
+        {
+          "type": "writing_keyboard",
+          "character": "に",
+          "romaji": "ni",
+          "instruction": "रोमाजी टाइप करें"
+        }
+      ]
+    },
+    {
+      "character": "ぬ",
+      "romanization": "nu",
+      "hindi": "नु (nu)",
+      "example": "ぬま (numa)",
+      "exampleHindi": "दलदल (daldal)",
+      "exercises": [
+        {
+          "type": "multiple_choice_visual",
+          "question": "यह अक्षर क्या है?",
+          "character": "ぬ",
+          "options": ["na (न)", "ni (नि)", "nu (नु)", "ne (ने)"],
+          "correct_answer": 2,
+          "explanation": "यह 'nu' (नु) है।"
+        },
+        {
+          "type": "multiple_choice_meaning",
+          "question": "'nu' (नु) को हीरागाना में कैसे लिखते हैं?",
+          "options": ["な", "に", "ぬ", "ね"],
+          "correct_answer": 2,
+          "explanation": "'nu' (नु) को हीरागाना में 'ぬ' लिखते हैं।"
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "___ま",
+          "meaning": "दलदल (numa)",
+          "options": ["な", "に", "ぬ", "ね"],
+          "correct_answer": 2,
+          "explanation": "ぬま (numa) का अर्थ 'दलदल' होता है।"
+        },
+        {
+          "type": "select_character",
+          "word": "ぬま",
+          "target_character": "ぬ",
+          "instruction": "'nu' अक्षर को शब्द में चुनें"
+        },
+        {
+          "type": "writing_keyboard",
+          "character": "ぬ",
+          "romaji": "nu",
+          "instruction": "रोमाजी टाइप करें"
+        }
+      ]
+    },
+    {
+      "character": "ね",
+      "romanization": "ne",
+      "hindi": "ने (ne)",
+      "example": "ねこ (neko)",
+      "exampleHindi": "बिल्ली (billi)",
+      "exercises": [
+        {
+          "type": "multiple_choice_visual",
+          "question": "यह अक्षर क्या है?",
+          "character": "ね",
+          "options": ["na (न)", "ni (नि)", "nu (नु)", "ne (ने)"],
+          "correct_answer": 3,
+          "explanation": "यह 'ne' (ने) है।"
+        },
+        {
+          "type": "multiple_choice_meaning",
+          "question": "'ne' (ने) को हीरागाना में कैसे लिखते हैं?",
+          "options": ["な", "に", "ぬ", "ね"],
+          "correct_answer": 3,
+          "explanation": "'ne' (ने) को हीरागाना में 'ね' लिखते हैं।"
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "___こ",
+          "meaning": "बिल्ली (neko)",
+          "options": ["な", "に", "ぬ", "ね"],
+          "correct_answer": 3,
+          "explanation": "ねこ (neko) का अर्थ 'बिल्ली' होता है।"
+        },
+        {
+          "type": "select_character",
+          "word": "ねこ",
+          "target_character": "ね",
+          "instruction": "'ne' अक्षर को शब्द में चुनें"
+        },
+        {
+          "type": "writing_keyboard",
+          "character": "ね",
+          "romaji": "ne",
+          "instruction": "रोमाजी टाइप करें"
+        }
+      ]
+    },
+    {
+      "character": "の",
+      "romanization": "no",
+      "hindi": "नो (no)",
+      "example": "のむ (nomu)",
+      "exampleHindi": "पीना (peena)",
+      "exercises": [
+        {
+          "type": "multiple_choice_visual",
+          "question": "यह अक्षर क्या है?",
+          "character": "の",
+          "options": ["na (न)", "ni (नि)", "nu (नु)", "no (नो)"],
+          "correct_answer": 3,
+          "explanation": "यह 'no' (नो) है।"
+        },
+        {
+          "type": "multiple_choice_meaning",
+          "question": "'no' (नो) को हीरागाना में कैसे लिखते हैं?",
+          "options": ["な", "に", "ぬ", "の"],
+          "correct_answer": 3,
+          "explanation": "'no' (नो) को हीरागाना में 'の' लिखते हैं।"
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "___む",
+          "meaning": "पीना (nomu)",
+          "options": ["な", "に", "ぬ", "の"],
+          "correct_answer": 3,
+          "explanation": "のむ (nomu) का अर्थ 'पीना' होता है।"
+        },
+        {
+          "type": "select_character",
+          "word": "のむ",
+          "target_character": "の",
+          "instruction": "'no' अक्षर को शब्द में चुनें"
+        },
+        {
+          "type": "writing_keyboard",
+          "character": "の",
+          "romaji": "no",
+          "instruction": "रोमाजी टाइप करें"
+        }
+      ]
+    },
+    {
+      "character": "は",
+      "romanization": "ha",
+      "hindi": "ह (ha)",
+      "example": "はな (hana)",
+      "exampleHindi": "फूल (phool)",
+      "exercises": [
+        {
+          "type": "multiple_choice_visual",
+          "question": "यह अक्षर क्या है?",
+          "character": "は",
+          "options": ["ha (ह)", "hi (हि)", "fu (फु)", "he (हे)"],
+          "correct_answer": 0,
+          "explanation": "यह 'ha' (ह) है।"
+        },
+        {
+          "type": "multiple_choice_meaning",
+          "question": "'ha' (ह) को हीरागाना में कैसे लिखते हैं?",
+          "options": ["は", "ひ", "ふ", "へ"],
+          "correct_answer": 0,
+          "explanation": "'ha' (ह) को हीरागाना में 'は' लिखते हैं।"
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "___な",
+          "meaning": "फूल (hana)",
+          "options": ["は", "ひ", "ふ", "へ"],
+          "correct_answer": 0,
+          "explanation": "はな (hana) का अर्थ 'फूल' होता है।"
+        },
+        {
+          "type": "select_character",
+          "word": "はな",
+          "target_character": "は",
+          "instruction": "'ha' अक्षर को शब्द में चुनें"
+        },
+        {
+          "type": "writing_keyboard",
+          "character": "は",
+          "romaji": "ha",
+          "instruction": "रोमाजी टाइप करें"
+        }
+      ]
+    },
+    {
+      "character": "ひ",
+      "romanization": "hi",
+      "hindi": "हि (hi)",
+      "example": "ひる (hiru)",
+      "exampleHindi": "दोपहर (dopahar)",
+      "exercises": [
+        {
+          "type": "multiple_choice_visual",
+          "question": "यह अक्षर क्या है?",
+          "character": "ひ",
+          "options": ["ha (ह)", "hi (हि)", "fu (फु)", "he (हे)"],
+          "correct_answer": 1,
+          "explanation": "यह 'hi' (हि) है।"
+        },
+        {
+          "type": "multiple_choice_meaning",
+          "question": "'hi' (हि) को हीरागाना में कैसे लिखते हैं?",
+          "options": ["は", "ひ", "ふ", "へ"],
+          "correct_answer": 1,
+          "explanation": "'hi' (हि) को हीरागाना में 'ひ' लिखते हैं।"
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "___る",
+          "meaning": "दोपहर (hiru)",
+          "options": ["は", "ひ", "ふ", "へ"],
+          "correct_answer": 1,
+          "explanation": "ひる (hiru) का अर्थ 'दोपहर' होता है।"
+        },
+        {
+          "type": "select_character",
+          "word": "ひる",
+          "target_character": "ひ",
+          "instruction": "'hi' अक्षर को शब्द में चुनें"
+        },
+        {
+          "type": "writing_keyboard",
+          "character": "ひ",
+          "romaji": "hi",
+          "instruction": "रोमाजी टाइप करें"
+        }
+      ]
+    },
+    {
+      "character": "ふ",
+      "romanization": "fu",
+      "hindi": "फु (fu)",
+      "example": "ふね (fune)",
+      "exampleHindi": "नाव (naav)",
+      "exercises": [
+        {
+          "type": "multiple_choice_visual",
+          "question": "यह अक्षर क्या है?",
+          "character": "ふ",
+          "options": ["ha (ह)", "hi (हि)", "fu (फु)", "he (हे)"],
+          "correct_answer": 2,
+          "explanation": "यह 'fu' (फु) है।"
+        },
+        {
+          "type": "multiple_choice_meaning",
+          "question": "'fu' (फु) को हीरागाना में कैसे लिखते हैं?",
+          "options": ["は", "ひ", "ふ", "へ"],
+          "correct_answer": 2,
+          "explanation": "'fu' (फु) को हीरागाना में 'ふ' लिखते हैं।"
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "___ね",
+          "meaning": "नाव (fune)",
+          "options": ["は", "ひ", "ふ", "へ"],
+          "correct_answer": 2,
+          "explanation": "ふね (fune) का अर्थ 'नाव' होता है।"
+        },
+        {
+          "type": "select_character",
+          "word": "ふね",
+          "target_character": "ふ",
+          "instruction": "'fu' अक्षर को शब्द में चुनें"
+        },
+        {
+          "type": "writing_keyboard",
+          "character": "ふ",
+          "romaji": "fu",
+          "instruction": "रोमाजी टाइप करें"
+        }
+      ]
+    },
+    {
+      "character": "へ",
+      "romanization": "he",
+      "hindi": "हे (he)",
+      "example": "へや (heya)",
+      "exampleHindi": "कमरा (kamra)",
+      "exercises": [
+        {
+          "type": "multiple_choice_visual",
+          "question": "यह अक्षर क्या है?",
+          "character": "へ",
+          "options": ["ha (ह)", "hi (हि)", "fu (फु)", "he (हे)"],
+          "correct_answer": 3,
+          "explanation": "यह 'he' (हे) है।"
+        },
+        {
+          "type": "multiple_choice_meaning",
+          "question": "'he' (हे) को हीरागाना में कैसे लिखते हैं?",
+          "options": ["は", "ひ", "ふ", "へ"],
+          "correct_answer": 3,
+          "explanation": "'he' (हे) को हीरागाना में 'へ' लिखते हैं।"
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "___や",
+          "meaning": "कमरा (heya)",
+          "options": ["は", "ひ", "ふ", "へ"],
+          "correct_answer": 3,
+          "explanation": "へや (heya) का अर्थ 'कमरा' होता है।"
+        },
+        {
+          "type": "select_character",
+          "word": "へや",
+          "target_character": "へ",
+          "instruction": "'he' अक्षर को शब्द में चुनें"
+        },
+        {
+          "type": "writing_keyboard",
+          "character": "へ",
+          "romaji": "he",
+          "instruction": "रोमाजी टाइप करें"
+        }
+      ]
+    },
+    {
+      "character": "ほ",
+      "romanization": "ho",
+      "hindi": "हो (ho)",
+      "example": "ほし (hoshi)",
+      "exampleHindi": "तारा (tara)",
+      "exercises": [
+        {
+          "type": "multiple_choice_visual",
+          "question": "यह अक्षर क्या है?",
+          "character": "ほ",
+          "options": ["ha (ह)", "hi (हि)", "fu (फु)", "ho (हो)"],
+          "correct_answer": 3,
+          "explanation": "यह 'ho' (हो) है।"
+        },
+        {
+          "type": "multiple_choice_meaning",
+          "question": "'ho' (हो) को हीरागाना में कैसे लिखते हैं?",
+          "options": ["は", "ひ", "ふ", "ほ"],
+          "correct_answer": 3,
+          "explanation": "'ho' (हो) को हीरागाना में 'ほ' लिखते हैं।"
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "___し",
+          "meaning": "तारा (hoshi)",
+          "options": ["は", "ひ", "ふ", "ほ"],
+          "correct_answer": 3,
+          "explanation": "ほし (hoshi) का अर्थ 'तारा' होता है।"
+        },
+        {
+          "type": "select_character",
+          "word": "ほし",
+          "target_character": "ほ",
+          "instruction": "'ho' अक्षर को शब्द में चुनें"
+        },
+        {
+          "type": "writing_keyboard",
+          "character": "ほ",
+          "romaji": "ho",
+          "instruction": "रोमाजी टाइप करें"
+        }
+      ]
+    },
+    {
+      "character": "ま",
+      "romanization": "ma",
+      "hindi": "म (ma)",
+      "example": "まち (machi)",
+      "exampleHindi": "शहर (shahar)",
+      "exercises": [
+        {
+          "type": "multiple_choice_visual",
+          "question": "यह अक्षर क्या है?",
+          "character": "ま",
+          "options": ["ma (म)", "mi (मि)", "mu (मु)", "me (मे)"],
+          "correct_answer": 0,
+          "explanation": "यह 'ma' (म) है।"
+        },
+        {
+          "type": "multiple_choice_meaning",
+          "question": "'ma' (म) को हीरागाना में कैसे लिखते हैं?",
+          "options": ["ま", "み", "む", "め"],
+          "correct_answer": 0,
+          "explanation": "'ma' (म) को हीरागाना में 'ま' लिखते हैं।"
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "___ち",
+          "meaning": "शहर (machi)",
+          "options": ["ま", "み", "む", "め"],
+          "correct_answer": 0,
+          "explanation": "まち (machi) का अर्थ 'शहर' होता है।"
+        },
+        {
+          "type": "select_character",
+          "word": "まち",
+          "target_character": "ま",
+          "instruction": "'ma' अक्षर को शब्द में चुनें"
+        },
+        {
+          "type": "writing_keyboard",
+          "character": "ま",
+          "romaji": "ma",
+          "instruction": "रोमाजी टाइप करें"
+        }
+      ]
+    },
+    {
+      "character": "み",
+      "romanization": "mi",
+      "hindi": "मि (mi)",
+      "example": "みず (mizu)",
+      "exampleHindi": "पानी (paani)",
+      "exercises": [
+        {
+          "type": "multiple_choice_visual",
+          "question": "यह अक्षर क्या है?",
+          "character": "み",
+          "options": ["ma (म)", "mi (मि)", "mu (मु)", "me (मे)"],
+          "correct_answer": 1,
+          "explanation": "यह 'mi' (मि) है।"
+        },
+        {
+          "type": "multiple_choice_meaning",
+          "question": "'mi' (मि) को हीरागाना में कैसे लिखते हैं?",
+          "options": ["ま", "み", "む", "め"],
+          "correct_answer": 1,
+          "explanation": "'mi' (मि) को हीरागाना में 'み' लिखते हैं।"
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "___ず",
+          "meaning": "पानी (mizu)",
+          "options": ["ま", "み", "む", "め"],
+          "correct_answer": 1,
+          "explanation": "みず (mizu) का अर्थ 'पानी' होता है।"
+        },
+        {
+          "type": "select_character",
+          "word": "みず",
+          "target_character": "み",
+          "instruction": "'mi' अक्षर को शब्द में चुनें"
+        },
+        {
+          "type": "writing_keyboard",
+          "character": "み",
+          "romaji": "mi",
+          "instruction": "रोमाजी टाइप करें"
+        }
+      ]
+    },
+    {
+      "character": "む",
+      "romanization": "mu",
+      "hindi": "मु (mu)",
+      "example": "むし (mushi)",
+      "exampleHindi": "कीड़ा (keeda)",
+      "exercises": [
+        {
+          "type": "multiple_choice_visual",
+          "question": "यह अक्षर क्या है?",
+          "character": "む",
+          "options": ["ma (म)", "mi (मि)", "mu (मु)", "me (मे)"],
+          "correct_answer": 2,
+          "explanation": "यह 'mu' (मु) है।"
+        },
+        {
+          "type": "multiple_choice_meaning",
+          "question": "'mu' (मु) को हीरागाना में कैसे लिखते हैं?",
+          "options": ["ま", "み", "む", "め"],
+          "correct_answer": 2,
+          "explanation": "'mu' (मु) को हीरागाना में 'む' लिखते हैं।"
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "___し",
+          "meaning": "कीड़ा (mushi)",
+          "options": ["ま", "み", "む", "め"],
+          "correct_answer": 2,
+          "explanation": "むし (mushi) का अर्थ 'कीड़ा' होता है।"
+        },
+        {
+          "type": "select_character",
+          "word": "むし",
+          "target_character": "む",
+          "instruction": "'mu' अक्षर को शब्द में चुनें"
+        },
+        {
+          "type": "writing_keyboard",
+          "character": "む",
+          "romaji": "mu",
+          "instruction": "रोमाजी टाइप करें"
+        }
+      ]
+    },
+    {
+      "character": "め",
+      "romanization": "me",
+      "hindi": "मे (me)",
+      "example": "めがね (megane)",
+      "exampleHindi": "चश्मा (chashma)",
+      "exercises": [
+        {
+          "type": "multiple_choice_visual",
+          "question": "यह अक्षर क्या है?",
+          "character": "め",
+          "options": ["ma (म)", "mi (मि)", "mu (मु)", "me (मे)"],
+          "correct_answer": 3,
+          "explanation": "यह 'me' (मे) है।"
+        },
+        {
+          "type": "multiple_choice_meaning",
+          "question": "'me' (मे) को हीरागाना में कैसे लिखते हैं?",
+          "options": ["ま", "み", "む", "め"],
+          "correct_answer": 3,
+          "explanation": "'me' (मे) को हीरागाना में 'め' लिखते हैं।"
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "___がね",
+          "meaning": "चश्मा (megane)",
+          "options": ["ま", "み", "む", "め"],
+          "correct_answer": 3,
+          "explanation": "めがね (megane) का अर्थ 'चश्मा' होता है।"
+        },
+        {
+          "type": "select_character",
+          "word": "めがね",
+          "target_character": "め",
+          "instruction": "'me' अक्षर को शब्द में चुनें"
+        },
+        {
+          "type": "writing_keyboard",
+          "character": "め",
+          "romaji": "me",
+          "instruction": "रोमाजी टाइप करें"
+        }
+      ]
+    },
+    {
+      "character": "も",
+      "romanization": "mo",
+      "hindi": "मो (mo)",
+      "example": "もも (momo)",
+      "exampleHindi": "आड़ू (aadu)",
+      "exercises": [
+        {
+          "type": "multiple_choice_visual",
+          "question": "यह अक्षर क्या है?",
+          "character": "も",
+          "options": ["ma (म)", "mi (मि)", "mu (मु)", "mo (मो)"],
+          "correct_answer": 3,
+          "explanation": "यह 'mo' (मो) है।"
+        },
+        {
+          "type": "multiple_choice_meaning",
+          "question": "'mo' (मो) को हीरागाना में कैसे लिखते हैं?",
+          "options": ["ま", "み", "む", "も"],
+          "correct_answer": 3,
+          "explanation": "'mo' (मो) को हीरागाना में 'も' लिखते हैं।"
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "___も",
+          "meaning": "आड़ू (momo)",
+          "options": ["ま", "み", "む", "も"],
+          "correct_answer": 3,
+          "explanation": "もも (momo) का अर्थ 'आड़ू' होता है।"
+        },
+        {
+          "type": "select_character",
+          "word": "もも",
+          "target_character": "も",
+          "instruction": "'mo' अक्षर को शब्द में चुनें"
+        },
+        {
+          "type": "writing_keyboard",
+          "character": "も",
+          "romaji": "mo",
+          "instruction": "रोमाजी टाइप करें"
+        }
+      ]
+    },
+    {
+      "character": "や",
+      "romanization": "ya",
+      "hindi": "य (ya)",
+      "example": "やま (yama)",
+      "exampleHindi": "पहाड़ (pahaad)",
+      "exercises": [
+        {
+          "type": "multiple_choice_visual",
+          "question": "यह अक्षर क्या है?",
+          "character": "や",
+          "options": ["ya (य)", "yu (यु)", "yo (यो)", "wa (व)"],
+          "correct_answer": 0,
+          "explanation": "यह 'ya' (य) है।"
+        },
+        {
+          "type": "multiple_choice_meaning",
+          "question": "'ya' (य) को हीरागाना में कैसे लिखते हैं?",
+          "options": ["や", "ゆ", "よ", "わ"],
+          "correct_answer": 0,
+          "explanation": "'ya' (य) को हीरागाना में 'や' लिखते हैं।"
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "___ま",
+          "meaning": "पहाड़ (yama)",
+          "options": ["や", "ゆ", "よ", "わ"],
+          "correct_answer": 0,
+          "explanation": "やま (yama) का अर्थ 'पहाड़' होता है।"
+        },
+        {
+          "type": "select_character",
+          "word": "やま",
+          "target_character": "や",
+          "instruction": "'ya' अक्षर को शब्द में चुनें"
+        },
+        {
+          "type": "writing_keyboard",
+          "character": "や",
+          "romaji": "ya",
+          "instruction": "रोमाजी टाइप करें"
+        }
+      ]
+    },
+    {
+      "character": "ゆ",
+      "romanization": "yu",
+      "hindi": "यु (yu)",
+      "example": "ゆき (yuki)",
+      "exampleHindi": "बर्फ (barf)",
+      "exercises": [
+        {
+          "type": "multiple_choice_visual",
+          "question": "यह अक्षर क्या है?",
+          "character": "ゆ",
+          "options": ["ya (य)", "yu (यु)", "yo (यो)", "wa (व)"],
+          "correct_answer": 1,
+          "explanation": "यह 'yu' (यु) है।"
+        },
+        {
+          "type": "multiple_choice_meaning",
+          "question": "'yu' (यु) को हीरागाना में कैसे लिखते हैं?",
+          "options": ["や", "ゆ", "よ", "わ"],
+          "correct_answer": 1,
+          "explanation": "'yu' (यु) को हीरागाना में 'ゆ' लिखते हैं।"
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "___き",
+          "meaning": "बर्फ (yuki)",
+          "options": ["や", "ゆ", "よ", "わ"],
+          "correct_answer": 1,
+          "explanation": "ゆき (yuki) का अर्थ 'बर्फ' होता है।"
+        },
+        {
+          "type": "select_character",
+          "word": "ゆき",
+          "target_character": "ゆ",
+          "instruction": "'yu' अक्षर को शब्द में चुनें"
+        },
+        {
+          "type": "writing_keyboard",
+          "character": "ゆ",
+          "romaji": "yu",
+          "instruction": "रोमाजी टाइप करें"
+        }
+      ]
+    },
+    {
+      "character": "よ",
+      "romanization": "yo",
+      "hindi": "यो (yo)",
+      "example": "よる (yoru)",
+      "exampleHindi": "रात (raat)",
+      "exercises": [
+        {
+          "type": "multiple_choice_visual",
+          "question": "यह अक्षर क्या है?",
+          "character": "よ",
+          "options": ["ya (य)", "yu (यु)", "yo (यो)", "wa (व)"],
+          "correct_answer": 2,
+          "explanation": "यह 'yo' (यो) है।"
+        },
+        {
+          "type": "multiple_choice_meaning",
+          "question": "'yo' (यो) को हीरागाना में कैसे लिखते हैं?",
+          "options": ["や", "ゆ", "よ", "わ"],
+          "correct_answer": 2,
+          "explanation": "'yo' (यो) को हीरागाना में 'よ' लिखते हैं।"
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "___る",
+          "meaning": "रात (yoru)",
+          "options": ["や", "ゆ", "よ", "わ"],
+          "correct_answer": 2,
+          "explanation": "よる (yoru) का अर्थ 'रात' होता है।"
+        },
+        {
+          "type": "select_character",
+          "word": "よる",
+          "target_character": "よ",
+          "instruction": "'yo' अक्षर को शब्द में चुनें"
+        },
+        {
+          "type": "writing_keyboard",
+          "character": "よ",
+          "romaji": "yo",
+          "instruction": "रोमाजी टाइप करें"
+        }
+      ]
+    },
+    {
+      "character": "ら",
+      "romanization": "ra",
+      "hindi": "र (ra)",
+      "example": "らく (raku)",
+      "exampleHindi": "आराम (aaram)",
+      "exercises": [
+        {
+          "type": "multiple_choice_visual",
+          "question": "यह अक्षर क्या है?",
+          "character": "ら",
+          "options": ["ra (र)", "ri (रि)", "ru (रु)", "re (रे)"],
+          "correct_answer": 0,
+          "explanation": "यह 'ra' (र) है।"
+        },
+        {
+          "type": "multiple_choice_meaning",
+          "question": "'ra' (र) को हीरागाना में कैसे लिखते हैं?",
+          "options": ["ら", "り", "る", "れ"],
+          "correct_answer": 0,
+          "explanation": "'ra' (र) को हीरागाना में 'ら' लिखते हैं।"
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "___く",
+          "meaning": "आराम (raku)",
+          "options": ["ら", "り", "る", "れ"],
+          "correct_answer": 0,
+          "explanation": "らく (raku) का अर्थ 'आराम' होता है।"
+        },
+        {
+          "type": "select_character",
+          "word": "らく",
+          "target_character": "ら",
+          "instruction": "'ra' अक्षर को शब्द में चुनें"
+        },
+        {
+          "type": "writing_keyboard",
+          "character": "ら",
+          "romaji": "ra",
+          "instruction": "रोमाजी टाइप करें"
+        }
+      ]
+    },
+    {
+      "character": "り",
+      "romanization": "ri",
+      "hindi": "रि (ri)",
+      "example": "りんご (ringo)",
+      "exampleHindi": "सेब (seb)",
+      "exercises": [
+        {
+          "type": "multiple_choice_visual",
+          "question": "यह अक्षर क्या है?",
+          "character": "り",
+          "options": ["ra (र)", "ri (रि)", "ru (रु)", "re (रे)"],
+          "correct_answer": 1,
+          "explanation": "यह 'ri' (रि) है।"
+        },
+        {
+          "type": "multiple_choice_meaning",
+          "question": "'ri' (रि) को हीरागाना में कैसे लिखते हैं?",
+          "options": ["ら", "り", "る", "れ"],
+          "correct_answer": 1,
+          "explanation": "'ri' (रि) को हीरागाना में 'り' लिखते हैं।"
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "___んご",
+          "meaning": "सेब (ringo)",
+          "options": ["ら", "り", "る", "れ"],
+          "correct_answer": 1,
+          "explanation": "りんご (ringo) का अर्थ 'सेब' होता है।"
+        },
+        {
+          "type": "select_character",
+          "word": "りんご",
+          "target_character": "り",
+          "instruction": "'ri' अक्षर को शब्द में चुनें"
+        },
+        {
+          "type": "writing_keyboard",
+          "character": "り",
+          "romaji": "ri",
+          "instruction": "रोमाजी टाइप करें"
+        }
+      ]
+    },
+    {
+      "character": "る",
+      "romanization": "ru",
+      "hindi": "रु (ru)",
+      "example": "るす (rusu)",
+      "exampleHindi": "अनुपस्थित (anupasthit)",
+      "exercises": [
+        {
+          "type": "multiple_choice_visual",
+          "question": "यह अक्षर क्या है?",
+          "character": "る",
+          "options": ["ra (र)", "ri (रि)", "ru (रु)", "re (रे)"],
+          "correct_answer": 2,
+          "explanation": "यह 'ru' (रु) है।"
+        },
+        {
+          "type": "multiple_choice_meaning",
+          "question": "'ru' (रु) को हीरागाना में कैसे लिखते हैं?",
+          "options": ["ら", "り", "る", "れ"],
+          "correct_answer": 2,
+          "explanation": "'ru' (रु) को हीरागाना में 'る' लिखते हैं।"
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "___す",
+          "meaning": "अनुपस्थित (rusu)",
+          "options": ["ら", "り", "る", "れ"],
+          "correct_answer": 2,
+          "explanation": "るす (rusu) का अर्थ 'अनुपस्थित' होता है।"
+        },
+        {
+          "type": "select_character",
+          "word": "るす",
+          "target_character": "る",
+          "instruction": "'ru' अक्षर को शब्द में चुनें"
+        },
+        {
+          "type": "writing_keyboard",
+          "character": "る",
+          "romaji": "ru",
+          "instruction": "रोमाजी टाइप करें"
+        }
+      ]
+    },
+    {
+      "character": "れ",
+      "romanization": "re",
+      "hindi": "रे (re)",
+      "example": "れい (rei)",
+      "exampleHindi": "शून्य (shoonya)",
+      "exercises": [
+        {
+          "type": "multiple_choice_visual",
+          "question": "यह अक्षर क्या है?",
+          "character": "れ",
+          "options": ["ra (र)", "ri (रि)", "ru (रु)", "re (रे)"],
+          "correct_answer": 3,
+          "explanation": "यह 're' (रे) है।"
+        },
+        {
+          "type": "multiple_choice_meaning",
+          "question": "'re' (रे) को हीरागाना में कैसे लिखते हैं?",
+          "options": ["ら", "り", "る", "れ"],
+          "correct_answer": 3,
+          "explanation": "'re' (रे) को हीरागाना में 'れ' लिखते हैं।"
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "___い",
+          "meaning": "शून्य (rei)",
+          "options": ["ら", "り", "る", "れ"],
+          "correct_answer": 3,
+          "explanation": "れい (rei) का अर्थ 'शून्य' होता है।"
+        },
+        {
+          "type": "select_character",
+          "word": "れい",
+          "target_character": "れ",
+          "instruction": "'re' अक्षर को शब्द में चुनें"
+        },
+        {
+          "type": "writing_keyboard",
+          "character": "れ",
+          "romaji": "re",
+          "instruction": "रोमाजी टाइप करें"
+        }
+      ]
+    },
+    {
+      "character": "ろ",
+      "romanization": "ro",
+      "hindi": "रो (ro)",
+      "example": "ろく (roku)",
+      "exampleHindi": "छह (6)",
+      "exercises": [
+        {
+          "type": "multiple_choice_visual",
+          "question": "यह अक्षर क्या है?",
+          "character": "ろ",
+          "options": ["ra (र)", "ri (रि)", "ru (रु)", "ro (रो)"],
+          "correct_answer": 3,
+          "explanation": "यह 'ro' (रो) है।"
+        },
+        {
+          "type": "multiple_choice_meaning",
+          "question": "'ro' (रो) को हीरागाना में कैसे लिखते हैं?",
+          "options": ["ら", "り", "る", "ろ"],
+          "correct_answer": 3,
+          "explanation": "'ro' (रो) को हीरागाना में 'ろ' लिखते हैं।"
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "___く",
+          "meaning": "छह (roku)",
+          "options": ["ら", "り", "る", "ろ"],
+          "correct_answer": 3,
+          "explanation": "ろく (roku) का अर्थ 'छह' होता है।"
+        },
+        {
+          "type": "select_character",
+          "word": "ろく",
+          "target_character": "ろ",
+          "instruction": "'ro' अक्षर को शब्द में चुनें"
+        },
+        {
+          "type": "writing_keyboard",
+          "character": "ろ",
+          "romaji": "ro",
+          "instruction": "रोमाजी टाइप करें"
+        }
+      ]
+    },
+    {
+      "character": "わ",
+      "romanization": "wa",
+      "hindi": "व (wa)",
+      "example": "わし (washi)",
+      "exampleHindi": "ईगल (eagle)",
+      "exercises": [
+        {
+          "type": "multiple_choice_visual",
+          "question": "यह अक्षर क्या है?",
+          "character": "わ",
+          "options": ["wa (व)", "wo (वो)", "n (न्)", "ya (य)"],
+          "correct_answer": 0,
+          "explanation": "यह 'wa' (व) है।"
+        },
+        {
+          "type": "multiple_choice_meaning",
+          "question": "'wa' (व) को हीरागाना में कैसे लिखते हैं?",
+          "options": ["わ", "を", "ん", "や"],
+          "correct_answer": 0,
+          "explanation": "'wa' (व) को हीरागाना में 'わ' लिखते हैं।"
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "___し",
+          "meaning": "ईगल (washi)",
+          "options": ["わ", "を", "ん", "や"],
+          "correct_answer": 0,
+          "explanation": "わし (washi) का अर्थ 'ईगल' होता है।"
+        },
+        {
+          "type": "select_character",
+          "word": "わし",
+          "target_character": "わ",
+          "instruction": "'wa' अक्षर को शब्द में चुनें"
+        },
+        {
+          "type": "writing_keyboard",
+          "character": "わ",
+          "romaji": "wa",
+          "instruction": "रोमाजी टाइप करें"
+        }
+      ]
+    },
+    {
+      "character": "を",
+      "romanization": "wo",
+      "hindi": "वो (wo)",
+      "example": "を (wo)",
+      "exampleHindi": "कर्मकारक (karmakarak)",
+      "exercises": [
+        {
+          "type": "multiple_choice_visual",
+          "question": "यह अक्षर क्या है?",
+          "character": "を",
+          "options": ["wa (व)", "wo (वो)", "n (न्)", "ya (य)"],
+          "correct_answer": 1,
+          "explanation": "यह 'wo' (वो) है। यह कर्मकारक के लिए उपयोग होता है।"
+        },
+        {
+          "type": "multiple_choice_meaning",
+          "question": "'wo' (वो) को हीरागाना में कैसे लिखते हैं?",
+          "options": ["わ", "を", "ん", "や"],
+          "correct_answer": 1,
+          "explanation": "'wo' (वो) को हीरागाना में 'を' लिखते हैं।"
+        },
+        {
+          "type": "writing_keyboard",
+          "character": "を",
+          "romaji": "wo",
+          "instruction": "रोमाजी टाइप करें"
+        }
+      ]
+    },
+    {
+      "character": "ん",
+      "romanization": "n",
+      "hindi": "न् (n)",
+      "example": "にほん (nihon)",
+      "exampleHindi": "जापान (japan)",
+      "exercises": [
+        {
+          "type": "multiple_choice_visual",
+          "question": "यह अक्षर क्या है?",
+          "character": "ん",
+          "options": ["wa (व)", "wo (वो)", "n (न्)", "ya (य)"],
+          "correct_answer": 2,
+          "explanation": "यह 'n' (न्) है। यह एकमात्र व्यंजन है जो अकेले आता है।"
+        },
+        {
+          "type": "multiple_choice_meaning",
+          "question": "'n' (न्) को हीरागाना में कैसे लिखते हैं?",
+          "options": ["わ", "を", "ん", "や"],
+          "correct_answer": 2,
+          "explanation": "'n' (न्) को हीरागाना में 'ん' लिखते हैं।"
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "にほ___",
+          "meaning": "जापान (nihon)",
+          "options": ["わ", "を", "ん", "や"],
+          "correct_answer": 2,
+          "explanation": "にほん (nihon) का अर्थ 'जापान' होता है।"
+        },
+        {
+          "type": "select_character",
+          "word": "にほん",
+          "target_character": "ん",
+          "instruction": "'n' अक्षर को शब्द में चुनें"
+        },
+        {
+          "type": "writing_keyboard",
+          "character": "ん",
+          "romaji": "n",
+          "instruction": "रोमाजी टाइप करें"
+        }
+      ]
+    }
+  ]
+}

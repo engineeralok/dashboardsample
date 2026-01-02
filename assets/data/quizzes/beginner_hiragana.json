@@ -1,0 +1,51 @@
+{
+  "id": "beginner_hiragana_quiz",
+  "category": "hiragana",
+  "level": "beginner",
+  "title": "हीरागाना क्विज़ (Hiragana Quiz)",
+  "questions": [
+    {
+      "question": "यह अक्षर क्या है: あ",
+      "options": ["a (अ)", "i (इ)", "u (उ)", "e (ए)"],
+      "correct_answer": 0,
+      "explanation": "あ का उच्चारण 'a' (अ) होता है।"
+    },
+    {
+      "question": "यह अक्षर क्या है: い",
+      "options": ["a (अ)", "i (इ)", "u (उ)", "e (ए)"],
+      "correct_answer": 1,
+      "explanation": "い का उच्चारण 'i' (इ) होता है।"
+    },
+    {
+      "question": "यह अक्षर क्या है: う",
+      "options": ["u (उ)", "e (ए)", "o (ओ)", "a (अ)"],
+      "correct_answer": 0,
+      "explanation": "う का उच्चारण 'u' (उ) होता है।"
+    },
+    {
+      "question": "'ka' (क) को हीरागाना में कैसे लिखते हैं?",
+      "options": ["か", "き", "く", "け"],
+      "correct_answer": 0,
+      "explanation": "か का उच्चारण 'ka' (क) होता है।"
+    },
+    {
+      "question": "'ki' (कि) को हीरागाना में कैसे लिखते हैं?",
+      "options": ["か", "き", "く", "け"],
+      "correct_answer": 1,
+      "explanation": "き का उच्चारण 'ki' (कि) होता है।"
+    },
+    {
+      "question": "यह अक्षर क्या है: こ",
+      "options": ["ka (क)", "ki (कि)", "ku (कु)", "ko (को)"],
+      "correct_answer": 3,
+      "explanation": "こ का उच्चारण 'ko' (को) होता है।"
+    },
+    {
+      "question": "'suba' (सुबह) को जापानी में क्या कहते हैं?",
+      "options": ["あさ (asa)", "うみ (umi)", "えき (eki)", "かぜ (kaze)"],
+      "correct_answer": 0,
+      "explanation": "あさ (asa) का अर्थ सुबह होता है।"
+    }
+  ]
+}
+

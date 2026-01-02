@@ -1,0 +1,2021 @@
+{
+  "id": "beginner_katakana",
+  "level": "beginner",
+  "category": "katakana",
+  "title_hindi": "काताकाना स्वर और व्यंजन (Katakana Vowels & Consonants)",
+  "title_japanese": "カタカナ 母音と子音",
+  "description": "काताकाना जापानी की दूसरी लिपि है जो मुख्य रूप से विदेशी शब्दों के लिए उपयोग होती है।",
+  "content": [
+    {
+      "character": "ア",
+      "romanization": "a",
+      "hindi": "अ (a)",
+      "example": "アメリカ (amerika)",
+      "exampleHindi": "अमेरिका (America)",
+      "exercises": [
+        {
+          "type": "multiple_choice_visual",
+          "question": "यह अक्षर क्या है?",
+          "character": "ア",
+          "options": ["a (अ)", "i (इ)", "u (उ)", "e (ए)"],
+          "correct_answer": 0,
+          "explanation": "यह 'a' (अ) है। काताकाना में विदेशी शब्दों के लिए उपयोग होता है।"
+        },
+        {
+          "type": "multiple_choice_meaning",
+          "question": "'a' (अ) को काताकाना में कैसे लिखते हैं?",
+          "options": ["ア", "イ", "ウ", "エ"],
+          "correct_answer": 0,
+          "explanation": "'a' (अ) को काताकाना में 'ア' लिखते हैं।"
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "___メリカ",
+          "meaning": "अमेरिका (amerika)",
+          "options": ["ア", "イ", "ウ", "エ"],
+          "correct_answer": 0,
+          "explanation": "アメリカ (amerika) का अर्थ 'अमेरिका' होता है।"
+        },
+        {
+          "type": "select_character",
+          "word": "アメリカ",
+          "target_character": "ア",
+          "instruction": "'a' अक्षर को शब्द में चुनें"
+        },
+        {
+          "type": "writing_keyboard",
+          "character": "ア",
+          "romaji": "a",
+          "instruction": "रोमाजी टाइप करें"
+        }
+      ]
+    },
+    {
+      "character": "イ",
+      "romanization": "i",
+      "hindi": "इ (i)",
+      "example": "インド (indo)",
+      "exampleHindi": "भारत (India)",
+      "exercises": [
+        {
+          "type": "multiple_choice_visual",
+          "question": "यह अक्षर क्या है?",
+          "character": "イ",
+          "options": ["a (अ)", "i (इ)", "u (उ)", "e (ए)"],
+          "correct_answer": 1,
+          "explanation": "यह 'i' (इ) है। काताकाना में विदेशी शब्दों के लिए उपयोग होता है।"
+        },
+        {
+          "type": "multiple_choice_meaning",
+          "question": "'i' (इ) को काताकाना में कैसे लिखते हैं?",
+          "options": ["ア", "イ", "ウ", "エ"],
+          "correct_answer": 1,
+          "explanation": "'i' (इ) को काताकाना में 'イ' लिखते हैं।"
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "___ンド",
+          "meaning": "भारत (indo)",
+          "options": ["ア", "イ", "ウ", "エ"],
+          "correct_answer": 1,
+          "explanation": "インド (indo) का अर्थ 'भारत' होता है।"
+        },
+        {
+          "type": "select_character",
+          "word": "インド",
+          "target_character": "イ",
+          "instruction": "'i' अक्षर को शब्द में चुनें"
+        },
+        {
+          "type": "writing_keyboard",
+          "character": "イ",
+          "romaji": "i",
+          "instruction": "रोमाजी टाइप करें"
+        }
+      ]
+    },
+    {
+      "character": "ウ",
+      "romanization": "u",
+      "hindi": "उ (u)",
+      "example": "ウイスキー (uisukii)",
+      "exampleHindi": "व्हिस्की (whisky)",
+      "exercises": [
+        {
+          "type": "multiple_choice_visual",
+          "question": "यह अक्षर क्या है?",
+          "character": "ウ",
+          "options": ["u (उ)", "e (ए)", "o (ओ)", "a (अ)"],
+          "correct_answer": 0,
+          "explanation": "यह 'u' (उ) है। काताकाना में विदेशी शब्दों के लिए उपयोग होता है।"
+        },
+        {
+          "type": "multiple_choice_meaning",
+          "question": "'u' (उ) को काताकाना में कैसे लिखते हैं?",
+          "options": ["ア", "イ", "ウ", "エ"],
+          "correct_answer": 2,
+          "explanation": "'u' (उ) को काताकाना में 'ウ' लिखते हैं।"
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "___イスキー",
+          "meaning": "व्हिस्की (uisukii)",
+          "options": ["ア", "イ", "ウ", "エ"],
+          "correct_answer": 2,
+          "explanation": "ウイスキー (uisukii) का अर्थ 'व्हिस्की' होता है।"
+        },
+        {
+          "type": "select_character",
+          "word": "ウイスキー",
+          "target_character": "ウ",
+          "instruction": "'u' अक्षर को शब्द में चुनें"
+        },
+        {
+          "type": "writing_keyboard",
+          "character": "ウ",
+          "romaji": "u",
+          "instruction": "रोमाजी टाइप करें"
+        }
+      ]
+    },
+    {
+      "character": "エ",
+      "romanization": "e",
+      "hindi": "ए (e)",
+      "example": "エアコン (eakon)",
+      "exampleHindi": "एयर कंडीशनर (AC)",
+      "exercises": [
+        {
+          "type": "multiple_choice_visual",
+          "question": "यह अक्षर क्या है?",
+          "character": "エ",
+          "options": ["i (इ)", "u (उ)", "e (ए)", "o (ओ)"],
+          "correct_answer": 2,
+          "explanation": "यह 'e' (ए) है। काताकाना में विदेशी शब्दों के लिए उपयोग होता है।"
+        },
+        {
+          "type": "multiple_choice_meaning",
+          "question": "'e' (ए) को काताकाना में कैसे लिखते हैं?",
+          "options": ["ア", "イ", "ウ", "エ"],
+          "correct_answer": 3,
+          "explanation": "'e' (ए) को काताकाना में 'エ' लिखते हैं।"
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "___アコン",
+          "meaning": "एयर कंडीशनर (eakon)",
+          "options": ["ア", "イ", "ウ", "エ"],
+          "correct_answer": 3,
+          "explanation": "エアコン (eakon) का अर्थ 'एयर कंडीशनर' होता है।"
+        },
+        {
+          "type": "select_character",
+          "word": "エアコン",
+          "target_character": "エ",
+          "instruction": "'e' अक्षर को शब्द में चुनें"
+        },
+        {
+          "type": "writing_keyboard",
+          "character": "エ",
+          "romaji": "e",
+          "instruction": "रोमाजी टाइप करें"
+        }
+      ]
+    },
+    {
+      "character": "オ",
+      "romanization": "o",
+      "hindi": "ओ (o)",
+      "example": "オレンジ (orenji)",
+      "exampleHindi": "संतरा (orange)",
+      "exercises": [
+        {
+          "type": "multiple_choice_visual",
+          "question": "यह अक्षर क्या है?",
+          "character": "オ",
+          "options": ["a (अ)", "u (उ)", "e (ए)", "o (ओ)"],
+          "correct_answer": 3,
+          "explanation": "यह 'o' (ओ) है। काताकाना में विदेशी शब्दों के लिए उपयोग होता है।"
+        },
+        {
+          "type": "multiple_choice_meaning",
+          "question": "'o' (ओ) को काताकाना में कैसे लिखते हैं?",
+          "options": ["ア", "ウ", "エ", "オ"],
+          "correct_answer": 3,
+          "explanation": "'o' (ओ) को काताकाना में 'オ' लिखते हैं।"
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "___レンジ",
+          "meaning": "संतरा (orenji)",
+          "options": ["ア", "イ", "ウ", "オ"],
+          "correct_answer": 3,
+          "explanation": "オレンジ (orenji) का अर्थ 'संतरा' होता है।"
+        },
+        {
+          "type": "select_character",
+          "word": "オレンジ",
+          "target_character": "オ",
+          "instruction": "'o' अक्षर को शब्द में चुनें"
+        },
+        {
+          "type": "writing_keyboard",
+          "character": "オ",
+          "romaji": "o",
+          "instruction": "रोमाजी टाइप करें"
+        }
+      ]
+    },
+    {
+      "character": "カ",
+      "romanization": "ka",
+      "hindi": "क (ka)",
+      "example": "カメラ (kamera)",
+      "exampleHindi": "कैमरा (camera)",
+      "exercises": [
+        {
+          "type": "multiple_choice_visual",
+          "question": "यह अक्षर क्या है?",
+          "character": "カ",
+          "options": ["ka (क)", "ki (कि)", "ku (कु)", "ke (के)"],
+          "correct_answer": 0,
+          "explanation": "यह 'ka' (क) है। काताकाना में विदेशी शब्दों के लिए उपयोग होता है।"
+        },
+        {
+          "type": "multiple_choice_meaning",
+          "question": "'ka' (क) को काताकाना में कैसे लिखते हैं?",
+          "options": ["カ", "キ", "ク", "ケ"],
+          "correct_answer": 0,
+          "explanation": "'ka' (क) को काताकाना में 'カ' लिखते हैं।"
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "___メラ",
+          "meaning": "कैमरा (kamera)",
+          "options": ["カ", "キ", "ク", "ケ"],
+          "correct_answer": 0,
+          "explanation": "カメラ (kamera) का अर्थ 'कैमरा' होता है।"
+        },
+        {
+          "type": "select_character",
+          "word": "カメラ",
+          "target_character": "カ",
+          "instruction": "'ka' अक्षर को शब्द में चुनें"
+        },
+        {
+          "type": "writing_keyboard",
+          "character": "カ",
+          "romaji": "ka",
+          "instruction": "रोमाजी टाइप करें"
+        }
+      ]
+    },
+    {
+      "character": "キ",
+      "romanization": "ki",
+      "hindi": "कि (ki)",
+      "example": "キー (kii)",
+      "exampleHindi": "चाबी (key)",
+      "exercises": [
+        {
+          "type": "multiple_choice_visual",
+          "question": "यह अक्षर क्या है?",
+          "character": "キ",
+          "options": ["ka (क)", "ki (कि)", "ku (कु)", "ke (के)"],
+          "correct_answer": 1,
+          "explanation": "यह 'ki' (कि) है।"
+        },
+        {
+          "type": "multiple_choice_meaning",
+          "question": "'ki' (कि) को काताकाना में कैसे लिखते हैं?",
+          "options": ["カ", "キ", "ク", "ケ"],
+          "correct_answer": 1,
+          "explanation": "'ki' (कि) को काताकाना में 'キ' लिखते हैं।"
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "___ー",
+          "meaning": "चाबी (kii)",
+          "options": ["カ", "キ", "ク", "ケ"],
+          "correct_answer": 1,
+          "explanation": "キー (kii) का अर्थ 'चाबी' होता है।"
+        },
+        {
+          "type": "select_character",
+          "word": "キー",
+          "target_character": "キ",
+          "instruction": "'ki' अक्षर को शब्द में चुनें"
+        },
+        {
+          "type": "writing_keyboard",
+          "character": "キ",
+          "romaji": "ki",
+          "instruction": "रोमाजी टाइप करें"
+        }
+      ]
+    },
+    {
+      "character": "ク",
+      "romanization": "ku",
+      "hindi": "कु (ku)",
+      "example": "クラス (kurasu)",
+      "exampleHindi": "कक्षा (class)",
+      "exercises": [
+        {
+          "type": "multiple_choice_visual",
+          "question": "यह अक्षर क्या है?",
+          "character": "ク",
+          "options": ["ka (क)", "ki (कि)", "ku (कु)", "ke (के)"],
+          "correct_answer": 2,
+          "explanation": "यह 'ku' (कु) है।"
+        },
+        {
+          "type": "multiple_choice_meaning",
+          "question": "'ku' (कु) को काताकाना में कैसे लिखते हैं?",
+          "options": ["カ", "キ", "ク", "ケ"],
+          "correct_answer": 2,
+          "explanation": "'ku' (कु) को काताकाना में 'ク' लिखते हैं।"
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "___ラス",
+          "meaning": "कक्षा (kurasu)",
+          "options": ["カ", "キ", "ク", "ケ"],
+          "correct_answer": 2,
+          "explanation": "クラス (kurasu) का अर्थ 'कक्षा' होता है।"
+        },
+        {
+          "type": "select_character",
+          "word": "クラス",
+          "target_character": "ク",
+          "instruction": "'ku' अक्षर को शब्द में चुनें"
+        },
+        {
+          "type": "writing_keyboard",
+          "character": "ク",
+          "romaji": "ku",
+          "instruction": "रोमाजी टाइप करें"
+        }
+      ]
+    },
+    {
+      "character": "ケ",
+      "romanization": "ke",
+      "hindi": "के (ke)",
+      "example": "ケーキ (keeki)",
+      "exampleHindi": "केक (cake)",
+      "exercises": [
+        {
+          "type": "multiple_choice_visual",
+          "question": "यह अक्षर क्या है?",
+          "character": "ケ",
+          "options": ["ka (क)", "ki (कि)", "ku (कु)", "ke (के)"],
+          "correct_answer": 3,
+          "explanation": "यह 'ke' (के) है।"
+        },
+        {
+          "type": "multiple_choice_meaning",
+          "question": "'ke' (के) को काताकाना में कैसे लिखते हैं?",
+          "options": ["カ", "キ", "ク", "ケ"],
+          "correct_answer": 3,
+          "explanation": "'ke' (के) को काताकाना में 'ケ' लिखते हैं।"
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "___ーキ",
+          "meaning": "केक (keeki)",
+          "options": ["カ", "キ", "ク", "ケ"],
+          "correct_answer": 3,
+          "explanation": "ケーキ (keeki) का अर्थ 'केक' होता है।"
+        },
+        {
+          "type": "select_character",
+          "word": "ケーキ",
+          "target_character": "ケ",
+          "instruction": "'ke' अक्षर को शब्द में चुनें"
+        },
+        {
+          "type": "writing_keyboard",
+          "character": "ケ",
+          "romaji": "ke",
+          "instruction": "रोमाजी टाइप करें"
+        }
+      ]
+    },
+    {
+      "character": "コ",
+      "romanization": "ko",
+      "hindi": "को (ko)",
+      "example": "コーヒー (koohii)",
+      "exampleHindi": "कॉफी (coffee)",
+      "exercises": [
+        {
+          "type": "multiple_choice_visual",
+          "question": "यह अक्षर क्या है?",
+          "character": "コ",
+          "options": ["ka (क)", "ki (कि)", "ku (कु)", "ko (को)"],
+          "correct_answer": 3,
+          "explanation": "यह 'ko' (को) है।"
+        },
+        {
+          "type": "multiple_choice_meaning",
+          "question": "'ko' (को) को काताकाना में कैसे लिखते हैं?",
+          "options": ["カ", "キ", "ク", "コ"],
+          "correct_answer": 3,
+          "explanation": "'ko' (को) को काताकाना में 'コ' लिखते हैं।"
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "___ーヒー",
+          "meaning": "कॉफी (koohii)",
+          "options": ["カ", "キ", "ク", "コ"],
+          "correct_answer": 3,
+          "explanation": "コーヒー (koohii) का अर्थ 'कॉफी' होता है।"
+        },
+        {
+          "type": "select_character",
+          "word": "コーヒー",
+          "target_character": "コ",
+          "instruction": "'ko' अक्षर को शब्द में चुनें"
+        },
+        {
+          "type": "writing_keyboard",
+          "character": "コ",
+          "romaji": "ko",
+          "instruction": "रोमाजी टाइप करें"
+        }
+      ]
+    },
+    {
+      "character": "サ",
+      "romanization": "sa",
+      "hindi": "स (sa)",
+      "example": "サッカー (sakkaa)",
+      "exampleHindi": "फुटबॉल (football)",
+      "exercises": [
+        {
+          "type": "multiple_choice_visual",
+          "question": "यह अक्षर क्या है?",
+          "character": "サ",
+          "options": ["sa (स)", "shi (शि)", "su (सु)", "se (से)"],
+          "correct_answer": 0,
+          "explanation": "यह 'sa' (स) है।"
+        },
+        {
+          "type": "multiple_choice_meaning",
+          "question": "'sa' (स) को काताकाना में कैसे लिखते हैं?",
+          "options": ["サ", "シ", "ス", "セ"],
+          "correct_answer": 0,
+          "explanation": "'sa' (स) को काताकाना में 'サ' लिखते हैं।"
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "___ッカー",
+          "meaning": "फुटबॉल (sakkaa)",
+          "options": ["サ", "シ", "ス", "セ"],
+          "correct_answer": 0,
+          "explanation": "サッカー (sakkaa) का अर्थ 'फुटबॉल' होता है।"
+        },
+        {
+          "type": "select_character",
+          "word": "サッカー",
+          "target_character": "サ",
+          "instruction": "'sa' अक्षर को शब्द में चुनें"
+        },
+        {
+          "type": "writing_keyboard",
+          "character": "サ",
+          "romaji": "sa",
+          "instruction": "रोमाजी टाइप करें"
+        }
+      ]
+    },
+    {
+      "character": "シ",
+      "romanization": "shi",
+      "hindi": "शि (shi)",
+      "example": "シート (shiito)",
+      "exampleHindi": "सीट (seat)",
+      "exercises": [
+        {
+          "type": "multiple_choice_visual",
+          "question": "यह अक्षर क्या है?",
+          "character": "シ",
+          "options": ["sa (स)", "shi (शि)", "su (सु)", "se (से)"],
+          "correct_answer": 1,
+          "explanation": "यह 'shi' (शि) है।"
+        },
+        {
+          "type": "multiple_choice_meaning",
+          "question": "'shi' (शि) को काताकाना में कैसे लिखते हैं?",
+          "options": ["サ", "シ", "ス", "セ"],
+          "correct_answer": 1,
+          "explanation": "'shi' (शि) को काताकाना में 'シ' लिखते हैं।"
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "___ート",
+          "meaning": "सीट (shiito)",
+          "options": ["サ", "シ", "ス", "セ"],
+          "correct_answer": 1,
+          "explanation": "シート (shiito) का अर्थ 'सीट' होता है।"
+        },
+        {
+          "type": "select_character",
+          "word": "シート",
+          "target_character": "シ",
+          "instruction": "'shi' अक्षर को शब्द में चुनें"
+        },
+        {
+          "type": "writing_keyboard",
+          "character": "シ",
+          "romaji": "shi",
+          "instruction": "रोमाजी टाइप करें"
+        }
+      ]
+    },
+    {
+      "character": "ス",
+      "romanization": "su",
+      "hindi": "सु (su)",
+      "example": "スカート (sukaato)",
+      "exampleHindi": "स्कर्ट (skirt)",
+      "exercises": [
+        {
+          "type": "multiple_choice_visual",
+          "question": "यह अक्षर क्या है?",
+          "character": "ス",
+          "options": ["sa (स)", "shi (शि)", "su (सु)", "se (से)"],
+          "correct_answer": 2,
+          "explanation": "यह 'su' (सु) है।"
+        },
+        {
+          "type": "multiple_choice_meaning",
+          "question": "'su' (सु) को काताकाना में कैसे लिखते हैं?",
+          "options": ["サ", "シ", "ス", "セ"],
+          "correct_answer": 2,
+          "explanation": "'su' (सु) को काताकाना में 'ス' लिखते हैं।"
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "___カート",
+          "meaning": "स्कर्ट (sukaato)",
+          "options": ["サ", "シ", "ス", "セ"],
+          "correct_answer": 2,
+          "explanation": "スカート (sukaato) का अर्थ 'स्कर्ट' होता है।"
+        },
+        {
+          "type": "select_character",
+          "word": "スカート",
+          "target_character": "ス",
+          "instruction": "'su' अक्षर को शब्द में चुनें"
+        },
+        {
+          "type": "writing_keyboard",
+          "character": "ス",
+          "romaji": "su",
+          "instruction": "रोमाजी टाइप करें"
+        }
+      ]
+    },
+    {
+      "character": "セ",
+      "romanization": "se",
+      "hindi": "से (se)",
+      "example": "セーター (seetaa)",
+      "exampleHindi": "स्वेटर (sweater)",
+      "exercises": [
+        {
+          "type": "multiple_choice_visual",
+          "question": "यह अक्षर क्या है?",
+          "character": "セ",
+          "options": ["sa (स)", "shi (शि)", "su (सु)", "se (से)"],
+          "correct_answer": 3,
+          "explanation": "यह 'se' (से) है।"
+        },
+        {
+          "type": "multiple_choice_meaning",
+          "question": "'se' (से) को काताकाना में कैसे लिखते हैं?",
+          "options": ["サ", "シ", "ス", "セ"],
+          "correct_answer": 3,
+          "explanation": "'se' (से) को काताकाना में 'セ' लिखते हैं।"
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "___ーター",
+          "meaning": "स्वेटर (seetaa)",
+          "options": ["サ", "シ", "ス", "セ"],
+          "correct_answer": 3,
+          "explanation": "セーター (seetaa) का अर्थ 'स्वेटर' होता है।"
+        },
+        {
+          "type": "select_character",
+          "word": "セーター",
+          "target_character": "セ",
+          "instruction": "'se' अक्षर को शब्द में चुनें"
+        },
+        {
+          "type": "writing_keyboard",
+          "character": "セ",
+          "romaji": "se",
+          "instruction": "रोमाजी टाइप करें"
+        }
+      ]
+    },
+    {
+      "character": "ソ",
+      "romanization": "so",
+      "hindi": "सो (so)",
+      "example": "ソファー (sofaa)",
+      "exampleHindi": "सोफा (sofa)",
+      "exercises": [
+        {
+          "type": "multiple_choice_visual",
+          "question": "यह अक्षर क्या है?",
+          "character": "ソ",
+          "options": ["sa (स)", "shi (शि)", "su (सु)", "so (सो)"],
+          "correct_answer": 3,
+          "explanation": "यह 'so' (सो) है।"
+        },
+        {
+          "type": "multiple_choice_meaning",
+          "question": "'so' (सो) को काताकाना में कैसे लिखते हैं?",
+          "options": ["サ", "シ", "ス", "ソ"],
+          "correct_answer": 3,
+          "explanation": "'so' (सो) को काताकाना में 'ソ' लिखते हैं।"
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "___ファー",
+          "meaning": "सोफा (sofaa)",
+          "options": ["サ", "シ", "ス", "ソ"],
+          "correct_answer": 3,
+          "explanation": "ソファー (sofaa) का अर्थ 'सोफा' होता है।"
+        },
+        {
+          "type": "select_character",
+          "word": "ソファー",
+          "target_character": "ソ",
+          "instruction": "'so' अक्षर को शब्द में चुनें"
+        },
+        {
+          "type": "writing_keyboard",
+          "character": "ソ",
+          "romaji": "so",
+          "instruction": "रोमाजी टाइप करें"
+        }
+      ]
+    },
+    {
+      "character": "タ",
+      "romanization": "ta",
+      "hindi": "त (ta)",
+      "example": "タクシー (takushii)",
+      "exampleHindi": "टैक्सी (taxi)",
+      "exercises": [
+        {
+          "type": "multiple_choice_visual",
+          "question": "यह अक्षर क्या है?",
+          "character": "タ",
+          "options": ["ta (त)", "chi (चि)", "tsu (त्सु)", "te (ते)"],
+          "correct_answer": 0,
+          "explanation": "यह 'ta' (त) है।"
+        },
+        {
+          "type": "multiple_choice_meaning",
+          "question": "'ta' (त) को काताकाना में कैसे लिखते हैं?",
+          "options": ["タ", "チ", "ツ", "テ"],
+          "correct_answer": 0,
+          "explanation": "'ta' (त) को काताकाना में 'タ' लिखते हैं।"
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "___クシー",
+          "meaning": "टैक्सी (takushii)",
+          "options": ["タ", "チ", "ツ", "テ"],
+          "correct_answer": 0,
+          "explanation": "タクシー (takushii) का अर्थ 'टैक्सी' होता है।"
+        },
+        {
+          "type": "select_character",
+          "word": "タクシー",
+          "target_character": "タ",
+          "instruction": "'ta' अक्षर को शब्द में चुनें"
+        },
+        {
+          "type": "writing_keyboard",
+          "character": "タ",
+          "romaji": "ta",
+          "instruction": "रोमाजी टाइप करें"
+        }
+      ]
+    },
+    {
+      "character": "チ",
+      "romanization": "chi",
+      "hindi": "चि (chi)",
+      "example": "チーズ (chiizu)",
+      "exampleHindi": "चीज़ (cheese)",
+      "exercises": [
+        {
+          "type": "multiple_choice_visual",
+          "question": "यह अक्षर क्या है?",
+          "character": "チ",
+          "options": ["ta (त)", "chi (चि)", "tsu (त्सु)", "te (ते)"],
+          "correct_answer": 1,
+          "explanation": "यह 'chi' (चि) है।"
+        },
+        {
+          "type": "multiple_choice_meaning",
+          "question": "'chi' (चि) को काताकाना में कैसे लिखते हैं?",
+          "options": ["タ", "チ", "ツ", "テ"],
+          "correct_answer": 1,
+          "explanation": "'chi' (चि) को काताकाना में 'チ' लिखते हैं।"
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "___ーズ",
+          "meaning": "चीज़ (chiizu)",
+          "options": ["タ", "チ", "ツ", "テ"],
+          "correct_answer": 1,
+          "explanation": "チーズ (chiizu) का अर्थ 'चीज़' होता है।"
+        },
+        {
+          "type": "select_character",
+          "word": "チーズ",
+          "target_character": "チ",
+          "instruction": "'chi' अक्षर को शब्द में चुनें"
+        },
+        {
+          "type": "writing_keyboard",
+          "character": "チ",
+          "romaji": "chi",
+          "instruction": "रोमाजी टाइप करें"
+        }
+      ]
+    },
+    {
+      "character": "ツ",
+      "romanization": "tsu",
+      "hindi": "त्सु (tsu)",
+      "example": "ツアー (tsuaa)",
+      "exampleHindi": "टूर (tour)",
+      "exercises": [
+        {
+          "type": "multiple_choice_visual",
+          "question": "यह अक्षर क्या है?",
+          "character": "ツ",
+          "options": ["ta (त)", "chi (चि)", "tsu (त्सु)", "te (ते)"],
+          "correct_answer": 2,
+          "explanation": "यह 'tsu' (त्सु) है।"
+        },
+        {
+          "type": "multiple_choice_meaning",
+          "question": "'tsu' (त्सु) को काताकाना में कैसे लिखते हैं?",
+          "options": ["タ", "チ", "ツ", "テ"],
+          "correct_answer": 2,
+          "explanation": "'tsu' (त्सु) को काताकाना में 'ツ' लिखते हैं।"
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "___アー",
+          "meaning": "टूर (tsuaa)",
+          "options": ["タ", "チ", "ツ", "テ"],
+          "correct_answer": 2,
+          "explanation": "ツアー (tsuaa) का अर्थ 'टूर' होता है।"
+        },
+        {
+          "type": "select_character",
+          "word": "ツアー",
+          "target_character": "ツ",
+          "instruction": "'tsu' अक्षर को शब्द में चुनें"
+        },
+        {
+          "type": "writing_keyboard",
+          "character": "ツ",
+          "romaji": "tsu",
+          "instruction": "रोमाजी टाइप करें"
+        }
+      ]
+    },
+    {
+      "character": "テ",
+      "romanization": "te",
+      "hindi": "ते (te)",
+      "example": "テレビ (terebi)",
+      "exampleHindi": "टेलीविज़न (television)",
+      "exercises": [
+        {
+          "type": "multiple_choice_visual",
+          "question": "यह अक्षर क्या है?",
+          "character": "テ",
+          "options": ["ta (त)", "chi (चि)", "tsu (त्सु)", "te (ते)"],
+          "correct_answer": 3,
+          "explanation": "यह 'te' (ते) है।"
+        },
+        {
+          "type": "multiple_choice_meaning",
+          "question": "'te' (ते) को काताकाना में कैसे लिखते हैं?",
+          "options": ["タ", "チ", "ツ", "テ"],
+          "correct_answer": 3,
+          "explanation": "'te' (ते) को काताकाना में 'テ' लिखते हैं।"
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "___レビ",
+          "meaning": "टेलीविज़न (terebi)",
+          "options": ["タ", "チ", "ツ", "テ"],
+          "correct_answer": 3,
+          "explanation": "テレビ (terebi) का अर्थ 'टेलीविज़न' होता है।"
+        },
+        {
+          "type": "select_character",
+          "word": "テレビ",
+          "target_character": "テ",
+          "instruction": "'te' अक्षर को शब्द में चुनें"
+        },
+        {
+          "type": "writing_keyboard",
+          "character": "テ",
+          "romaji": "te",
+          "instruction": "रोमाजी टाइप करें"
+        }
+      ]
+    },
+    {
+      "character": "ト",
+      "romanization": "to",
+      "hindi": "तो (to)",
+      "example": "トマト (tomato)",
+      "exampleHindi": "टमाटर (tomato)",
+      "exercises": [
+        {
+          "type": "multiple_choice_visual",
+          "question": "यह अक्षर क्या है?",
+          "character": "ト",
+          "options": ["ta (त)", "chi (चि)", "tsu (त्सु)", "to (तो)"],
+          "correct_answer": 3,
+          "explanation": "यह 'to' (तो) है।"
+        },
+        {
+          "type": "multiple_choice_meaning",
+          "question": "'to' (तो) को काताकाना में कैसे लिखते हैं?",
+          "options": ["タ", "チ", "ツ", "ト"],
+          "correct_answer": 3,
+          "explanation": "'to' (तो) को काताकाना में 'ト' लिखते हैं।"
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "___マト",
+          "meaning": "टमाटर (tomato)",
+          "options": ["タ", "チ", "ツ", "ト"],
+          "correct_answer": 3,
+          "explanation": "トマト (tomato) का अर्थ 'टमाटर' होता है।"
+        },
+        {
+          "type": "select_character",
+          "word": "トマト",
+          "target_character": "ト",
+          "instruction": "'to' अक्षर को शब्द में चुनें"
+        },
+        {
+          "type": "writing_keyboard",
+          "character": "ト",
+          "romaji": "to",
+          "instruction": "रोमाजी टाइप करें"
+        }
+      ]
+    },
+    {
+      "character": "ナ",
+      "romanization": "na",
+      "hindi": "न (na)",
+      "example": "ナイフ (naifu)",
+      "exampleHindi": "चाकू (knife)",
+      "exercises": [
+        {
+          "type": "multiple_choice_visual",
+          "question": "यह अक्षर क्या है?",
+          "character": "ナ",
+          "options": ["na (न)", "ni (नि)", "nu (नु)", "ne (ने)"],
+          "correct_answer": 0,
+          "explanation": "यह 'na' (न) है।"
+        },
+        {
+          "type": "multiple_choice_meaning",
+          "question": "'na' (न) को काताकाना में कैसे लिखते हैं?",
+          "options": ["ナ", "ニ", "ヌ", "ネ"],
+          "correct_answer": 0,
+          "explanation": "'na' (न) को काताकाना में 'ナ' लिखते हैं।"
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "___イフ",
+          "meaning": "चाकू (naifu)",
+          "options": ["ナ", "ニ", "ヌ", "ネ"],
+          "correct_answer": 0,
+          "explanation": "ナイフ (naifu) का अर्थ 'चाकू' होता है।"
+        },
+        {
+          "type": "select_character",
+          "word": "ナイフ",
+          "target_character": "ナ",
+          "instruction": "'na' अक्षर को शब्द में चुनें"
+        },
+        {
+          "type": "writing_keyboard",
+          "character": "ナ",
+          "romaji": "na",
+          "instruction": "रोमाजी टाइप करें"
+        }
+      ]
+    },
+    {
+      "character": "ニ",
+      "romanization": "ni",
+      "hindi": "नि (ni)",
+      "example": "ニット (nitto)",
+      "exampleHindi": "निट (knit)",
+      "exercises": [
+        {
+          "type": "multiple_choice_visual",
+          "question": "यह अक्षर क्या है?",
+          "character": "ニ",
+          "options": ["na (न)", "ni (नि)", "nu (नु)", "ne (ने)"],
+          "correct_answer": 1,
+          "explanation": "यह 'ni' (नि) है।"
+        },
+        {
+          "type": "multiple_choice_meaning",
+          "question": "'ni' (नि) को काताकाना में कैसे लिखते हैं?",
+          "options": ["ナ", "ニ", "ヌ", "ネ"],
+          "correct_answer": 1,
+          "explanation": "'ni' (नि) को काताकाना में 'ニ' लिखते हैं।"
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "___ット",
+          "meaning": "निट (nitto)",
+          "options": ["ナ", "ニ", "ヌ", "ネ"],
+          "correct_answer": 1,
+          "explanation": "ニット (nitto) का अर्थ 'निट' होता है।"
+        },
+        {
+          "type": "select_character",
+          "word": "ニット",
+          "target_character": "ニ",
+          "instruction": "'ni' अक्षर को शब्द में चुनें"
+        },
+        {
+          "type": "writing_keyboard",
+          "character": "ニ",
+          "romaji": "ni",
+          "instruction": "रोमाजी टाइप करें"
+        }
+      ]
+    },
+    {
+      "character": "ヌ",
+      "romanization": "nu",
+      "hindi": "नु (nu)",
+      "example": "ヌードル (nuudoru)",
+      "exampleHindi": "नूडल (noodle)",
+      "exercises": [
+        {
+          "type": "multiple_choice_visual",
+          "question": "यह अक्षर क्या है?",
+          "character": "ヌ",
+          "options": ["na (न)", "ni (नि)", "nu (नु)", "ne (ने)"],
+          "correct_answer": 2,
+          "explanation": "यह 'nu' (नु) है।"
+        },
+        {
+          "type": "multiple_choice_meaning",
+          "question": "'nu' (नु) को काताकाना में कैसे लिखते हैं?",
+          "options": ["ナ", "ニ", "ヌ", "ネ"],
+          "correct_answer": 2,
+          "explanation": "'nu' (नु) को काताकाना में 'ヌ' लिखते हैं।"
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "___ードル",
+          "meaning": "नूडल (nuudoru)",
+          "options": ["ナ", "ニ", "ヌ", "ネ"],
+          "correct_answer": 2,
+          "explanation": "ヌードル (nuudoru) का अर्थ 'नूडल' होता है।"
+        },
+        {
+          "type": "select_character",
+          "word": "ヌードル",
+          "target_character": "ヌ",
+          "instruction": "'nu' अक्षर को शब्द में चुनें"
+        },
+        {
+          "type": "writing_keyboard",
+          "character": "ヌ",
+          "romaji": "nu",
+          "instruction": "रोमाजी टाइप करें"
+        }
+      ]
+    },
+    {
+      "character": "ネ",
+      "romanization": "ne",
+      "hindi": "ने (ne)",
+      "example": "ネクタイ (nekutai)",
+      "exampleHindi": "टाई (tie)",
+      "exercises": [
+        {
+          "type": "multiple_choice_visual",
+          "question": "यह अक्षर क्या है?",
+          "character": "ネ",
+          "options": ["na (न)", "ni (नि)", "nu (नु)", "ne (ने)"],
+          "correct_answer": 3,
+          "explanation": "यह 'ne' (ने) है।"
+        },
+        {
+          "type": "multiple_choice_meaning",
+          "question": "'ne' (ने) को काताकाना में कैसे लिखते हैं?",
+          "options": ["ナ", "ニ", "ヌ", "ネ"],
+          "correct_answer": 3,
+          "explanation": "'ne' (ने) को काताकाना में 'ネ' लिखते हैं।"
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "___クタイ",
+          "meaning": "टाई (nekutai)",
+          "options": ["ナ", "ニ", "ヌ", "ネ"],
+          "correct_answer": 3,
+          "explanation": "ネクタイ (nekutai) का अर्थ 'टाई' होता है।"
+        },
+        {
+          "type": "select_character",
+          "word": "ネクタイ",
+          "target_character": "ネ",
+          "instruction": "'ne' अक्षर को शब्द में चुनें"
+        },
+        {
+          "type": "writing_keyboard",
+          "character": "ネ",
+          "romaji": "ne",
+          "instruction": "रोमाजी टाइप करें"
+        }
+      ]
+    },
+    {
+      "character": "ノ",
+      "romanization": "no",
+      "hindi": "नो (no)",
+      "example": "ノート (nooto)",
+      "exampleHindi": "नोटबुक (notebook)",
+      "exercises": [
+        {
+          "type": "multiple_choice_visual",
+          "question": "यह अक्षर क्या है?",
+          "character": "ノ",
+          "options": ["na (न)", "ni (नि)", "nu (नु)", "no (नो)"],
+          "correct_answer": 3,
+          "explanation": "यह 'no' (नो) है।"
+        },
+        {
+          "type": "multiple_choice_meaning",
+          "question": "'no' (नो) को काताकाना में कैसे लिखते हैं?",
+          "options": ["ナ", "ニ", "ヌ", "ノ"],
+          "correct_answer": 3,
+          "explanation": "'no' (नो) को काताकाना में 'ノ' लिखते हैं।"
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "___ート",
+          "meaning": "नोटबुक (nooto)",
+          "options": ["ナ", "ニ", "ヌ", "ノ"],
+          "correct_answer": 3,
+          "explanation": "ノート (nooto) का अर्थ 'नोटबुक' होता है।"
+        },
+        {
+          "type": "select_character",
+          "word": "ノート",
+          "target_character": "ノ",
+          "instruction": "'no' अक्षर को शब्द में चुनें"
+        },
+        {
+          "type": "writing_keyboard",
+          "character": "ノ",
+          "romaji": "no",
+          "instruction": "रोमाजी टाइप करें"
+        }
+      ]
+    },
+    {
+      "character": "ハ",
+      "romanization": "ha",
+      "hindi": "ह (ha)",
+      "example": "ハンバーガー (hanbaagaa)",
+      "exampleHindi": "हैमबर्गर (hamburger)",
+      "exercises": [
+        {
+          "type": "multiple_choice_visual",
+          "question": "यह अक्षर क्या है?",
+          "character": "ハ",
+          "options": ["ha (ह)", "hi (हि)", "fu (फु)", "he (हे)"],
+          "correct_answer": 0,
+          "explanation": "यह 'ha' (ह) है।"
+        },
+        {
+          "type": "multiple_choice_meaning",
+          "question": "'ha' (ह) को काताकाना में कैसे लिखते हैं?",
+          "options": ["ハ", "ヒ", "フ", "ヘ"],
+          "correct_answer": 0,
+          "explanation": "'ha' (ह) को काताकाना में 'ハ' लिखते हैं।"
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "___ンバーガー",
+          "meaning": "हैमबर्गर (hanbaagaa)",
+          "options": ["ハ", "ヒ", "フ", "ヘ"],
+          "correct_answer": 0,
+          "explanation": "ハンバーガー (hanbaagaa) का अर्थ 'हैमबर्गर' होता है।"
+        },
+        {
+          "type": "select_character",
+          "word": "ハンバーガー",
+          "target_character": "ハ",
+          "instruction": "'ha' अक्षर को शब्द में चुनें"
+        },
+        {
+          "type": "writing_keyboard",
+          "character": "ハ",
+          "romaji": "ha",
+          "instruction": "रोमाजी टाइप करें"
+        }
+      ]
+    },
+    {
+      "character": "ヒ",
+      "romanization": "hi",
+      "hindi": "हि (hi)",
+      "example": "ヒーター (hiitaa)",
+      "exampleHindi": "हीटर (heater)",
+      "exercises": [
+        {
+          "type": "multiple_choice_visual",
+          "question": "यह अक्षर क्या है?",
+          "character": "ヒ",
+          "options": ["ha (ह)", "hi (हि)", "fu (फु)", "he (हे)"],
+          "correct_answer": 1,
+          "explanation": "यह 'hi' (हि) है।"
+        },
+        {
+          "type": "multiple_choice_meaning",
+          "question": "'hi' (हि) को काताकाना में कैसे लिखते हैं?",
+          "options": ["ハ", "ヒ", "フ", "ヘ"],
+          "correct_answer": 1,
+          "explanation": "'hi' (हि) को काताकाना में 'ヒ' लिखते हैं।"
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "___ーター",
+          "meaning": "हीटर (hiitaa)",
+          "options": ["ハ", "ヒ", "フ", "ヘ"],
+          "correct_answer": 1,
+          "explanation": "ヒーター (hiitaa) का अर्थ 'हीटर' होता है।"
+        },
+        {
+          "type": "select_character",
+          "word": "ヒーター",
+          "target_character": "ヒ",
+          "instruction": "'hi' अक्षर को शब्द में चुनें"
+        },
+        {
+          "type": "writing_keyboard",
+          "character": "ヒ",
+          "romaji": "hi",
+          "instruction": "रोमाजी टाइप करें"
+        }
+      ]
+    },
+    {
+      "character": "フ",
+      "romanization": "fu",
+      "hindi": "फु (fu)",
+      "example": "フライドポテト (furaidopoteto)",
+      "exampleHindi": "फ्रेंच फ्राइज़ (french fries)",
+      "exercises": [
+        {
+          "type": "multiple_choice_visual",
+          "question": "यह अक्षर क्या है?",
+          "character": "フ",
+          "options": ["ha (ह)", "hi (हि)", "fu (फु)", "he (हे)"],
+          "correct_answer": 2,
+          "explanation": "यह 'fu' (फु) है।"
+        },
+        {
+          "type": "multiple_choice_meaning",
+          "question": "'fu' (फु) को काताकाना में कैसे लिखते हैं?",
+          "options": ["ハ", "ヒ", "フ", "ヘ"],
+          "correct_answer": 2,
+          "explanation": "'fu' (फु) को काताकाना में 'フ' लिखते हैं।"
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "___ライドポテト",
+          "meaning": "फ्रेंच फ्राइज़ (furaidopoteto)",
+          "options": ["ハ", "ヒ", "フ", "ヘ"],
+          "correct_answer": 2,
+          "explanation": "フライドポテト (furaidopoteto) का अर्थ 'फ्रेंच फ्राइज़' होता है।"
+        },
+        {
+          "type": "select_character",
+          "word": "フライドポテト",
+          "target_character": "フ",
+          "instruction": "'fu' अक्षर को शब्द में चुनें"
+        },
+        {
+          "type": "writing_keyboard",
+          "character": "フ",
+          "romaji": "fu",
+          "instruction": "रोमाजी टाइप करें"
+        }
+      ]
+    },
+    {
+      "character": "ヘ",
+      "romanization": "he",
+      "hindi": "हे (he)",
+      "example": "ヘア (hea)",
+      "exampleHindi": "बाल (hair)",
+      "exercises": [
+        {
+          "type": "multiple_choice_visual",
+          "question": "यह अक्षर क्या है?",
+          "character": "ヘ",
+          "options": ["ha (ह)", "hi (हि)", "fu (फु)", "he (हे)"],
+          "correct_answer": 3,
+          "explanation": "यह 'he' (हे) है।"
+        },
+        {
+          "type": "multiple_choice_meaning",
+          "question": "'he' (हे) को काताकाना में कैसे लिखते हैं?",
+          "options": ["ハ", "ヒ", "フ", "ヘ"],
+          "correct_answer": 3,
+          "explanation": "'he' (हे) को काताकाना में 'ヘ' लिखते हैं।"
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "___ア",
+          "meaning": "बाल (hea)",
+          "options": ["ハ", "ヒ", "フ", "ヘ"],
+          "correct_answer": 3,
+          "explanation": "ヘア (hea) का अर्थ 'बाल' होता है।"
+        },
+        {
+          "type": "select_character",
+          "word": "ヘア",
+          "target_character": "ヘ",
+          "instruction": "'he' अक्षर को शब्द में चुनें"
+        },
+        {
+          "type": "writing_keyboard",
+          "character": "ヘ",
+          "romaji": "he",
+          "instruction": "रोमाजी टाइप करें"
+        }
+      ]
+    },
+    {
+      "character": "ホ",
+      "romanization": "ho",
+      "hindi": "हो (ho)",
+      "example": "ホテル (hoteru)",
+      "exampleHindi": "होटल (hotel)",
+      "exercises": [
+        {
+          "type": "multiple_choice_visual",
+          "question": "यह अक्षर क्या है?",
+          "character": "ホ",
+          "options": ["ha (ह)", "hi (हि)", "fu (फु)", "ho (हो)"],
+          "correct_answer": 3,
+          "explanation": "यह 'ho' (हो) है।"
+        },
+        {
+          "type": "multiple_choice_meaning",
+          "question": "'ho' (हो) को काताकाना में कैसे लिखते हैं?",
+          "options": ["ハ", "ヒ", "フ", "ホ"],
+          "correct_answer": 3,
+          "explanation": "'ho' (हो) को काताकाना में 'ホ' लिखते हैं।"
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "___テル",
+          "meaning": "होटल (hoteru)",
+          "options": ["ハ", "ヒ", "フ", "ホ"],
+          "correct_answer": 3,
+          "explanation": "ホテル (hoteru) का अर्थ 'होटल' होता है।"
+        },
+        {
+          "type": "select_character",
+          "word": "ホテル",
+          "target_character": "ホ",
+          "instruction": "'ho' अक्षर को शब्द में चुनें"
+        },
+        {
+          "type": "writing_keyboard",
+          "character": "ホ",
+          "romaji": "ho",
+          "instruction": "रोमाजी टाइप करें"
+        }
+      ]
+    },
+    {
+      "character": "マ",
+      "romanization": "ma",
+      "hindi": "म (ma)",
+      "example": "マンション (manshon)",
+      "exampleHindi": "अपार्टमेंट (apartment)",
+      "exercises": [
+        {
+          "type": "multiple_choice_visual",
+          "question": "यह अक्षर क्या है?",
+          "character": "マ",
+          "options": ["ma (म)", "mi (मि)", "mu (मु)", "me (मे)"],
+          "correct_answer": 0,
+          "explanation": "यह 'ma' (म) है।"
+        },
+        {
+          "type": "multiple_choice_meaning",
+          "question": "'ma' (म) को काताकाना में कैसे लिखते हैं?",
+          "options": ["マ", "ミ", "ム", "メ"],
+          "correct_answer": 0,
+          "explanation": "'ma' (म) को काताकाना में 'マ' लिखते हैं।"
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "___ンション",
+          "meaning": "अपार्टमेंट (manshon)",
+          "options": ["マ", "ミ", "ム", "メ"],
+          "correct_answer": 0,
+          "explanation": "マンション (manshon) का अर्थ 'अपार्टमेंट' होता है।"
+        },
+        {
+          "type": "select_character",
+          "word": "マンション",
+          "target_character": "マ",
+          "instruction": "'ma' अक्षर को शब्द में चुनें"
+        },
+        {
+          "type": "writing_keyboard",
+          "character": "マ",
+          "romaji": "ma",
+          "instruction": "रोमाजी टाइप करें"
+        }
+      ]
+    },
+    {
+      "character": "ミ",
+      "romanization": "mi",
+      "hindi": "मि (mi)",
+      "example": "ミルク (miruku)",
+      "exampleHindi": "दूध (milk)",
+      "exercises": [
+        {
+          "type": "multiple_choice_visual",
+          "question": "यह अक्षर क्या है?",
+          "character": "ミ",
+          "options": ["ma (म)", "mi (मि)", "mu (मु)", "me (मे)"],
+          "correct_answer": 1,
+          "explanation": "यह 'mi' (मि) है।"
+        },
+        {
+          "type": "multiple_choice_meaning",
+          "question": "'mi' (मि) को काताकाना में कैसे लिखते हैं?",
+          "options": ["マ", "ミ", "ム", "メ"],
+          "correct_answer": 1,
+          "explanation": "'mi' (मि) को काताकाना में 'ミ' लिखते हैं।"
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "___ルク",
+          "meaning": "दूध (miruku)",
+          "options": ["マ", "ミ", "ム", "メ"],
+          "correct_answer": 1,
+          "explanation": "ミルク (miruku) का अर्थ 'दूध' होता है।"
+        },
+        {
+          "type": "select_character",
+          "word": "ミルク",
+          "target_character": "ミ",
+          "instruction": "'mi' अक्षर को शब्द में चुनें"
+        },
+        {
+          "type": "writing_keyboard",
+          "character": "ミ",
+          "romaji": "mi",
+          "instruction": "रोमाजी टाइप करें"
+        }
+      ]
+    },
+    {
+      "character": "ム",
+      "romanization": "mu",
+      "hindi": "मु (mu)",
+      "example": "ムービー (muubii)",
+      "exampleHindi": "मूवी (movie)",
+      "exercises": [
+        {
+          "type": "multiple_choice_visual",
+          "question": "यह अक्षर क्या है?",
+          "character": "ム",
+          "options": ["ma (म)", "mi (मि)", "mu (मु)", "me (मे)"],
+          "correct_answer": 2,
+          "explanation": "यह 'mu' (मु) है।"
+        },
+        {
+          "type": "multiple_choice_meaning",
+          "question": "'mu' (मु) को काताकाना में कैसे लिखते हैं?",
+          "options": ["マ", "ミ", "ム", "メ"],
+          "correct_answer": 2,
+          "explanation": "'mu' (मु) को काताकाना में 'ム' लिखते हैं।"
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "___ービー",
+          "meaning": "मूवी (muubii)",
+          "options": ["マ", "ミ", "ム", "メ"],
+          "correct_answer": 2,
+          "explanation": "ムービー (muubii) का अर्थ 'मूवी' होता है।"
+        },
+        {
+          "type": "select_character",
+          "word": "ムービー",
+          "target_character": "ム",
+          "instruction": "'mu' अक्षर को शब्द में चुनें"
+        },
+        {
+          "type": "writing_keyboard",
+          "character": "ム",
+          "romaji": "mu",
+          "instruction": "रोमाजी टाइप करें"
+        }
+      ]
+    },
+    {
+      "character": "メ",
+      "romanization": "me",
+      "hindi": "मे (me)",
+      "example": "メニュー (menyuu)",
+      "exampleHindi": "मेनू (menu)",
+      "exercises": [
+        {
+          "type": "multiple_choice_visual",
+          "question": "यह अक्षर क्या है?",
+          "character": "メ",
+          "options": ["ma (म)", "mi (मि)", "mu (मु)", "me (मे)"],
+          "correct_answer": 3,
+          "explanation": "यह 'me' (मे) है।"
+        },
+        {
+          "type": "multiple_choice_meaning",
+          "question": "'me' (मे) को काताकाना में कैसे लिखते हैं?",
+          "options": ["マ", "ミ", "ム", "メ"],
+          "correct_answer": 3,
+          "explanation": "'me' (मे) को काताकाना में 'メ' लिखते हैं।"
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "___ニュー",
+          "meaning": "मेनू (menyuu)",
+          "options": ["マ", "ミ", "ム", "メ"],
+          "correct_answer": 3,
+          "explanation": "メニュー (menyuu) का अर्थ 'मेनू' होता है।"
+        },
+        {
+          "type": "select_character",
+          "word": "メニュー",
+          "target_character": "メ",
+          "instruction": "'me' अक्षर को शब्द में चुनें"
+        },
+        {
+          "type": "writing_keyboard",
+          "character": "メ",
+          "romaji": "me",
+          "instruction": "रोमाजी टाइप करें"
+        }
+      ]
+    },
+    {
+      "character": "モ",
+      "romanization": "mo",
+      "hindi": "मो (mo)",
+      "example": "モーター (mootaa)",
+      "exampleHindi": "मोटर (motor)",
+      "exercises": [
+        {
+          "type": "multiple_choice_visual",
+          "question": "यह अक्षर क्या है?",
+          "character": "モ",
+          "options": ["ma (म)", "mi (मि)", "mu (मु)", "mo (मो)"],
+          "correct_answer": 3,
+          "explanation": "यह 'mo' (मो) है।"
+        },
+        {
+          "type": "multiple_choice_meaning",
+          "question": "'mo' (मो) को काताकाना में कैसे लिखते हैं?",
+          "options": ["マ", "ミ", "ム", "モ"],
+          "correct_answer": 3,
+          "explanation": "'mo' (मो) को काताकाना में 'モ' लिखते हैं।"
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "___ーター",
+          "meaning": "मोटर (mootaa)",
+          "options": ["マ", "ミ", "ム", "モ"],
+          "correct_answer": 3,
+          "explanation": "モーター (mootaa) का अर्थ 'मोटर' होता है।"
+        },
+        {
+          "type": "select_character",
+          "word": "モーター",
+          "target_character": "モ",
+          "instruction": "'mo' अक्षर को शब्द में चुनें"
+        },
+        {
+          "type": "writing_keyboard",
+          "character": "モ",
+          "romaji": "mo",
+          "instruction": "रोमाजी टाइप करें"
+        }
+      ]
+    },
+    {
+      "character": "ヤ",
+      "romanization": "ya",
+      "hindi": "य (ya)",
+      "example": "ヤクルト (yakuruto)",
+      "exampleHindi": "याकुल्ट (yakult)",
+      "exercises": [
+        {
+          "type": "multiple_choice_visual",
+          "question": "यह अक्षर क्या है?",
+          "character": "ヤ",
+          "options": ["ya (य)", "yu (यु)", "yo (यो)", "wa (व)"],
+          "correct_answer": 0,
+          "explanation": "यह 'ya' (य) है।"
+        },
+        {
+          "type": "multiple_choice_meaning",
+          "question": "'ya' (य) को काताकाना में कैसे लिखते हैं?",
+          "options": ["ヤ", "ユ", "ヨ", "ワ"],
+          "correct_answer": 0,
+          "explanation": "'ya' (य) को काताकाना में 'ヤ' लिखते हैं।"
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "___クルト",
+          "meaning": "याकुल्ट (yakuruto)",
+          "options": ["ヤ", "ユ", "ヨ", "ワ"],
+          "correct_answer": 0,
+          "explanation": "ヤクルト (yakuruto) का अर्थ 'याकुल्ट' होता है।"
+        },
+        {
+          "type": "select_character",
+          "word": "ヤクルト",
+          "target_character": "ヤ",
+          "instruction": "'ya' अक्षर को शब्द में चुनें"
+        },
+        {
+          "type": "writing_keyboard",
+          "character": "ヤ",
+          "romaji": "ya",
+          "instruction": "रोमाजी टाइप करें"
+        }
+      ]
+    },
+    {
+      "character": "ユ",
+      "romanization": "yu",
+      "hindi": "यु (yu)",
+      "example": "ユニフォーム (yunifoomu)",
+      "exampleHindi": "यूनिफॉर्म (uniform)",
+      "exercises": [
+        {
+          "type": "multiple_choice_visual",
+          "question": "यह अक्षर क्या है?",
+          "character": "ユ",
+          "options": ["ya (य)", "yu (यु)", "yo (यो)", "wa (व)"],
+          "correct_answer": 1,
+          "explanation": "यह 'yu' (यु) है।"
+        },
+        {
+          "type": "multiple_choice_meaning",
+          "question": "'yu' (यु) को काताकाना में कैसे लिखते हैं?",
+          "options": ["ヤ", "ユ", "ヨ", "ワ"],
+          "correct_answer": 1,
+          "explanation": "'yu' (यु) को काताकाना में 'ユ' लिखते हैं।"
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "___ニフォーム",
+          "meaning": "यूनिफॉर्म (yunifoomu)",
+          "options": ["ヤ", "ユ", "ヨ", "ワ"],
+          "correct_answer": 1,
+          "explanation": "ユニフォーム (yunifoomu) का अर्थ 'यूनिफॉर्म' होता है।"
+        },
+        {
+          "type": "select_character",
+          "word": "ユニフォーム",
+          "target_character": "ユ",
+          "instruction": "'yu' अक्षर को शब्द में चुनें"
+        },
+        {
+          "type": "writing_keyboard",
+          "character": "ユ",
+          "romaji": "yu",
+          "instruction": "रोमाजी टाइप करें"
+        }
+      ]
+    },
+    {
+      "character": "ヨ",
+      "romanization": "yo",
+      "hindi": "यो (yo)",
+      "example": "ヨーグルト (yooguruto)",
+      "exampleHindi": "दही (yogurt)",
+      "exercises": [
+        {
+          "type": "multiple_choice_visual",
+          "question": "यह अक्षर क्या है?",
+          "character": "ヨ",
+          "options": ["ya (य)", "yu (यु)", "yo (यो)", "wa (व)"],
+          "correct_answer": 2,
+          "explanation": "यह 'yo' (यो) है।"
+        },
+        {
+          "type": "multiple_choice_meaning",
+          "question": "'yo' (यो) को काताकाना में कैसे लिखते हैं?",
+          "options": ["ヤ", "ユ", "ヨ", "ワ"],
+          "correct_answer": 2,
+          "explanation": "'yo' (यो) को काताकाना में 'ヨ' लिखते हैं।"
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "___ーグルト",
+          "meaning": "दही (yooguruto)",
+          "options": ["ヤ", "ユ", "ヨ", "ワ"],
+          "correct_answer": 2,
+          "explanation": "ヨーグルト (yooguruto) का अर्थ 'दही' होता है।"
+        },
+        {
+          "type": "select_character",
+          "word": "ヨーグルト",
+          "target_character": "ヨ",
+          "instruction": "'yo' अक्षर को शब्द में चुनें"
+        },
+        {
+          "type": "writing_keyboard",
+          "character": "ヨ",
+          "romaji": "yo",
+          "instruction": "रोमाजी टाइप करें"
+        }
+      ]
+    },
+    {
+      "character": "ラ",
+      "romanization": "ra",
+      "hindi": "र (ra)",
+      "example": "ラーメン (raamen)",
+      "exampleHindi": "रामेन (ramen)",
+      "exercises": [
+        {
+          "type": "multiple_choice_visual",
+          "question": "यह अक्षर क्या है?",
+          "character": "ラ",
+          "options": ["ra (र)", "ri (रि)", "ru (रु)", "re (रे)"],
+          "correct_answer": 0,
+          "explanation": "यह 'ra' (र) है।"
+        },
+        {
+          "type": "multiple_choice_meaning",
+          "question": "'ra' (र) को काताकाना में कैसे लिखते हैं?",
+          "options": ["ラ", "リ", "ル", "レ"],
+          "correct_answer": 0,
+          "explanation": "'ra' (र) को काताकाना में 'ラ' लिखते हैं।"
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "___ーメン",
+          "meaning": "रामेन (raamen)",
+          "options": ["ラ", "リ", "ル", "レ"],
+          "correct_answer": 0,
+          "explanation": "ラーメン (raamen) का अर्थ 'रामेन' होता है।"
+        },
+        {
+          "type": "select_character",
+          "word": "ラーメン",
+          "target_character": "ラ",
+          "instruction": "'ra' अक्षर को शब्द में चुनें"
+        },
+        {
+          "type": "writing_keyboard",
+          "character": "ラ",
+          "romaji": "ra",
+          "instruction": "रोमाजी टाइप करें"
+        }
+      ]
+    },
+    {
+      "character": "リ",
+      "romanization": "ri",
+      "hindi": "रि (ri)",
+      "example": "リモコン (rimokon)",
+      "exampleHindi": "रिमोट (remote)",
+      "exercises": [
+        {
+          "type": "multiple_choice_visual",
+          "question": "यह अक्षर क्या है?",
+          "character": "リ",
+          "options": ["ra (र)", "ri (रि)", "ru (रु)", "re (रे)"],
+          "correct_answer": 1,
+          "explanation": "यह 'ri' (रि) है।"
+        },
+        {
+          "type": "multiple_choice_meaning",
+          "question": "'ri' (रि) को काताकाना में कैसे लिखते हैं?",
+          "options": ["ラ", "リ", "ル", "レ"],
+          "correct_answer": 1,
+          "explanation": "'ri' (रि) को काताकाना में 'リ' लिखते हैं।"
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "___モコン",
+          "meaning": "रिमोट (rimokon)",
+          "options": ["ラ", "リ", "ル", "レ"],
+          "correct_answer": 1,
+          "explanation": "リモコン (rimokon) का अर्थ 'रिमोट' होता है।"
+        },
+        {
+          "type": "select_character",
+          "word": "リモコン",
+          "target_character": "リ",
+          "instruction": "'ri' अक्षर को शब्द में चुनें"
+        },
+        {
+          "type": "writing_keyboard",
+          "character": "リ",
+          "romaji": "ri",
+          "instruction": "रोमाजी टाइप करें"
+        }
+      ]
+    },
+    {
+      "character": "ル",
+      "romanization": "ru",
+      "hindi": "रु (ru)",
+      "example": "ルール (ruuru)",
+      "exampleHindi": "नियम (rule)",
+      "exercises": [
+        {
+          "type": "multiple_choice_visual",
+          "question": "यह अक्षर क्या है?",
+          "character": "ル",
+          "options": ["ra (र)", "ri (रि)", "ru (रु)", "re (रे)"],
+          "correct_answer": 2,
+          "explanation": "यह 'ru' (रु) है।"
+        },
+        {
+          "type": "multiple_choice_meaning",
+          "question": "'ru' (रु) को काताकाना में कैसे लिखते हैं?",
+          "options": ["ラ", "リ", "ル", "レ"],
+          "correct_answer": 2,
+          "explanation": "'ru' (रु) को काताकाना में 'ル' लिखते हैं।"
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "___ール",
+          "meaning": "नियम (ruuru)",
+          "options": ["ラ", "リ", "ル", "レ"],
+          "correct_answer": 2,
+          "explanation": "ルール (ruuru) का अर्थ 'नियम' होता है।"
+        },
+        {
+          "type": "select_character",
+          "word": "ルール",
+          "target_character": "ル",
+          "instruction": "'ru' अक्षर को शब्द में चुनें"
+        },
+        {
+          "type": "writing_keyboard",
+          "character": "ル",
+          "romaji": "ru",
+          "instruction": "रोमाजी टाइप करें"
+        }
+      ]
+    },
+    {
+      "character": "レ",
+      "romanization": "re",
+      "hindi": "रे (re)",
+      "example": "レストラン (resutoran)",
+      "exampleHindi": "रेस्तरां (restaurant)",
+      "exercises": [
+        {
+          "type": "multiple_choice_visual",
+          "question": "यह अक्षर क्या है?",
+          "character": "レ",
+          "options": ["ra (र)", "ri (रि)", "ru (रु)", "re (रे)"],
+          "correct_answer": 3,
+          "explanation": "यह 're' (रे) है।"
+        },
+        {
+          "type": "multiple_choice_meaning",
+          "question": "'re' (रे) को काताकाना में कैसे लिखते हैं?",
+          "options": ["ラ", "リ", "ル", "レ"],
+          "correct_answer": 3,
+          "explanation": "'re' (रे) को काताकाना में 'レ' लिखते हैं।"
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "___ストラン",
+          "meaning": "रेस्तरां (resutoran)",
+          "options": ["ラ", "リ", "ル", "レ"],
+          "correct_answer": 3,
+          "explanation": "レストラン (resutoran) का अर्थ 'रेस्तरां' होता है।"
+        },
+        {
+          "type": "select_character",
+          "word": "レストラン",
+          "target_character": "レ",
+          "instruction": "'re' अक्षर को शब्द में चुनें"
+        },
+        {
+          "type": "writing_keyboard",
+          "character": "レ",
+          "romaji": "re",
+          "instruction": "रोमाजी टाइप करें"
+        }
+      ]
+    },
+    {
+      "character": "ロ",
+      "romanization": "ro",
+      "hindi": "रो (ro)",
+      "example": "ロボット (robotto)",
+      "exampleHindi": "रोबोट (robot)",
+      "exercises": [
+        {
+          "type": "multiple_choice_visual",
+          "question": "यह अक्षर क्या है?",
+          "character": "ロ",
+          "options": ["ra (र)", "ri (रि)", "ru (रु)", "ro (रो)"],
+          "correct_answer": 3,
+          "explanation": "यह 'ro' (रो) है।"
+        },
+        {
+          "type": "multiple_choice_meaning",
+          "question": "'ro' (रो) को काताकाना में कैसे लिखते हैं?",
+          "options": ["ラ", "リ", "ル", "ロ"],
+          "correct_answer": 3,
+          "explanation": "'ro' (रो) को काताकाना में 'ロ' लिखते हैं।"
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "___ボット",
+          "meaning": "रोबोट (robotto)",
+          "options": ["ラ", "リ", "ル", "ロ"],
+          "correct_answer": 3,
+          "explanation": "ロボット (robotto) का अर्थ 'रोबोट' होता है।"
+        },
+        {
+          "type": "select_character",
+          "word": "ロボット",
+          "target_character": "ロ",
+          "instruction": "'ro' अक्षर को शब्द में चुनें"
+        },
+        {
+          "type": "writing_keyboard",
+          "character": "ロ",
+          "romaji": "ro",
+          "instruction": "रोमाजी टाइप करें"
+        }
+      ]
+    },
+    {
+      "character": "ワ",
+      "romanization": "wa",
+      "hindi": "व (wa)",
+      "example": "ワイン (wain)",
+      "exampleHindi": "वाइन (wine)",
+      "exercises": [
+        {
+          "type": "multiple_choice_visual",
+          "question": "यह अक्षर क्या है?",
+          "character": "ワ",
+          "options": ["wa (व)", "wo (वो)", "n (न्)", "ya (य)"],
+          "correct_answer": 0,
+          "explanation": "यह 'wa' (व) है।"
+        },
+        {
+          "type": "multiple_choice_meaning",
+          "question": "'wa' (व) को काताकाना में कैसे लिखते हैं?",
+          "options": ["ワ", "ヲ", "ン", "ヤ"],
+          "correct_answer": 0,
+          "explanation": "'wa' (व) को काताकाना में 'ワ' लिखते हैं।"
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "___イン",
+          "meaning": "वाइन (wain)",
+          "options": ["ワ", "ヲ", "ン", "ヤ"],
+          "correct_answer": 0,
+          "explanation": "ワイン (wain) का अर्थ 'वाइन' होता है।"
+        },
+        {
+          "type": "select_character",
+          "word": "ワイン",
+          "target_character": "ワ",
+          "instruction": "'wa' अक्षर को शब्द में चुनें"
+        },
+        {
+          "type": "writing_keyboard",
+          "character": "ワ",
+          "romaji": "wa",
+          "instruction": "रोमाजी टाइप करें"
+        }
+      ]
+    },
+    {
+      "character": "ヲ",
+      "romanization": "wo",
+      "hindi": "वो (wo)",
+      "example": "ヲ (wo)",
+      "exampleHindi": "कर्मकारक (karmakarak)",
+      "exercises": [
+        {
+          "type": "multiple_choice_visual",
+          "question": "यह अक्षर क्या है?",
+          "character": "ヲ",
+          "options": ["wa (व)", "wo (वो)", "n (न्)", "ya (य)"],
+          "correct_answer": 1,
+          "explanation": "यह 'wo' (वो) है। यह कर्मकारक के लिए उपयोग होता है।"
+        },
+        {
+          "type": "multiple_choice_meaning",
+          "question": "'wo' (वो) को काताकाना में कैसे लिखते हैं?",
+          "options": ["ワ", "ヲ", "ン", "ヤ"],
+          "correct_answer": 1,
+          "explanation": "'wo' (वो) को काताकाना में 'ヲ' लिखते हैं।"
+        },
+        {
+          "type": "writing_keyboard",
+          "character": "ヲ",
+          "romaji": "wo",
+          "instruction": "रोमाजी टाइप करें"
+        }
+      ]
+    },
+    {
+      "character": "ン",
+      "romanization": "n",
+      "hindi": "न् (n)",
+      "example": "パン (pan)",
+      "exampleHindi": "ब्रेड (bread)",
+      "exercises": [
+        {
+          "type": "multiple_choice_visual",
+          "question": "यह अक्षर क्या है?",
+          "character": "ン",
+          "options": ["wa (व)", "wo (वो)", "n (न्)", "ya (य)"],
+          "correct_answer": 2,
+          "explanation": "यह 'n' (न्) है। यह एकमात्र व्यंजन है जो अकेले आता है।"
+        },
+        {
+          "type": "multiple_choice_meaning",
+          "question": "'n' (न्) को काताकाना में कैसे लिखते हैं?",
+          "options": ["ワ", "ヲ", "ン", "ヤ"],
+          "correct_answer": 2,
+          "explanation": "'n' (न्) को काताकाना में 'ン' लिखते हैं।"
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "パ___",
+          "meaning": "ब्रेड (pan)",
+          "options": ["ワ", "ヲ", "ン", "ヤ"],
+          "correct_answer": 2,
+          "explanation": "パン (pan) का अर्थ 'ब्रेड' होता है।"
+        },
+        {
+          "type": "select_character",
+          "word": "パン",
+          "target_character": "ン",
+          "instruction": "'n' अक्षर को शब्द में चुनें"
+        },
+        {
+          "type": "writing_keyboard",
+          "character": "ン",
+          "romaji": "n",
+          "instruction": "रोमाजी टाइप करें"
+        }
+      ]
+    }
+  ]
+}
+
