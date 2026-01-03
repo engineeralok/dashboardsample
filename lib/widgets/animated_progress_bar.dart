@@ -7,11 +7,8 @@ import '../core/theme/cupertino_colors.dart';
 /// Displays a shimmer effect with gradient animation
 class AnimatedProgressBar extends StatefulWidget {
   final bool isLightMode;
-  
-  const AnimatedProgressBar({
-    super.key,
-    required this.isLightMode,
-  });
+
+  const AnimatedProgressBar({super.key, required this.isLightMode});
 
   @override
   State<AnimatedProgressBar> createState() => _AnimatedProgressBarState();
@@ -53,10 +50,11 @@ class _AnimatedProgressBarState extends State<AnimatedProgressBar>
         return Container(
           height: 8,
           decoration: BoxDecoration(
-            color: (widget.isLightMode
-                    ? CupertinoColors.black
-                    : CupertinoColors.white)
-                .withOpacity(0.1),
+            color:
+                (widget.isLightMode
+                        ? CupertinoColors.black
+                        : CupertinoColors.white)
+                    .withOpacity(0.1),
             borderRadius: BorderRadius.circular(4),
           ),
           child: ClipRRect(
@@ -67,10 +65,11 @@ class _AnimatedProgressBarState extends State<AnimatedProgressBar>
                 Container(
                   width: double.infinity,
                   height: double.infinity,
-                  color: (widget.isLightMode
-                          ? CupertinoColors.black
-                          : CupertinoColors.white)
-                      .withOpacity(0.1),
+                  color:
+                      (widget.isLightMode
+                              ? CupertinoColors.black
+                              : CupertinoColors.white)
+                          .withOpacity(0.1),
                 ),
                 // Shimmer effect with gradient - fill to 100%
                 FractionallySizedBox(

@@ -19,8 +19,12 @@ class OnboardingSlide2 extends StatelessWidget {
           children: [
             const SizedBox(height: 40),
 
-            // Flashcard illustration
-            _buildFlashcard(isLightMode),
+            // Flashcard illustration - wrapped to allow badge overflow
+            SizedBox(
+              width: 320, // Allow decorative icons to extend beyond 256
+              height: 380, // Allow decorative icons to extend beyond 340
+              child: _buildFlashcard(isLightMode),
+            ),
 
             const SizedBox(height: 40),
 
@@ -84,6 +88,7 @@ class OnboardingSlide2 extends StatelessWidget {
       height: 340,
       child: Stack(
         alignment: Alignment.center,
+        clipBehavior: Clip.none, // Allow decorative icons to overflow
         children: [
           // Background gradient blurs
           Positioned(
@@ -128,16 +133,18 @@ class OnboardingSlide2 extends StatelessWidget {
                 borderRadius: BorderRadius.circular(32),
                 border: Border.all(
                   color: isLightMode
-                      ? Colors.black.withOpacity(0.05)
-                      : CupertinoColors.white.withOpacity(0.05),
+                      ? const Color(0xFFE5E5EA)
+                      : CupertinoColors.white.withOpacity(0.1),
+                  width: 1,
                 ),
                 boxShadow: [
                   BoxShadow(
                     color: isLightMode
-                        ? Colors.black.withOpacity(0.1)
-                        : Colors.black.withOpacity(0.4),
+                        ? Colors.black.withOpacity(0.08)
+                        : Colors.black.withOpacity(0.3),
                     blurRadius: 32,
                     offset: const Offset(0, 8),
+                    spreadRadius: 0,
                   ),
                 ],
               ),
@@ -301,32 +308,34 @@ class OnboardingSlide2 extends StatelessWidget {
           Positioned(
             top: -12,
             right: -20,
-            child: Container(
-              width: 48,
-              height: 48,
-              decoration: BoxDecoration(
-                color: isLightMode
-                    ? CupertinoColors.white
-                    : const Color(0xFF383838),
-                borderRadius: BorderRadius.circular(12),
-                boxShadow: [
-                  BoxShadow(
-                    color: Colors.black.withOpacity(0.1),
-                    blurRadius: 8,
-                    offset: const Offset(0, 2),
-                  ),
-                ],
-                border: Border.all(
+            child: Transform.rotate(
+              angle: 0.2,
+              child: Container(
+                width: 48,
+                height: 48,
+                decoration: BoxDecoration(
                   color: isLightMode
-                      ? Colors.black.withOpacity(0.05)
-                      : CupertinoColors.white.withOpacity(0.1),
+                      ? CupertinoColors.white
+                      : const Color(0xFF383838),
+                  borderRadius: BorderRadius.circular(12),
+                  boxShadow: [
+                    BoxShadow(
+                      color: Colors.black.withOpacity(0.1),
+                      blurRadius: 8,
+                      offset: const Offset(0, 2),
+                    ),
+                  ],
+                  border: Border.all(
+                    color: isLightMode
+                        ? const Color(0xFFE5E5EA)
+                        : CupertinoColors.white.withOpacity(0.1),
+                  ),
                 ),
-              ),
-              transform: Matrix4.rotationZ(0.2),
-              child: Icon(
-                CupertinoIcons.clock,
-                color: CupertinoAppColors.secondaryPink,
-                size: 20,
+                child: Icon(
+                  CupertinoIcons.clock,
+                  color: CupertinoAppColors.secondaryPink,
+                  size: 20,
+                ),
               ),
             ),
           ),
@@ -351,7 +360,7 @@ class OnboardingSlide2 extends StatelessWidget {
                 ],
                 border: Border.all(
                   color: isLightMode
-                      ? Colors.black.withOpacity(0.05)
+                      ? const Color(0xFFE5E5EA)
                       : CupertinoColors.white.withOpacity(0.1),
                 ),
               ),

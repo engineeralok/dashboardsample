@@ -72,4 +72,10 @@ class AppConstants {
 
   // Splash Screen Asset Paths
   static const String splashMascotImage = 'assets/images/minako_maskot_img.png';
+
+  // Development/Testing Configuration
+  // Change this to test different screens during development
+  // Available routes: splash, onboarding, languageSelection, login, home, lessons, flashcards, quiz, progress
+  static const String initialRoute =
+      'onboarding'; // Change this to test different screens
 }

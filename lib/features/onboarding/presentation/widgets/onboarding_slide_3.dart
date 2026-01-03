@@ -43,8 +43,12 @@ class _OnboardingSlide3State extends State<OnboardingSlide3>
           children: [
             const SizedBox(height: 40),
 
-            // Illustration with rotating rings
-            _buildIllustration(isLightMode),
+            // Illustration with rotating rings - wrapped to allow overflow
+            SizedBox(
+              width: 400, // Allow background blurs to extend beyond 320
+              height: 400,
+              child: _buildIllustration(isLightMode),
+            ),
 
             const SizedBox(height: 40),
 
@@ -54,7 +58,9 @@ class _OnboardingSlide3State extends State<OnboardingSlide3>
               style: TextStyle(
                 fontSize: 32,
                 fontWeight: FontWeight.bold,
-                color: isLightMode ? const Color(0xFF101818) : CupertinoColors.white,
+                color: isLightMode
+                    ? const Color(0xFF101818)
+                    : CupertinoColors.white,
                 height: 1.2,
                 letterSpacing: -0.5,
               ),
@@ -108,10 +114,11 @@ class _OnboardingSlide3State extends State<OnboardingSlide3>
       height: 320,
       child: Stack(
         alignment: Alignment.center,
+        clipBehavior: Clip.none, // Allow background blurs to overflow
         children: [
           // Background gradient blurs
           Positioned(
-            top: -60,
+            top: -20,
             left: -60,
             child: Container(
               width: 280,
@@ -182,6 +189,11 @@ class _OnboardingSlide3State extends State<OnboardingSlide3>
             height: 280,
             decoration: BoxDecoration(
               shape: BoxShape.circle,
+              color: isLightMode
+                  ? const Color(0xFFF5F5F5)
+                  : const Color(
+                      0xFF212121,
+                    ), // Background color to prevent rectangle showing
               boxShadow: [
                 BoxShadow(
                   color: CupertinoAppColors.tertiaryTeal.withOpacity(0.2),
@@ -196,6 +208,13 @@ class _OnboardingSlide3State extends State<OnboardingSlide3>
                 fit: BoxFit.cover,
                 width: 280,
                 height: 280,
+                errorBuilder: (context, error, stackTrace) {
+                  return Container(
+                    color: isLightMode
+                        ? const Color(0xFFF5F5F5)
+                        : const Color(0xFF212121),
+                  );
+                },
               ),
             ),
           ),
@@ -203,6 +222,4 @@ class _OnboardingSlide3State extends State<OnboardingSlide3>
       ),
     );
   }
-
 }
-

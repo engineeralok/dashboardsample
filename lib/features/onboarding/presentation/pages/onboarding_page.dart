@@ -97,7 +97,7 @@ class _OnboardingPageState extends State<OnboardingPage> {
                 children: [
                   // Top bar with language selector and skip button
                   _buildTopBar(isLightMode, colorScheme),
-                  
+
                   // Page content
                   Expanded(
                     child: PageView(
@@ -113,11 +113,7 @@ class _OnboardingPageState extends State<OnboardingPage> {
                   ),
 
                   // Bottom navigation with indicators and next button
-                  _buildBottomNavigation(
-                    state,
-                    isLightMode,
-                    colorScheme,
-                  ),
+                  _buildBottomNavigation(state, isLightMode, colorScheme),
                 ],
               ),
             ),
@@ -131,59 +127,8 @@ class _OnboardingPageState extends State<OnboardingPage> {
     return Padding(
       padding: const EdgeInsets.symmetric(horizontal: 24, vertical: 16),
       child: Row(
-        mainAxisAlignment: MainAxisAlignment.spaceBetween,
+        mainAxisAlignment: MainAxisAlignment.end,
         children: [
-          // Language selector button
-          CupertinoButton(
-            padding: EdgeInsets.zero,
-            onPressed: () {
-              // Language selection can be added here
-            },
-            child: Container(
-              padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
-              decoration: BoxDecoration(
-                color: isLightMode
-                    ? CupertinoColors.white
-                    : const Color(0xFF2C2C2C).withOpacity(0.4),
-                borderRadius: BorderRadius.circular(20),
-                border: Border.all(
-                  color: isLightMode
-                      ? const Color(0xFFE5E5EA)
-                      : CupertinoColors.white.withOpacity(0.1),
-                ),
-              ),
-              child: Row(
-                mainAxisSize: MainAxisSize.min,
-                children: [
-                  Icon(
-                    CupertinoIcons.globe,
-                    size: 18,
-                    color: CupertinoAppColors.tertiaryTeal,
-                  ),
-                  const SizedBox(width: 6),
-                  Text(
-                    'English',
-                    style: TextStyle(
-                      fontSize: 14,
-                      fontWeight: FontWeight.w500,
-                      color: isLightMode
-                          ? const Color(0xFF4B5563)
-                          : CupertinoColors.white.withOpacity(0.8),
-                    ),
-                  ),
-                  const SizedBox(width: 4),
-                  Icon(
-                    CupertinoIcons.chevron_down,
-                    size: 16,
-                    color: isLightMode
-                        ? const Color(0xFF9CA3AF)
-                        : CupertinoColors.white.withOpacity(0.6),
-                  ),
-                ],
-              ),
-            ),
-          ),
-
           // Skip button
           CupertinoButton(
             padding: EdgeInsets.zero,
@@ -286,8 +231,8 @@ class _OnboardingPageState extends State<OnboardingPage> {
         color: isActive
             ? CupertinoAppColors.secondaryPink
             : isLightMode
-                ? const Color(0xFFDAE5E7)
-                : CupertinoColors.white.withOpacity(0.2),
+            ? const Color(0xFFDAE5E7)
+            : CupertinoColors.white.withOpacity(0.2),
         borderRadius: BorderRadius.circular(5),
         boxShadow: isActive
             ? [
@@ -302,4 +247,3 @@ class _OnboardingPageState extends State<OnboardingPage> {
     );
   }
 }
-

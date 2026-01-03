@@ -4,7 +4,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import '../../../../core/theme/cupertino_colors.dart';
 
-/// First onboarding slide: Master Kana & Kanji
+/// First onboarding slide: Welcome to Japanese Learning
 class OnboardingSlide1 extends StatelessWidget {
   const OnboardingSlide1({super.key});
 
@@ -21,18 +21,24 @@ class OnboardingSlide1 extends StatelessWidget {
           children: [
             const SizedBox(height: 40),
 
-            // Illustration container
-            _buildIllustration(isLightMode),
+            // Illustration container - wrapped to allow badge overflow
+            SizedBox(
+              width: 400, // Allow badges to extend beyond 320
+              height: 400,
+              child: _buildIllustration(isLightMode),
+            ),
 
             const SizedBox(height: 40),
 
             // Title
             Text(
-              'Master',
+              'Start Your',
               style: TextStyle(
                 fontSize: 32,
                 fontWeight: FontWeight.bold,
-                color: isLightMode ? const Color(0xFF101818) : CupertinoColors.white,
+                color: isLightMode
+                    ? const Color(0xFF101818)
+                    : CupertinoColors.white,
                 height: 1.2,
                 letterSpacing: -0.5,
               ),
@@ -43,7 +49,7 @@ class OnboardingSlide1 extends StatelessWidget {
               text: TextSpan(
                 children: [
                   TextSpan(
-                    text: 'Kana',
+                    text: 'Japanese',
                     style: TextStyle(
                       fontSize: 32,
                       fontWeight: FontWeight.bold,
@@ -53,17 +59,19 @@ class OnboardingSlide1 extends StatelessWidget {
                     ),
                   ),
                   TextSpan(
-                    text: ' & ',
+                    text: ' ',
                     style: TextStyle(
                       fontSize: 32,
                       fontWeight: FontWeight.bold,
-                      color: isLightMode ? const Color(0xFF101818) : CupertinoColors.white,
+                      color: isLightMode
+                          ? const Color(0xFF101818)
+                          : CupertinoColors.white,
                       height: 1.2,
                       letterSpacing: -0.5,
                     ),
                   ),
                   TextSpan(
-                    text: 'Kanji',
+                    text: 'Journey',
                     style: TextStyle(
                       fontSize: 32,
                       fontWeight: FontWeight.bold,
@@ -80,7 +88,7 @@ class OnboardingSlide1 extends StatelessWidget {
 
             // Description
             Text(
-              'Visualize stroke orders and practice writing directly on screen. Perfect your handwriting with real-time feedback.',
+              'Embark on an exciting journey to master Japanese. Learn at your own pace with interactive lessons, flashcards, and quizzes designed for all levels.',
               style: TextStyle(
                 fontSize: 16,
                 fontWeight: FontWeight.normal,
@@ -105,10 +113,12 @@ class OnboardingSlide1 extends StatelessWidget {
         width: 320,
         child: Stack(
           alignment: Alignment.center,
+          clipBehavior: Clip.none, // Allow badges to overflow
           children: [
             // Background gradient blur (90% width/height, centered)
             Positioned(
-              top: 16, // 10% of 320 = 32, but we want 90% so 5% on each side = 16
+              top:
+                  16, // 10% of 320 = 32, but we want 90% so 5% on each side = 16
               left: 16,
               right: 16,
               bottom: 16,
@@ -231,7 +241,10 @@ class OnboardingSlide1 extends StatelessWidget {
               child: Transform.rotate(
                 angle: -0.105, // ~-6 degrees in radians
                 child: Container(
-                  padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 6),
+                  padding: const EdgeInsets.symmetric(
+                    horizontal: 12,
+                    vertical: 6,
+                  ),
                   decoration: BoxDecoration(
                     color: CupertinoAppColors.primaryPurple,
                     borderRadius: BorderRadius.circular(20),
@@ -278,7 +291,12 @@ class _UnderlinePainter extends CustomPainter {
     // Scaled to fit the 60x20 size
     final path = Path();
     path.moveTo(12, 12); // 20% of 60 = 12, 50% of 20 = 10, adjusted to 12
-    path.quadraticBezierTo(30, 10, 48, 12); // Q 50 35 -> adjusted for smaller size
+    path.quadraticBezierTo(
+      30,
+      10,
+      48,
+      12,
+    ); // Q 50 35 -> adjusted for smaller size
 
     canvas.drawPath(path, paint);
 
@@ -292,4 +310,3 @@ class _UnderlinePainter extends CustomPainter {
   @override
   bool shouldRepaint(covariant CustomPainter oldDelegate) => false;
 }
-

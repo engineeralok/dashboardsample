@@ -117,38 +117,6 @@ class _LanguageSelectionScreenState extends State<LanguageSelectionScreen> {
                   Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
-                      // Back button
-                      CupertinoButton(
-                        padding: EdgeInsets.zero,
-                        minSize: 0,
-                        onPressed: () {
-                          HapticFeedbackUtils.lightImpact();
-                          context.pop();
-                        },
-                        child: Container(
-                          width: 40,
-                          height: 40,
-                          decoration: BoxDecoration(
-                            shape: BoxShape.circle,
-                            border: Border.all(
-                              color:
-                                  (isLightMode
-                                          ? CupertinoColors.black
-                                          : CupertinoColors.white)
-                                      .withAlpha(25),
-                              width: 1,
-                            ),
-                          ),
-                          child: Icon(
-                            CupertinoIcons.arrow_left,
-                            size: 20,
-                            color: isLightMode
-                                ? CupertinoColors.black
-                                : CupertinoColors.white,
-                          ),
-                        ),
-                      ),
-
                       const SizedBox(height: 24),
 
                       // Title

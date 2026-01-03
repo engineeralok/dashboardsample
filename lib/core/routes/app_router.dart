@@ -14,11 +14,13 @@ import '../../features/flashcards/presentation/pages/flashcards_page.dart';
 import '../../features/quiz/presentation/pages/quiz_page.dart';
 import '../../features/quiz/presentation/pages/quiz_result_page.dart';
 import '../../features/progress/presentation/pages/progress_page.dart';
+import '../../features/auth/presentation/pages/login_page.dart';
 
 class AppRouter {
   static const String splash = '/splash';
   static const String onboarding = '/onboarding';
   static const String languageSelection = '/language-selection';
+  static const String login = '/login';
   static const String home = '/';
   static const String lessons = '/lessons';
   static const String lessonDetail = '/lessons/:lessonId';
@@ -32,10 +34,11 @@ class AppRouter {
     BuildContext context,
     GoRouterState state,
   ) async {
-    // Allow splash, onboarding, and language selection screens without check
+    // Allow splash, onboarding, language selection, and login screens without check
     if (state.uri.path == splash ||
         state.uri.path == onboarding ||
-        state.uri.path == languageSelection) {
+        state.uri.path == languageSelection ||
+        state.uri.path == login) {
       return null;
     }
 
@@ -58,8 +61,34 @@ class AppRouter {
     return null; // No redirect needed
   }
 
+  /// Maps route names to their actual paths for initial route configuration
+  static String _getInitialRoutePath() {
+    switch (AppConstants.initialRoute) {
+      case 'splash':
+        return splash;
+      case 'onboarding':
+        return onboarding;
+      case 'languageSelection':
+        return languageSelection;
+      case 'login':
+        return login;
+      case 'home':
+        return home;
+      case 'lessons':
+        return lessons;
+      case 'flashcards':
+        return flashcards;
+      case 'quiz':
+        return quiz;
+      case 'progress':
+        return progress;
+      default:
+        return splash; // Fallback to splash if invalid route name
+    }
+  }
+
   static final GoRouter router = GoRouter(
-    initialLocation: splash,
+    initialLocation: _getInitialRoutePath(),
     redirect: _redirectGuard,
     routes: [
       GoRoute(
@@ -76,6 +105,11 @@ class AppRouter {
         path: languageSelection,
         name: 'languageSelection',
         builder: (context, state) => const LanguageSelectionScreen(),
+      ),
+      GoRoute(
+        path: login,
+        name: 'login',
+        builder: (context, state) => const LoginPage(),
       ),
       GoRoute(
         path: home,
