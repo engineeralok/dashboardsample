@@ -1,4 +1,3 @@
-import 'dart:ui';
 import 'package:flutter/cupertino.dart';
 import '../core/constants/app_constants.dart';
 import '../core/theme/cupertino_colors.dart';
@@ -54,7 +53,7 @@ class _AnimatedProgressBarState extends State<AnimatedProgressBar>
                 (widget.isLightMode
                         ? CupertinoColors.black
                         : CupertinoColors.white)
-                    .withOpacity(0.1),
+                    .withAlpha(10),
             borderRadius: BorderRadius.circular(4),
           ),
           child: ClipRRect(
@@ -69,7 +68,7 @@ class _AnimatedProgressBarState extends State<AnimatedProgressBar>
                       (widget.isLightMode
                               ? CupertinoColors.black
                               : CupertinoColors.white)
-                          .withOpacity(0.1),
+                          .withAlpha(10),
                 ),
                 // Shimmer effect with gradient - fill to 100%
                 FractionallySizedBox(

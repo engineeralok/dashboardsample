@@ -1,7 +1,6 @@
 import 'dart:ui';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
-import 'package:flutter/services.dart';
 import '../../../../core/theme/cupertino_colors.dart';
 
 /// First onboarding slide: Welcome to Japanese Learning
@@ -128,8 +127,8 @@ class OnboardingSlide1 extends StatelessWidget {
                   gradient: RadialGradient(
                     center: Alignment.topLeft,
                     colors: [
-                      CupertinoAppColors.tertiaryTeal.withOpacity(0.2),
-                      CupertinoAppColors.secondaryPink.withOpacity(0.2),
+                      CupertinoAppColors.tertiaryTeal.withAlpha(20),
+                      CupertinoAppColors.secondaryPink.withAlpha(20),
                     ],
                   ),
                 ),
@@ -171,7 +170,7 @@ class OnboardingSlide1 extends StatelessWidget {
                     borderRadius: BorderRadius.circular(16),
                     boxShadow: [
                       BoxShadow(
-                        color: Colors.black.withOpacity(0.1),
+                        color: Colors.black.withAlpha(10),
                         blurRadius: 10,
                         offset: const Offset(0, 4),
                       ),
@@ -211,7 +210,7 @@ class OnboardingSlide1 extends StatelessWidget {
                                 size: const Size(60, 20),
                                 painter: _UnderlinePainter(
                                   color: CupertinoAppColors.secondaryPink
-                                      .withOpacity(0.8),
+                                      .withAlpha(80),
                                 ),
                               ),
                             ),
@@ -250,7 +249,7 @@ class OnboardingSlide1 extends StatelessWidget {
                     borderRadius: BorderRadius.circular(20),
                     boxShadow: [
                       BoxShadow(
-                        color: Colors.black.withOpacity(0.15),
+                        color: Colors.black.withAlpha(15),
                         blurRadius: 8,
                         offset: const Offset(0, 2),
                       ),

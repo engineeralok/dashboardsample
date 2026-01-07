@@ -77,5 +77,5 @@ class AppConstants {
   // Change this to test different screens during development
   // Available routes: splash, onboarding, languageSelection, login, home, lessons, flashcards, quiz, progress
   static const String initialRoute =
-      'onboarding'; // Change this to test different screens
+      'login'; // Change this to test different screens
 }

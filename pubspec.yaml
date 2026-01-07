@@ -36,9 +36,9 @@ dependencies:
   cupertino_icons: ^1.0.8
   
   # State Management
-  flutter_bloc: ^8.1.6
-  bloc: ^8.1.4
-  equatable: ^2.0.5
+  flutter_bloc: ^9.1.1
+  bloc: ^9.2.0
+  equatable: ^2.0.7
   
   # Hooks
   flutter_hooks: ^0.20.5
@@ -89,6 +89,7 @@ flutter:
     - assets/images/minako_maskot_img.png
     - assets/images/splash_screen_first_slide.png
     - assets/images/splash_screen_last_slide.png
+    - assets/images/login_illustration.png
 
   # An image asset can refer to one or more resolution-specific "variants", see
   # https://flutter.dev/to/resolution-aware-images

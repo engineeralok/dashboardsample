@@ -125,7 +125,7 @@ class QuizPageContent extends StatelessWidget {
                               style: CupertinoTheme.of(context)
                                   .textTheme
                                   .actionTextStyle
-                                  ?.copyWith(
+                                  .copyWith(
                                     color: CupertinoAppColors.primaryPurple,
                                   ),
                             ),
@@ -181,7 +181,7 @@ class QuizPageContent extends StatelessWidget {
                             style: CupertinoTheme.of(context)
                                 .textTheme
                                 .navTitleTextStyle
-                                ?.copyWith(color: CupertinoColors.white),
+                                .copyWith(color: CupertinoColors.white),
                             textAlign: TextAlign.center,
                           ),
                         ),
@@ -200,16 +200,16 @@ class QuizPageContent extends StatelessWidget {
                           if (showAnswer) {
                             if (isCorrect) {
                               backgroundColor = CupertinoAppColors.successGreen
-                                  .withOpacity(0.1);
+                                  .withAlpha(10);
                               borderColor = CupertinoAppColors.successGreen;
                             } else if (isSelected && !isCorrect) {
                               backgroundColor = CupertinoAppColors.errorRed
-                                  .withOpacity(0.1);
+                                  .withAlpha(10);
                               borderColor = CupertinoAppColors.errorRed;
                             }
                           } else if (isSelected) {
                             backgroundColor = CupertinoAppColors.primaryPurple
-                                .withOpacity(0.1);
+                                .withAlpha(10);
                             borderColor = CupertinoAppColors.primaryPurple;
                           }
 
@@ -289,8 +289,9 @@ class QuizPageContent extends StatelessWidget {
                           Container(
                             padding: CupertinoAppSpacing.paddingAllLarge,
                             decoration: BoxDecoration(
-                              color: CupertinoAppColors.warningOrange
-                                  .withOpacity(0.1),
+                              color: CupertinoAppColors.warningOrange.withAlpha(
+                                10,
+                              ),
                               borderRadius:
                                   CupertinoAppSpacing.borderRadiusMedium,
                               border: Border.all(

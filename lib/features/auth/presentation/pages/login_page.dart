@@ -184,17 +184,50 @@ class _LoginPageState extends State<LoginPage> {
                 padding: const EdgeInsets.symmetric(horizontal: 24),
                 child: Column(
                   children: [
-                    Text(
-                      'Okaeri!',
-                      style: TextStyle(
-                        fontSize: 32,
-                        fontWeight: FontWeight.w800,
-                        color: isLightMode
-                            ? CupertinoAppColors.primaryPurple
-                            : CupertinoAppColors.secondaryPink,
-                        letterSpacing: -0.5,
-                      ),
-                      textAlign: TextAlign.center,
+                    Row(
+                      mainAxisAlignment: MainAxisAlignment.center,
+                      crossAxisAlignment: CrossAxisAlignment.center,
+                      children: [
+                        Text(
+                          'Okaeri!',
+                          style: TextStyle(
+                            fontSize: 32,
+                            fontWeight: FontWeight.w800,
+                            color: isLightMode
+                                ? CupertinoAppColors.primaryPurple
+                                : CupertinoAppColors.secondaryPink,
+                            letterSpacing: -0.5,
+                          ),
+                        ),
+                        const SizedBox(width: 8),
+                        CupertinoButton(
+                          padding: EdgeInsets.zero,
+                          minSize: 0,
+                          onPressed: () {
+                            HapticFeedbackUtils.selectionClick();
+                            _showOkaeriMeaning(context, isLightMode);
+                          },
+                          child: Container(
+                            width: 24,
+                            height: 24,
+                            decoration: BoxDecoration(
+                              shape: BoxShape.circle,
+                              color:
+                                  (isLightMode
+                                          ? CupertinoAppColors.primaryPurple
+                                          : CupertinoAppColors.secondaryPink)
+                                      .withOpacity(0.1),
+                            ),
+                            child: Icon(
+                              CupertinoIcons.info,
+                              size: 14,
+                              color: isLightMode
+                                  ? CupertinoAppColors.primaryPurple
+                                  : CupertinoAppColors.secondaryPink,
+                            ),
+                          ),
+                        ),
+                      ],
                     ),
                     const SizedBox(height: 8),
                     Text(
@@ -446,9 +479,7 @@ class _LoginPageState extends State<LoginPage> {
     return Container(
       height: 56,
       decoration: BoxDecoration(
-        color: isLightMode
-            ? CupertinoColors.white
-            : const Color(0xFF2C1B22),
+        color: isLightMode ? CupertinoColors.white : const Color(0xFF2C1B22),
         borderRadius: BorderRadius.circular(12),
         border: Border.all(
           color: isLightMode
@@ -476,19 +507,13 @@ class _LoginPageState extends State<LoginPage> {
           fontSize: 16,
         ),
         style: TextStyle(
-          color: isLightMode
-              ? const Color(0xFF111827)
-              : CupertinoColors.white,
+          color: isLightMode ? const Color(0xFF111827) : CupertinoColors.white,
           fontSize: 16,
         ),
         decoration: const BoxDecoration(),
         prefix: Padding(
           padding: const EdgeInsets.only(left: 16),
-          child: Icon(
-            CupertinoIcons.mail,
-            size: 20,
-            color: Color(0xFF9CA3AF),
-          ),
+          child: Icon(CupertinoIcons.mail, size: 20, color: Color(0xFF9CA3AF)),
         ),
       ),
     );
@@ -503,9 +528,7 @@ class _LoginPageState extends State<LoginPage> {
     return Container(
       height: 56,
       decoration: BoxDecoration(
-        color: isLightMode
-            ? CupertinoColors.white
-            : const Color(0xFF2C1B22),
+        color: isLightMode ? CupertinoColors.white : const Color(0xFF2C1B22),
         borderRadius: BorderRadius.circular(12),
         border: Border.all(
           color: isLightMode
@@ -533,19 +556,13 @@ class _LoginPageState extends State<LoginPage> {
           fontSize: 16,
         ),
         style: TextStyle(
-          color: isLightMode
-              ? const Color(0xFF111827)
-              : CupertinoColors.white,
+          color: isLightMode ? const Color(0xFF111827) : CupertinoColors.white,
           fontSize: 16,
         ),
         decoration: const BoxDecoration(),
         prefix: Padding(
           padding: const EdgeInsets.only(left: 16),
-          child: Icon(
-            CupertinoIcons.lock,
-            size: 20,
-            color: Color(0xFF9CA3AF),
-          ),
+          child: Icon(CupertinoIcons.lock, size: 20, color: Color(0xFF9CA3AF)),
         ),
         suffix: CupertinoButton(
           padding: const EdgeInsets.only(right: 16),
@@ -556,13 +573,88 @@ class _LoginPageState extends State<LoginPage> {
             HapticFeedbackUtils.selectionClick();
           },
           child: Icon(
-            _obscurePassword
-                ? CupertinoIcons.eye
-                : CupertinoIcons.eye_slash,
+            _obscurePassword ? CupertinoIcons.eye : CupertinoIcons.eye_slash,
             size: 20,
             color: const Color(0xFF9CA3AF),
           ),
         ),
+      ),
+    );
+  }
+
+  void _showOkaeriMeaning(BuildContext context, bool isLightMode) {
+    showCupertinoDialog(
+      context: context,
+      builder: (context) => CupertinoAlertDialog(
+        title: Row(
+          mainAxisAlignment: MainAxisAlignment.center,
+          children: [
+            Text(
+              'おかえり',
+              style: TextStyle(
+                fontSize: 24,
+                fontWeight: FontWeight.bold,
+                color: CupertinoAppColors.primaryPurple,
+              ),
+            ),
+            const SizedBox(width: 8),
+            Text(
+              '(Okaeri)',
+              style: TextStyle(
+                fontSize: 18,
+                fontWeight: FontWeight.w600,
+                color: isLightMode
+                    ? const Color(0xFF111827)
+                    : CupertinoColors.white,
+              ),
+            ),
+          ],
+        ),
+        content: Padding(
+          padding: const EdgeInsets.only(top: 16),
+          child: Column(
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              Text(
+                'Meaning: "Welcome back" or "You\'re back"',
+                style: TextStyle(
+                  fontSize: 16,
+                  color: isLightMode
+                      ? const Color(0xFF4B5563)
+                      : const Color(0xFFD1D5DB),
+                  height: 1.5,
+                ),
+                textAlign: TextAlign.center,
+              ),
+              const SizedBox(height: 12),
+              Text(
+                'A warm Japanese greeting used when someone returns home or comes back to a place.',
+                style: TextStyle(
+                  fontSize: 14,
+                  color: isLightMode
+                      ? const Color(0xFF6B7280)
+                      : const Color(0xFF9CA3AF),
+                  height: 1.4,
+                ),
+                textAlign: TextAlign.center,
+              ),
+            ],
+          ),
+        ),
+        actions: [
+          CupertinoDialogAction(
+            onPressed: () {
+              Navigator.of(context).pop();
+            },
+            child: const Text(
+              'Got it',
+              style: TextStyle(
+                fontWeight: FontWeight.bold,
+                color: CupertinoAppColors.primaryPurple,
+              ),
+            ),
+          ),
+        ],
       ),
     );
   }
@@ -582,9 +674,7 @@ class _LoginPageState extends State<LoginPage> {
               height: 10,
               decoration: const BoxDecoration(
                 color: Color(0xFF4285F4),
-                borderRadius: BorderRadius.only(
-                  topLeft: Radius.circular(2),
-                ),
+                borderRadius: BorderRadius.only(topLeft: Radius.circular(2)),
               ),
             ),
           ),
@@ -597,9 +687,7 @@ class _LoginPageState extends State<LoginPage> {
               height: 10,
               decoration: const BoxDecoration(
                 color: Color(0xFF34A853),
-                borderRadius: BorderRadius.only(
-                  bottomLeft: Radius.circular(2),
-                ),
+                borderRadius: BorderRadius.only(bottomLeft: Radius.circular(2)),
               ),
             ),
           ),
@@ -627,9 +715,7 @@ class _LoginPageState extends State<LoginPage> {
               height: 10,
               decoration: const BoxDecoration(
                 color: Color(0xFFEA4335),
-                borderRadius: BorderRadius.only(
-                  topRight: Radius.circular(2),
-                ),
+                borderRadius: BorderRadius.only(topRight: Radius.circular(2)),
               ),
             ),
           ),
@@ -638,4 +724,3 @@ class _LoginPageState extends State<LoginPage> {
     );
   }
 }
-

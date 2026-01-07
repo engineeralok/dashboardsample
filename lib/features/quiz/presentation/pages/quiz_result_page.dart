@@ -9,11 +9,7 @@ class QuizResultPage extends StatelessWidget {
   final int score;
   final int total;
 
-  const QuizResultPage({
-    super.key,
-    required this.score,
-    required this.total,
-  });
+  const QuizResultPage({super.key, required this.score, required this.total});
 
   String _getResultMessage() {
     final percentage = (score / total) * 100;
@@ -57,7 +53,7 @@ class QuizResultPage extends StatelessWidget {
                 height: 120,
                 decoration: BoxDecoration(
                   shape: BoxShape.circle,
-                  color: resultColor.withOpacity(0.2),
+                  color: resultColor.withAlpha(20),
                 ),
                 child: Icon(
                   CupertinoIcons.star_fill,
@@ -71,7 +67,9 @@ class QuizResultPage extends StatelessWidget {
               // Result Message
               Text(
                 _getResultMessage(),
-                style: CupertinoTheme.of(context).textTheme.navLargeTitleTextStyle,
+                style: CupertinoTheme.of(
+                  context,
+                ).textTheme.navLargeTitleTextStyle,
                 textAlign: TextAlign.center,
               ),
 
@@ -82,10 +80,7 @@ class QuizResultPage extends StatelessWidget {
                 padding: CupertinoAppSpacing.paddingAllXL,
                 decoration: BoxDecoration(
                   gradient: LinearGradient(
-                    colors: [
-                      resultColor,
-                      resultColor.withOpacity(0.8),
-                    ],
+                    colors: [resultColor, resultColor.withAlpha(80)],
                   ),
                   borderRadius: CupertinoAppSpacing.borderRadiusLarge,
                 ),
@@ -93,9 +88,10 @@ class QuizResultPage extends StatelessWidget {
                   children: [
                     Text(
                       'आपका स्कोर',
-                      style: CupertinoTheme.of(context).textTheme.actionTextStyle?.copyWith(
-                            color: CupertinoColors.white,
-                          ),
+                      style: CupertinoTheme.of(context)
+                          .textTheme
+                          .actionTextStyle
+                          .copyWith(color: CupertinoColors.white),
                     ),
                     const SizedBox(height: 16),
                     Row(
@@ -116,8 +112,8 @@ class QuizResultPage extends StatelessWidget {
                           style: CupertinoTheme.of(context)
                               .textTheme
                               .navTitleTextStyle
-                              ?.copyWith(
-                                color: CupertinoColors.white.withOpacity(0.7),
+                              .copyWith(
+                                color: CupertinoColors.white.withAlpha(70),
                               ),
                         ),
                       ],
@@ -125,9 +121,10 @@ class QuizResultPage extends StatelessWidget {
                     const SizedBox(height: 8),
                     Text(
                       '$percentage%',
-                      style: CupertinoTheme.of(context).textTheme.navTitleTextStyle?.copyWith(
-                            color: CupertinoColors.white,
-                          ),
+                      style: CupertinoTheme.of(context)
+                          .textTheme
+                          .navTitleTextStyle
+                          .copyWith(color: CupertinoColors.white),
                     ),
                   ],
                 ),
@@ -178,4 +175,3 @@ class QuizResultPage extends StatelessWidget {
     );
   }
 }
-

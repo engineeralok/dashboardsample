@@ -12,43 +12,43 @@ class CupertinoAppShadows {
 
   /// Subtle shadow - offset (0, 1), blur 3, spread 0, opacity 0.1
   static List<BoxShadow> get subtle => [
-        BoxShadow(
-          color: CupertinoColors.black.withOpacity(0.1),
-          offset: const Offset(0, 1),
-          blurRadius: 3,
-          spreadRadius: 0,
-        ),
-      ];
+    BoxShadow(
+      color: CupertinoColors.black.withAlpha(10),
+      offset: const Offset(0, 1),
+      blurRadius: 3,
+      spreadRadius: 0,
+    ),
+  ];
 
   /// Light shadow - offset (0, 2), blur 8, spread 0, opacity 0.1
   static List<BoxShadow> get light => [
-        BoxShadow(
-          color: CupertinoColors.black.withOpacity(0.1),
-          offset: const Offset(0, 2),
-          blurRadius: 8,
-          spreadRadius: 0,
-        ),
-      ];
+    BoxShadow(
+      color: CupertinoColors.black.withAlpha(10),
+      offset: const Offset(0, 2),
+      blurRadius: 8,
+      spreadRadius: 0,
+    ),
+  ];
 
   /// Medium shadow - offset (0, 4), blur 12, spread 0, opacity 0.15
   static List<BoxShadow> get medium => [
-        BoxShadow(
-          color: CupertinoColors.black.withOpacity(0.15),
-          offset: const Offset(0, 4),
-          blurRadius: 12,
-          spreadRadius: 0,
-        ),
-      ];
+    BoxShadow(
+      color: CupertinoColors.black.withAlpha(15),
+      offset: const Offset(0, 4),
+      blurRadius: 12,
+      spreadRadius: 0,
+    ),
+  ];
 
   /// Heavy shadow - offset (0, 8), blur 16, spread 0, opacity 0.2
   static List<BoxShadow> get heavy => [
-        BoxShadow(
-          color: CupertinoColors.black.withOpacity(0.2),
-          offset: const Offset(0, 8),
-          blurRadius: 16,
-          spreadRadius: 0,
-        ),
-      ];
+    BoxShadow(
+      color: CupertinoColors.black.withAlpha(20),
+      offset: const Offset(0, 8),
+      blurRadius: 16,
+      spreadRadius: 0,
+    ),
+  ];
 
   // ============================================================================
   // CUSTOM SHADOW HELPERS
@@ -127,7 +127,7 @@ class CupertinoAppShadows {
   static List<BoxShadow> forDarkMode(List<BoxShadow> baseShadows) {
     return baseShadows.map((shadow) {
       return BoxShadow(
-        color: shadow.color.withOpacity(shadow.color.opacity * 0.5),
+        color: shadow.color.withAlpha((shadow.color.alpha * 0.5).toInt()),
         offset: shadow.offset,
         blurRadius: shadow.blurRadius,
         spreadRadius: shadow.spreadRadius,
@@ -147,4 +147,3 @@ class CupertinoAppShadows {
   /// Heavy shadow for dark mode
   static List<BoxShadow> get heavyDark => forDarkMode(heavy);
 }
-

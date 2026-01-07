@@ -1,5 +1,4 @@
 import 'package:flutter/cupertino.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:go_router/go_router.dart';
@@ -142,7 +141,7 @@ class _OnboardingPageState extends State<OnboardingPage> {
                   fontWeight: FontWeight.bold,
                   color: isLightMode
                       ? const Color(0xFF6B7280)
-                      : CupertinoColors.white.withOpacity(0.6),
+                      : CupertinoColors.white.withAlpha(60),
                 ),
               ),
             ),
@@ -189,7 +188,7 @@ class _OnboardingPageState extends State<OnboardingPage> {
                   borderRadius: BorderRadius.circular(12),
                   boxShadow: [
                     BoxShadow(
-                      color: CupertinoAppColors.tertiaryTeal.withOpacity(0.3),
+                      color: CupertinoAppColors.tertiaryTeal.withAlpha(30),
                       blurRadius: 10,
                       offset: const Offset(0, 4),
                     ),
@@ -232,12 +231,12 @@ class _OnboardingPageState extends State<OnboardingPage> {
             ? CupertinoAppColors.secondaryPink
             : isLightMode
             ? const Color(0xFFDAE5E7)
-            : CupertinoColors.white.withOpacity(0.2),
+            : CupertinoColors.white.withAlpha(20),
         borderRadius: BorderRadius.circular(5),
         boxShadow: isActive
             ? [
                 BoxShadow(
-                  color: CupertinoAppColors.secondaryPink.withOpacity(0.4),
+                  color: CupertinoAppColors.secondaryPink.withAlpha(40),
                   blurRadius: 10,
                   spreadRadius: 0,
                 ),

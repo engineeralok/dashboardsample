@@ -1,6 +1,5 @@
 import 'dart:math' as math;
 import 'package:flutter/cupertino.dart';
-import 'package:flutter/material.dart';
 import '../../../../core/theme/cupertino_colors.dart';
 
 /// Third onboarding slide: Start Your Journey
@@ -125,7 +124,7 @@ class _OnboardingSlide3State extends State<OnboardingSlide3>
               height: 280,
               decoration: BoxDecoration(
                 shape: BoxShape.circle,
-                color: CupertinoAppColors.primaryPurple.withOpacity(0.2),
+                color: CupertinoAppColors.primaryPurple.withAlpha(20),
               ),
             ),
           ),
@@ -137,7 +136,7 @@ class _OnboardingSlide3State extends State<OnboardingSlide3>
               height: 240,
               decoration: BoxDecoration(
                 shape: BoxShape.circle,
-                color: CupertinoAppColors.tertiaryTeal.withOpacity(0.1),
+                color: CupertinoAppColors.tertiaryTeal.withAlpha(10),
               ),
             ),
           ),
@@ -154,7 +153,7 @@ class _OnboardingSlide3State extends State<OnboardingSlide3>
                   decoration: BoxDecoration(
                     shape: BoxShape.circle,
                     border: Border.all(
-                      color: CupertinoColors.white.withOpacity(0.1),
+                      color: CupertinoColors.white.withAlpha(10),
                       width: 1,
                     ),
                   ),
@@ -173,7 +172,7 @@ class _OnboardingSlide3State extends State<OnboardingSlide3>
                   decoration: BoxDecoration(
                     shape: BoxShape.circle,
                     border: Border.all(
-                      color: CupertinoAppColors.tertiaryTeal.withOpacity(0.3),
+                      color: CupertinoAppColors.tertiaryTeal.withAlpha(30),
                       width: 1,
                       style: BorderStyle.solid,
                     ),
@@ -196,7 +195,7 @@ class _OnboardingSlide3State extends State<OnboardingSlide3>
                     ), // Background color to prevent rectangle showing
               boxShadow: [
                 BoxShadow(
-                  color: CupertinoAppColors.tertiaryTeal.withOpacity(0.2),
+                  color: CupertinoAppColors.tertiaryTeal.withAlpha(20),
                   blurRadius: 20,
                   spreadRadius: 5,
                 ),

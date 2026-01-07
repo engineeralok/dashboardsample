@@ -1,5 +1,4 @@
 import 'package:flutter/cupertino.dart';
-import 'package:flutter/services.dart';
 import 'cupertino_colors.dart';
 
 /// iOS Cupertino typography system following Human Interface Guidelines
@@ -318,7 +317,7 @@ class CupertinoAppTypography {
   }) {
     final textScaleFactor = MediaQuery.textScaleFactorOf(context);
     final clampedScale = textScaleFactor.clamp(minScale, maxScale);
-    
+
     return baseStyle.copyWith(
       fontSize: (baseStyle.fontSize ?? 17) * clampedScale,
       height: baseStyle.height != null
@@ -368,4 +367,3 @@ class CupertinoAppTypography {
     );
   }
 }
-

@@ -568,11 +568,11 @@ class _SplashScreenState extends State<SplashScreen>
                     colors: [
                       const Color(
                         AppConstants.splashAccentPink,
-                      ).withOpacity(0.4),
-                      CupertinoAppColors.primaryPurple.withOpacity(0.4),
+                      ).withAlpha(40),
+                      CupertinoAppColors.primaryPurple.withAlpha(40),
                       const Color(
                         AppConstants.splashAccentTeal,
-                      ).withOpacity(0.4),
+                      ).withAlpha(40),
                     ],
                   ),
                 ),
@@ -599,7 +599,7 @@ class _SplashScreenState extends State<SplashScreen>
                     borderRadius: BorderRadius.circular(20), // Pill-shaped
                     boxShadow: [
                       BoxShadow(
-                        color: Colors.black.withOpacity(0.3),
+                        color: Colors.black.withAlpha(30),
                         blurRadius: 12,
                         offset: const Offset(0, 4),
                       ),

@@ -45,245 +45,270 @@ class ProgressPageContent extends StatelessWidget {
             child: SafeArea(
               child: BlocBuilder<ProgressBloc, ProgressState>(
                 builder: (context, state) {
-            if (state is ProgressLoading) {
-              return const Center(
-                child: CupertinoActivityIndicator(
-                  radius: AppDimensions.activityIndicatorRadius,
-                ),
-              );
-            }
-
-            if (state is ProgressError) {
-              return Center(
-                child: Column(
-                  mainAxisAlignment: MainAxisAlignment.center,
-                  children: [
-                    const Icon(
-                      CupertinoIcons.exclamationmark_circle,
-                      size: 64,
-                      color: CupertinoAppColors.errorRed,
-                    ),
-                    const SizedBox(height: 16),
-                    Text(
-                      'प्रगति लोड नहीं हो सकी',
-                      style: CupertinoTheme.of(context).textTheme.navTitleTextStyle,
-                    ),
-                  ],
-                ),
-              );
-            }
-
-            if (state is ProgressLoaded) {
-              final progress = state.progress;
-              final colorScheme = CupertinoAppColors.getScheme(brightness);
-
-              return ListView(
-                padding: CupertinoAppSpacing.paddingAllLarge,
-                children: [
-                  // Streak Card
-                  Container(
-                    padding: CupertinoAppSpacing.paddingAllLarge,
-                    decoration: BoxDecoration(
-                      gradient: const LinearGradient(
-                        colors: [
-                          CupertinoAppColors.primaryPurple,
-                          CupertinoAppColors.secondaryPink,
-                        ],
+                  if (state is ProgressLoading) {
+                    return const Center(
+                      child: CupertinoActivityIndicator(
+                        radius: AppDimensions.activityIndicatorRadius,
                       ),
-                      borderRadius: CupertinoAppSpacing.borderRadiusMedium,
-                    ),
-                    child: Column(
-                      children: [
-                        const Text(
-                          '🔥',
-                          style: TextStyle(fontSize: 64),
-                        ),
-                        const SizedBox(height: 16),
-                        Text(
-                          '${progress.currentStreak} दिन',
-                          style: const TextStyle(
-                            fontSize: 48,
-                            fontWeight: FontWeight.bold,
-                            color: CupertinoColors.white,
-                          ),
-                        ),
-                        Text(
-                          'सीखने की स्ट्रीक',
-                          style: CupertinoTheme.of(context).textTheme.actionTextStyle?.copyWith(
-                                color: CupertinoColors.white.withOpacity(0.7),
-                              ),
-                        ),
-                      ],
-                    ),
-                  ),
+                    );
+                  }
 
-                  const SizedBox(height: 24),
-
-                  // Stats Grid
-                  Row(
-                    children: [
-                      Expanded(
-                        child: _buildStatCard(
-                          context,
-                          '📚',
-                          '${progress.completedLessons.length}',
-                          'पूरे किए गए\nपाठ',
-                          colorScheme,
-                        ),
-                      ),
-                      const SizedBox(width: 16),
-                      Expanded(
-                        child: _buildStatCard(
-                          context,
-                          '⭐',
-                          '${progress.totalScore}',
-                          'कुल\nस्कोर',
-                          colorScheme,
-                        ),
-                      ),
-                    ],
-                  ),
-
-                  const SizedBox(height: 16),
-
-                  Row(
-                    children: [
-                      Expanded(
-                        child: _buildStatCard(
-                          context,
-                          '❓',
-                          '${progress.quizScores.length}',
-                          'पूरे किए गए\nक्विज़',
-                          colorScheme,
-                        ),
-                      ),
-                      const SizedBox(width: 16),
-                      Expanded(
-                        child: _buildStatCard(
-                          context,
-                          '📊',
-                          progress.quizScores.isEmpty
-                              ? '0%'
-                              : '${_calculateAverageScore(progress.quizScores)}%',
-                          'औसत\nस्कोर',
-                          colorScheme,
-                        ),
-                      ),
-                    ],
-                  ),
-
-                  const SizedBox(height: 24),
-
-                  // Completed Lessons
-                  if (progress.completedLessons.isNotEmpty) ...[
-                    Text(
-                      'पूरे किए गए पाठ',
-                      style: CupertinoTheme.of(context).textTheme.navTitleTextStyle,
-                    ),
-                    const SizedBox(height: 12),
-                    ...progress.completedLessons.map((lessonId) {
-                      return Container(
-                        margin: const EdgeInsets.only(bottom: 8),
-                        padding: CupertinoAppSpacing.paddingAll,
-                        decoration: BoxDecoration(
-                          color: colorScheme.cardBackground,
-                          borderRadius: CupertinoAppSpacing.borderRadiusMedium,
-                        ),
-                        child: Row(
-                          children: [
-                            const Icon(
-                              CupertinoIcons.check_mark_circled_solid,
-                              color: CupertinoAppColors.successGreen,
-                            ),
-                            const SizedBox(width: 12),
-                            Expanded(
-                              child: Text(
-                                lessonId.replaceAll('_', ' ').toUpperCase(),
-                                style: CupertinoTheme.of(context).textTheme.textStyle,
-                              ),
-                            ),
-                          ],
-                        ),
-                      );
-                    }),
-                  ],
-
-                  // Quiz Scores
-                  if (progress.quizScores.isNotEmpty) ...[
-                    const SizedBox(height: 24),
-                    Text(
-                      'क्विज़ स्कोर',
-                      style: CupertinoTheme.of(context).textTheme.navTitleTextStyle,
-                    ),
-                    const SizedBox(height: 12),
-                    ...progress.quizScores.entries.map((entry) {
-                      return Container(
-                        margin: const EdgeInsets.only(bottom: 8),
-                        padding: CupertinoAppSpacing.paddingAll,
-                        decoration: BoxDecoration(
-                          color: colorScheme.cardBackground,
-                          borderRadius: CupertinoAppSpacing.borderRadiusMedium,
-                        ),
-                        child: Row(
-                          children: [
-                            Container(
-                              width: 40,
-                              height: 40,
-                              decoration: const BoxDecoration(
-                                shape: BoxShape.circle,
-                                color: CupertinoAppColors.primaryPurple,
-                              ),
-                              child: Center(
-                                child: Text(
-                                  '${entry.value}',
-                                  style: const TextStyle(
-                                    color: CupertinoColors.white,
-                                    fontWeight: FontWeight.bold,
-                                  ),
-                                ),
-                              ),
-                            ),
-                            const SizedBox(width: 12),
-                            Expanded(
-                              child: Text(
-                                entry.key.replaceAll('_', ' ').toUpperCase(),
-                                style: CupertinoTheme.of(context).textTheme.textStyle,
-                              ),
-                            ),
-                          ],
-                        ),
-                      );
-                    }),
-                  ],
-
-                  if (progress.completedLessons.isEmpty &&
-                      progress.quizScores.isEmpty) ...[
-                    const SizedBox(height: 48),
-                    Center(
+                  if (state is ProgressError) {
+                    return Center(
                       child: Column(
+                        mainAxisAlignment: MainAxisAlignment.center,
                         children: [
                           const Icon(
-                            CupertinoIcons.book,
+                            CupertinoIcons.exclamationmark_circle,
                             size: 64,
-                            color: CupertinoAppColors.textSecondary,
+                            color: CupertinoAppColors.errorRed,
                           ),
                           const SizedBox(height: 16),
                           Text(
-                            'अभी तक कोई प्रगति नहीं',
-                            style: CupertinoTheme.of(context).textTheme.actionTextStyle,
-                          ),
-                          const SizedBox(height: 8),
-                          Text(
-                            'सीखना शुरू करें!',
-                            style: CupertinoTheme.of(context).textTheme.textStyle,
+                            'प्रगति लोड नहीं हो सकी',
+                            style: CupertinoTheme.of(
+                              context,
+                            ).textTheme.navTitleTextStyle,
                           ),
                         ],
                       ),
-                    ),
-                  ],
-                ],
-              );
-            }
+                    );
+                  }
+
+                  if (state is ProgressLoaded) {
+                    final progress = state.progress;
+                    final colorScheme = CupertinoAppColors.getScheme(
+                      brightness,
+                    );
+
+                    return ListView(
+                      padding: CupertinoAppSpacing.paddingAllLarge,
+                      children: [
+                        // Streak Card
+                        Container(
+                          padding: CupertinoAppSpacing.paddingAllLarge,
+                          decoration: BoxDecoration(
+                            gradient: const LinearGradient(
+                              colors: [
+                                CupertinoAppColors.primaryPurple,
+                                CupertinoAppColors.secondaryPink,
+                              ],
+                            ),
+                            borderRadius:
+                                CupertinoAppSpacing.borderRadiusMedium,
+                          ),
+                          child: Column(
+                            children: [
+                              const Text('🔥', style: TextStyle(fontSize: 64)),
+                              const SizedBox(height: 16),
+                              Text(
+                                '${progress.currentStreak} दिन',
+                                style: const TextStyle(
+                                  fontSize: 48,
+                                  fontWeight: FontWeight.bold,
+                                  color: CupertinoColors.white,
+                                ),
+                              ),
+                              Text(
+                                'सीखने की स्ट्रीक',
+                                style: CupertinoTheme.of(context)
+                                    .textTheme
+                                    .actionTextStyle
+                                    .copyWith(
+                                      color: CupertinoColors.white.withAlpha(
+                                        70,
+                                      ),
+                                    ),
+                              ),
+                            ],
+                          ),
+                        ),
+
+                        const SizedBox(height: 24),
+
+                        // Stats Grid
+                        Row(
+                          children: [
+                            Expanded(
+                              child: _buildStatCard(
+                                context,
+                                '📚',
+                                '${progress.completedLessons.length}',
+                                'पूरे किए गए\nपाठ',
+                                colorScheme,
+                              ),
+                            ),
+                            const SizedBox(width: 16),
+                            Expanded(
+                              child: _buildStatCard(
+                                context,
+                                '⭐',
+                                '${progress.totalScore}',
+                                'कुल\nस्कोर',
+                                colorScheme,
+                              ),
+                            ),
+                          ],
+                        ),
+
+                        const SizedBox(height: 16),
+
+                        Row(
+                          children: [
+                            Expanded(
+                              child: _buildStatCard(
+                                context,
+                                '❓',
+                                '${progress.quizScores.length}',
+                                'पूरे किए गए\nक्विज़',
+                                colorScheme,
+                              ),
+                            ),
+                            const SizedBox(width: 16),
+                            Expanded(
+                              child: _buildStatCard(
+                                context,
+                                '📊',
+                                progress.quizScores.isEmpty
+                                    ? '0%'
+                                    : '${_calculateAverageScore(progress.quizScores)}%',
+                                'औसत\nस्कोर',
+                                colorScheme,
+                              ),
+                            ),
+                          ],
+                        ),
+
+                        const SizedBox(height: 24),
+
+                        // Completed Lessons
+                        if (progress.completedLessons.isNotEmpty) ...[
+                          Text(
+                            'पूरे किए गए पाठ',
+                            style: CupertinoTheme.of(
+                              context,
+                            ).textTheme.navTitleTextStyle,
+                          ),
+                          const SizedBox(height: 12),
+                          ...progress.completedLessons.map((lessonId) {
+                            return Container(
+                              margin: const EdgeInsets.only(bottom: 8),
+                              padding: CupertinoAppSpacing.paddingAll,
+                              decoration: BoxDecoration(
+                                color: colorScheme.cardBackground,
+                                borderRadius:
+                                    CupertinoAppSpacing.borderRadiusMedium,
+                              ),
+                              child: Row(
+                                children: [
+                                  const Icon(
+                                    CupertinoIcons.check_mark_circled_solid,
+                                    color: CupertinoAppColors.successGreen,
+                                  ),
+                                  const SizedBox(width: 12),
+                                  Expanded(
+                                    child: Text(
+                                      lessonId
+                                          .replaceAll('_', ' ')
+                                          .toUpperCase(),
+                                      style: CupertinoTheme.of(
+                                        context,
+                                      ).textTheme.textStyle,
+                                    ),
+                                  ),
+                                ],
+                              ),
+                            );
+                          }),
+                        ],
+
+                        // Quiz Scores
+                        if (progress.quizScores.isNotEmpty) ...[
+                          const SizedBox(height: 24),
+                          Text(
+                            'क्विज़ स्कोर',
+                            style: CupertinoTheme.of(
+                              context,
+                            ).textTheme.navTitleTextStyle,
+                          ),
+                          const SizedBox(height: 12),
+                          ...progress.quizScores.entries.map((entry) {
+                            return Container(
+                              margin: const EdgeInsets.only(bottom: 8),
+                              padding: CupertinoAppSpacing.paddingAll,
+                              decoration: BoxDecoration(
+                                color: colorScheme.cardBackground,
+                                borderRadius:
+                                    CupertinoAppSpacing.borderRadiusMedium,
+                              ),
+                              child: Row(
+                                children: [
+                                  Container(
+                                    width: 40,
+                                    height: 40,
+                                    decoration: const BoxDecoration(
+                                      shape: BoxShape.circle,
+                                      color: CupertinoAppColors.primaryPurple,
+                                    ),
+                                    child: Center(
+                                      child: Text(
+                                        '${entry.value}',
+                                        style: const TextStyle(
+                                          color: CupertinoColors.white,
+                                          fontWeight: FontWeight.bold,
+                                        ),
+                                      ),
+                                    ),
+                                  ),
+                                  const SizedBox(width: 12),
+                                  Expanded(
+                                    child: Text(
+                                      entry.key
+                                          .replaceAll('_', ' ')
+                                          .toUpperCase(),
+                                      style: CupertinoTheme.of(
+                                        context,
+                                      ).textTheme.textStyle,
+                                    ),
+                                  ),
+                                ],
+                              ),
+                            );
+                          }),
+                        ],
+
+                        if (progress.completedLessons.isEmpty &&
+                            progress.quizScores.isEmpty) ...[
+                          const SizedBox(height: 48),
+                          Center(
+                            child: Column(
+                              children: [
+                                const Icon(
+                                  CupertinoIcons.book,
+                                  size: 64,
+                                  color: CupertinoAppColors.textSecondary,
+                                ),
+                                const SizedBox(height: 16),
+                                Text(
+                                  'अभी तक कोई प्रगति नहीं',
+                                  style: CupertinoTheme.of(
+                                    context,
+                                  ).textTheme.actionTextStyle,
+                                ),
+                                const SizedBox(height: 8),
+                                Text(
+                                  'सीखना शुरू करें!',
+                                  style: CupertinoTheme.of(
+                                    context,
+                                  ).textTheme.textStyle,
+                                ),
+                              ],
+                            ),
+                          ),
+                        ],
+                      ],
+                    );
+                  }
 
                   return const SizedBox.shrink();
                 },
@@ -311,16 +336,13 @@ class ProgressPageContent extends StatelessWidget {
       ),
       child: Column(
         children: [
-          Text(
-            emoji,
-            style: const TextStyle(fontSize: 32),
-          ),
+          Text(emoji, style: const TextStyle(fontSize: 32)),
           const SizedBox(height: 12),
           Text(
             value,
-            style: CupertinoTheme.of(context).textTheme.navTitleTextStyle?.copyWith(
-                  fontWeight: FontWeight.bold,
-                ),
+            style: CupertinoTheme.of(
+              context,
+            ).textTheme.navTitleTextStyle.copyWith(fontWeight: FontWeight.bold),
           ),
           const SizedBox(height: 4),
           Text(
@@ -339,4 +361,3 @@ class ProgressPageContent extends StatelessWidget {
     return (total / scores.length).round();
   }
 }
-
